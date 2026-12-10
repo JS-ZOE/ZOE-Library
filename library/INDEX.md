@@ -1,6 +1,6 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-10 16:55 UTC.
+198 documents. Built 2026-12-10 17:05 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## growth-miracle-or-endangered-development
