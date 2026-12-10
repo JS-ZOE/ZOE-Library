@@ -1,157 +1,6 @@
 {
- "built": "2026-12-10 16:44 UTC",
+ "built": "2026-12-10 16:47 UTC",
  "documents": [
-  {
-   "id": "thesispaper-policylab-191129",
-   "file": "thesispaper-policylab-191129.md",
-   "priority": 0,
-   "missing": [
-    "readable text (scanned or empty; describe it from its web page)",
-    "summary (only its opening text is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "ZOE identifies leverage points for sustainable prosperity",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ThesisPaper_PolicyLab_191129.pdf",
-   "listed_on": null,
-   "has_text": false
-  },
-  {
-   "id": "thesispaper-policylab-final",
-   "file": "thesispaper-policylab-final.md",
-   "priority": 0,
-   "missing": [
-    "readable text (scanned or empty; describe it from its web page)",
-    "summary (only its opening text is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "Sustainable Prosperity made in Europe",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ThesisPaper_PolicyLab_final.pdf",
-   "listed_on": null,
-   "has_text": false
-  },
-  {
-   "id": "zoe-policy-brief-6-a-coherent-green-deal",
-   "file": "zoe-policy-brief-6-a-coherent-green-deal.md",
-   "priority": 0,
-   "missing": [
-    "readable text (scanned or empty; describe it from its web page)",
-    "summary (only its opening text is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "A coherent Green Deal",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "zoe-stakeholder-consultation-reducing-disparities",
-   "file": "zoe-stakeholder-consultation-reducing-disparities.md",
-   "priority": 0,
-   "missing": [
-    "readable text (scanned or empty; describe it from its web page)",
-    "summary (only its opening text is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "8th Cohesion Report: Economic Convergence within the EU",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-202",
-   "file": "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-2021-final.md",
-   "priority": 0,
-   "missing": [
-    "readable text (scanned or empty; describe it from its web page)",
-    "summary (only an excerpt from its introduction is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "A compass towards 2030 (presentation slides)",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "20-innovative-and-inpatient-care-facilities-for-the-elderly-",
-   "file": "20-innovative-and-inpatient-care-facilities-for-the-elderly-are-projec.md",
-   "priority": 1,
-   "missing": [
-    "summary (only its opening text is shown)",
-    "type"
-   ],
-   "title": "20 innovative and inpatient care facilities for the elderly are project partners",
-   "authors": [],
-   "year": 2019,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/en/news/20-innovative-and-inpatient-care-facilities-for-the-elderly-are-project-partners/",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "2024-has-been-a-game-changing-year",
-   "file": "2024-has-been-a-game-changing-year.md",
-   "priority": 1,
-   "missing": [
-    "summary (only its opening text is shown)",
-    "type"
-   ],
-   "title": "2024 has been a game-changing year",
-   "authors": [],
-   "year": 2024,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/en/news/2024-has-been-a-game-changing-year/",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "a-new-eu-commisioner-for-intergenerational-fairness",
-   "file": "a-new-eu-commisioner-for-intergenerational-fairness.md",
-   "priority": 1,
-   "missing": [
-    "summary (only its opening text is shown)",
-    "type"
-   ],
-   "title": "A new EU Commisioner for Intergenerational Fairness",
-   "authors": [],
-   "year": 2024,
-   "type": null,
-   "language": null,
-   "link": "https://zoe-institut.de/en/news/a-new-eu-commisioner-for-intergenerational-fairness/",
-   "listed_on": null,
-   "has_text": true
-  },
   {
    "id": "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-fut",
    "file": "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-ec.md",
@@ -2031,6 +1880,24 @@
    "has_text": true
   },
   {
+   "id": "zoe-stakeholder-consultation-reducing-disparities",
+   "file": "zoe-stakeholder-consultation-reducing-disparities.md",
+   "priority": 1,
+   "missing": [
+    "summary (only its opening text is shown)",
+    "authors (or issuing organisation)",
+    "type"
+   ],
+   "title": "8th Cohesion Report: Economic Convergence within the EU",
+   "authors": [],
+   "year": 2021,
+   "type": null,
+   "language": null,
+   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf",
+   "listed_on": null,
+   "has_text": true
+  },
+  {
    "id": "5-point-plan-eu-industrial-policy",
    "file": "5-point-plan-eu-industrial-policy.md",
    "priority": 2,
@@ -2388,6 +2255,25 @@
    "type": null,
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_Towards-Europe.pdf",
+   "listed_on": null,
+   "has_text": true
+  },
+  {
+   "id": "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-202",
+   "file": "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-2021-final.md",
+   "priority": 2,
+   "missing": [
+    "summary (only an excerpt from its introduction is shown)",
+    "year",
+    "authors (or issuing organisation)",
+    "type"
+   ],
+   "title": "A compass towards 2030 (presentation slides)",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf",
    "listed_on": null,
    "has_text": true
   },
@@ -3076,6 +2962,44 @@
    "has_text": true
   },
   {
+   "id": "thesispaper-policylab-191129",
+   "file": "thesispaper-policylab-191129.md",
+   "priority": 3,
+   "missing": [
+    "summary (an excerpt from its own summary is shown meanwhile)",
+    "year",
+    "authors (or issuing organisation)",
+    "type"
+   ],
+   "title": "ZOE identifies leverage points for sustainable prosperity",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ThesisPaper_PolicyLab_191129.pdf",
+   "listed_on": null,
+   "has_text": true
+  },
+  {
+   "id": "thesispaper-policylab-final",
+   "file": "thesispaper-policylab-final.md",
+   "priority": 3,
+   "missing": [
+    "summary (an excerpt from its own summary is shown meanwhile)",
+    "year",
+    "authors (or issuing organisation)",
+    "type"
+   ],
+   "title": "Sustainable Prosperity made in Europe",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ThesisPaper_PolicyLab_final.pdf",
+   "listed_on": null,
+   "has_text": true
+  },
+  {
    "id": "unified-industrial-strategy-for-the-eu",
    "file": "unified-industrial-strategy-for-the-eu.md",
    "priority": 3,
@@ -3414,6 +3338,25 @@
    "type": null,
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Mobility-in-a-Carbon-Neutral-Europe.pdf",
+   "listed_on": null,
+   "has_text": true
+  },
+  {
+   "id": "zoe-policy-brief-6-a-coherent-green-deal",
+   "file": "zoe-policy-brief-6-a-coherent-green-deal.md",
+   "priority": 3,
+   "missing": [
+    "summary (an excerpt from its own summary is shown meanwhile)",
+    "type"
+   ],
+   "title": "A coherent Green Deal",
+   "authors": [
+    "Hafele J., Bettin S., and Barth J."
+   ],
+   "year": 2021,
+   "type": null,
+   "language": null,
+   "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf",
    "listed_on": null,
    "has_text": true
   },

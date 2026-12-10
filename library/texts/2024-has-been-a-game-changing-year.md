@@ -1,7 +1,7 @@
 ---
 id: "2024-has-been-a-game-changing-year"
 title: "2024 has been a game-changing year"
-authors: ""
+authors: "Dirth, Elizabeth; Hafele, Jakob"
 year: "2024"
 source_file: "2024-has-been-a-game-changing-year.md"
 pages: "1"

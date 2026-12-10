@@ -1,6 +1,6 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-10 16:44 UTC.
+198 documents. Built 2026-12-10 16:47 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## growth-miracle-or-endangered-development
@@ -17,9 +17,10 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## 20-innovative-and-inpatient-care-facilities-for-the-elderly-
 **Unknown (2019). 20 innovative and inpatient care facilities for the elderly are project partners.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/20-innovative-and-inpatient-care-facilities-for-the-elderly-are-project-partners/
-- Excerpt (from the document's opening, not a curated summary): In the project "Sustainable Care for the Elderly", ZOE was able to win over more than 20 innovative lighthouse facilities for inpatient care for the elderly as interview and project partners. These are characterised by their forward-looking approaches to solutions with regard to employee participation, their innovative work and duty schedule design and their special management culture. The “Sustainable Care” project identifies innovative inpatient care facilities for the elderly that want to create excellent working conditions for their nursing staff.
+- Keywords: elderly care, inpatient care, nursing staff, working conditions, Sustainable Care project, best practice, Germany
+- Summary (written by Claude from the document): Announces that ZOE's "Sustainable Care for the Elderly" project recruited more than 20 innovative inpatient care facilities as interview and project partners. The facilities were chosen for forward-looking approaches to employee participation, work and duty-schedule design, and management culture. The project identifies facilities that aim to create excellent working conditions for nursing staff and presents them in a best-practice brochure produced with Elisabeth Scharfenberg, former care policy spokeswoman of the Greens in the Bundestag.
 
 ## dr-christoph-gran-at-directorate-general-for-research-and-in
 **Unknown (2019). Dr Christoph Gran at Directorate-General for Research and Innovation.**
@@ -165,6 +166,12 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_Policy_Reducing_Emissions_WEB_3-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): This report makes the case that a policy landscape which equitably supports sustainable lifestyles is an integral part of the path towards achieving the European Union’s climate goals. While renewable energy, efficiency improvements, and technological advancement are all critical elements of Europe’s climate strategy, lifestyle changes are also essential in order to achieve a rapid enough transition. Changing our ways of living has enormous potential to reduce emissions and to help close the gap between the current level of emissions and the much lower level necessary to achieve the 1.5 °C target set in the Paris Agreement.
 
+## zoe-policy-brief-6-a-coherent-green-deal
+**Hafele J., Bettin S., and Barth J. (2021). A coherent Green Deal.**
+- Added from website: 2026-12-10 | Full text: yes (11 pages)
+- Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf
+- Excerpt (from the document's own summary, not a curated summary): As Europe recovers from the COVID-19 pandemic, the Recovery and Resilience Facility (RRF) and European Green Deal present policymakers with an excellent opportunity to develop strategies that will help the EU mitigate or adapt to future crises. In order to create policies that work as they design the measures and instruments to build this recovery, it is essential that policymakers consider the interlinkages and synergies between policy objectives for policy coherence across sectors and consistency in the final policy instruments.
+
 ## zoe-policy-brief-feasibility-211130
 **Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J. (2021). Fiscal Policy for a Thriving Europe (this current version).**
 - Added from website: 2026-12-10 | Full text: yes (37 pages)
@@ -188,6 +195,12 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Added from website: 2026-12-10 | Full text: yes (55 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_Towards-Europe.pdf
 - Excerpt (from the document's introduction, not a curated summary): With the COVID-19 crisis, the political focus in Europe is on the need to build back better for a resilient and regenerative economy and to focus on securing the health of citizens. In the State of the Union speech 2021 “Strengthening the soul of the Union”1, the focus is on demonstrating to EU citizens the positive impact of the EU on their daily life. Approaching COP26, the European Commission will need to communicate the results of its work for the mid-term mandate and show how Europe is delivering on its priorities as a leader in tackling climate change in a “European Way” that links this to the quest of promoting systemic change, the Social Pillar and economic resilience.
+
+## zoe-stakeholder-consultation-reducing-disparities
+**Unknown (2021). 8th Cohesion Report: Economic Convergence within the EU.**
+- Added from website: 2026-12-10 | Full text: yes (3 pages)
+- Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf
+- Excerpt (from the document's opening, not a curated summary): ZOE Institute for Future-Fit Economies welcomes the initiative by the commission to analyse the trends and challenges for socio-economic cohesion within the 8" cohesion report. With our feedback we want to highlight three key dimensions which we deem essential for the achievement of economic, social and territorial cohesion in the EU: Setting appropriate objectives for resilient economic development, measuring what matters for economic convergence and creating a playing field that favours convergence between EU Regions. “We must lay the foundations of a healthier economy [...] an economy that is more focused on the wellbeing of people.
 
 ## building-our-common-future-zoe-report-2022
 **Dirth, E., Kormann da Silva, N. (2022). Building Our Common Future.**
@@ -389,16 +402,18 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Excerpt (from the document's opening, not a curated summary): Transparenz Wir sind dankbar für die Unterstützung unserer Förderer, welche diese Arbeit möglich machen. Titelbild Igor Starkov, pexels.com Urheberrecht © ZOE Institut für zukunftsfähige Ökonomien, 2023 Die in diesem Dokument geäußerten Ansichten sind die der AutorInnen und stellen nicht die offizielle Position des ZOE Instituts für zukunftsfähige Ökonomien dar. Diese Publikation und ihr Inhalt dürfen unter Angabe der Referenzquelle vervielfältigt werden. 3 | S e i t e Drei W-Fragen der Industriepolitik: Wer? Wofür? Wie? Ein Rahmen für zielgerichtete staatliche Unterstützung für ein zukunftsfähiges Deutschland Eine rasche industrielle Transformation birgt großes Potenzial für Deutschland.
 
 ## 2024-has-been-a-game-changing-year
-**Unknown (2024). 2024 has been a game-changing year.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+**Dirth, Elizabeth; Hafele, Jakob (2024). 2024 has been a game-changing year.**
+- Type: news post | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/2024-has-been-a-game-changing-year/
-- Excerpt (from the document's opening, not a curated summary): In this end-of-year message, our directors Elizabeth Dirth and Jakob Hafele , look back on the changes of 2024 and ahead to the challenges of 2025. This year, elections took place in 64 countries around the world ushering in changed global geopolitical dynamics. At home we saw the beginning of a new institutional cycle in the EU, a fresh set of EU Commissioners, and updated political priorities for the next five years. At ZOE Institute we are looking ahead to 2025 with both optimism and trepidation.
+- Keywords: end-of-year message, EU institutional cycle, Clean Industrial Deal, polarisation, civil society, just green transition, think tanks
+- Summary (written by Claude from the document): End-of-year message in which ZOE's directors look back on 2024 and ahead to 2025. They see opportunities in the new EU institutional cycle, such as a Clean Industrial Deal, a stronger culture of preparedness and the next EU budget, but voice concern about rising polarisation, the normalisation of extreme views and a shrinking space for civil society. They warn that achievements of the previous cycle could be traded away, and argue that the space for new ideas and long-term approaches to a just, green transition is under threat.
 
 ## a-new-eu-commisioner-for-intergenerational-fairness
-**Unknown (2024). A new EU Commisioner for Intergenerational Fairness.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+**ZOE Institute for Future-fit Economies (2024). A new EU Commisioner for Intergenerational Fairness.**
+- Type: press statement | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/a-new-eu-commisioner-for-intergenerational-fairness/
-- Excerpt (from the document's opening, not a curated summary): In her speech to the European Parliament in Strasbourg, European Commission President designate, Ursula von der Leyen, has announced she intends to appoint a Commissioner with responsibilities for ‘intergenerational fairness’. Responding to von der Leyen’s priorities for 2024-9 published today in conjunction with the speech , Elizabeth Dirth, Managing Director of the ZOE Institute for Future-Fit Economies said: “The European Union is at its heart a long-term project – by creating a position dedicated to intergenerational fairness Ursula von der Leyen is taking action to get out of permanent crisis-management mode and better balance short-term and long-term thinking for present and future ...
+- Keywords: intergenerational fairness, European Commission, Ursula von der Leyen, future generations, short-termism, Sophie Howe, Wales
+- Summary (written by Claude from the document): Press statement responding to Ursula von der Leyen's July 2024 announcement that the next European Commission will include a Commissioner responsible for intergenerational fairness. ZOE's Managing Director Elizabeth Dirth welcomes the move as a step away from permanent crisis management and argues the role needs clear leadership, a cross-cutting remit and the power to check policy and investment decisions for their impact on future generations. Former Future Generations Commissioner for Wales Sophie Howe adds supporting comments, and the statement points to ZOE's proposed priorities for the role.
 
 ## a-new-social-contract-a-way-to-wellbeing-for-all
 **Unknown (2024). A new social contract – a way to wellbeing for all?**
@@ -1086,13 +1101,15 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## thesispaper-policylab-191129
 **Unknown (n.d.). ZOE identifies leverage points for sustainable prosperity.**
-- Added from website: 2026-12-10 | Full text: no (catalog entry only)
+- Added from website: 2026-12-10 | Full text: yes (6 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ThesisPaper_PolicyLab_191129.pdf
+- Excerpt (from the document's own summary, not a curated summary): The agenda of the new Commission displays the intention to adjust the concept of prosperity by focusing political action on sustainability and well-being. We have defined ten leverage points that could assist the pursuit of sustainable prosperity, through ensuring that ecological and social objectives hold the same weight as economic policy objectives. In doing so, the EU could lead the way in reducing the dependency of policymaking on economic growth. a . we Sustainable institute for Prosperity future-fit qn made in Europe economies The.window.of.opportunity.is now: Redefining prosperity to tackle today’s challenges Today, the European Union faces historically unique challenges.
 
 ## thesispaper-policylab-final
 **Unknown (n.d.). Sustainable Prosperity made in Europe.**
-- Added from website: 2026-12-10 | Full text: no (catalog entry only)
+- Added from website: 2026-12-10 | Full text: yes (6 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ThesisPaper_PolicyLab_final.pdf
+- Excerpt (from the document's own summary, not a curated summary): The agenda of the new Commission displays the intention to adjust the concept of prosperity by focusing political action on sustainability and well-being. We have defined ten leverage points that can assist the pursuit of sustainable prosperity, through ensuring that ecological and social objectives hold the same weight as economic policy objectives. In doing so, the EU can lead the way in reducing the dependency of policymaking on economic growth. a . we Sustainable institute for Prosperity future-fit qn made in Europe economies The.window.of.opportunity.is now: Redefining prosperity to tackle today’s challenges Today, the European Union faces historically unique challenges.
 
 ## tilting-the-scale
 **Unknown (n.d.). Tilting the Scale.**
@@ -1179,23 +1196,11 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Fiscal_Reform_Webinar_ppt_221103.pdf
 - Excerpt (from the document's opening, not a curated summary): gh? Rethinking EU economic governance Integrate climate risks in debt sustainability analysis Binding requirements and targets for the quality of public finances at national level (Brachet and Suttor-Sorrel 2022) Centralised fiscal capacity at EU level Conclusion • debt target and debt adjustment speed determine the impact of an expenditure rule • deductible investments and cap determine the impact of a golden rule • reform of the EU economic governance framework that goes beyond the revision of existing fiscal rules A consensus about reform of fiscal rules is a necessary but not sufficient condition for achieving the green and just transition References 1 European Commission (2022).
 
-## zoe-policy-brief-6-a-coherent-green-deal
-**Unknown (n.d.). A coherent Green Deal.**
-- Added from website: 2026-12-10 | Full text: yes (11 pages)
-- Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf
-- No summary yet. Opening text: “ ” “ ” ’ ‘ ’ “ ‘ ’ • • …...
-
-## zoe-stakeholder-consultation-reducing-disparities
-**Unknown (n.d.). 8th Cohesion Report: Economic Convergence within the EU.**
-- Added from website: 2026-12-10 | Full text: yes (3 pages)
-- Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf
-- No summary yet. Opening text: • • •...
-
 ## zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-202
 **Unknown (n.d.). A compass towards 2030 (presentation slides).**
 - Added from website: 2026-12-10 | Full text: yes (28 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf
-- Excerpt (from the document's introduction, not a curated summary): to a beyond GDP dashboard, inspired by the Doughnut Economics Framework EESC Hearing, 3 November 2021 Jonathan Barth Managing director at ZOE-Institute for Future-fit Economies *See justification of targets in the supplementary information EU target Scientific target Absolute target (e.g. 0 or 100%) Average of top 5 performers *See justification of targets in the supplementary information EU target Scientific target Absolute target (e.g. 0 or 100%) Average of top 5 performers [%] EU target Scientific target Absolute target (e.g. 0 or 100%) Average of top 5 performers *See justification of targets in the supplementary information
+- Excerpt (from the document's introduction, not a curated summary): to a beyond GDP dashboard, inspired by the Doughnut Economics Framework EESC Hearing, 3 November 2021 Jonathan Barth Managing director at ZOE-Institute for Future-fit Economies , institute for 4 e future-fit / economies Climate change is happening now 44 © Christoph Hardt/Future Ima imago images institute for future-fit economies The beyond GDP mission: shaping a regenerative, resilient wellbeing economy N e Z wy ¥ Resilience Wellbeing A compass towards a regenerative, _ resilient wellbeing economy? State of play: Current dashboards not suited to address these needs Seen ee nen | gl ale [2] ||: -|%|.
 
 ## zoe-wwf-report-210121
 **Unknown (n.d.). Building a Resilient Economy.**
