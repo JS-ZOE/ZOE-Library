@@ -1,6 +1,6 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-10 15:39 UTC.
+198 documents. Built 2026-12-10 15:47 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## 20-innovative-and-inpatient-care-facilities-for-the-elderly-
@@ -52,11 +52,12 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Link: https://zoe-institut.de/en/news/a-new-social-contract-a-way-to-wellbeing-for-all/
 - No summary yet. Opening text: # A new social contract – a way to wellbeing for all? Source: https://zoe-institut.de/en/news/a-new-social-contract-a-way-to-wellbeing-for-all/ A new social contract – a way to wellbeing for all? 04.07.2024 A new social contract – a way to wellbeing for all? In this blog, we discuss how the framework of a social contract can help us understand the crises we’re living through, and explore solutions to them on route towards a good life for all. By Daniela Negruti We all want to be able to look opt...
 
-## a-review-of-macroeconomic-approaches-to-modelling-wellbeing-
+## a-review-of-macroeconomic-approaches-to-modelling
 **Unknown (n.d.). A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
-- Link: https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/
-- No summary yet. Opening text: # A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability Source: https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/ A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability Evaluating their theoretical and methodological strengths and weaknesses In this review of macroeconomic models, the authors gi...
+- Added from website: 2026-12-10 | Full text: yes (84 pages)
+- Link: https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/
+- Listed on: https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/ (document hosted by a partner website)
+- No summary yet. Opening text: D1.2/31-08-2023 2 IMPRINT Authors Kirsten S. Wiebe, SINTEF Fabian Rocha Aponte, SINTEF Raphael Kaufmann, ZOE Institute for Future-fit Economies Dimitrios Lampropoulos, ZOE Institute for Future-fit Economies Acknowledgments We would like to acknowledge valuable feedback from the Review of Metrics and Review of Policies teams and the rest of our consortium partners, as well as Daniel O'Neill, Rob van Eynde, and Kurt Kratena. Please cite as Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D. ...
 
 ## agreed-definition-of-prevention-fgc-slide-deck
 **Unknown (n.d.). A tool for future-oriented bugdeting.**

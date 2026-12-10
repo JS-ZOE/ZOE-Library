@@ -8,6 +8,4 @@ The weekly check could not fetch these documents from partner websites. To add o
 
 The next run links it to its publication and removes it from this list.
 
-| Publication | Document link | Problem | Upload as |
-|---|---|---|---|
-| [A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability](https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/) | https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/ | no PDF found on wisehorizons.world, and the page has too little text to keep (it may need JavaScript or a login) | `documents/manual/a-review-of-macroeconomic-approaches-to-modelling.pdf` |
+Nothing to upload by hand right now.
