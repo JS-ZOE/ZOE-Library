@@ -1,0 +1,2935 @@
+{
+ "http://hdr.undp.org/sites/default/files/hdr2020.pdf": {
+  "attempts": 2,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "equitable-1-5-degree-lifestyles-2",
+  "reason": "hdr.undp.org refused access (status 403): it may block automated downloads or need a login",
+  "status": "failed",
+  "via": "https://zoe-institut.de/publication/equitable-1-5-degree-lifestyles-3/",
+  "via_title": "Equitable 1.5 Degree Lifestyles"
+ },
+ "https://doi.org/10.1016/j.ecolecon.2017.01.017": {
+  "attempts": 1,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe",
+  "reason": "doi.org refused access (status 403): it may block automated downloads or need a login",
+  "status": "failed",
+  "via": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
+  "via_title": "Consistency and stability analysis of models of a monetary growth imperative"
+ },
+ "https://doi.org/10.1016/j.strueco.2019.07.012": {
+  "attempts": 1,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "growth-imperatives-substantiating-a-contested-concept",
+  "reason": "doi.org refused access (status 403): it may block automated downloads or need a login",
+  "status": "failed",
+  "via": "https://zoe-institut.de/en/publication/growth-imperatives-substantiating-a-contested-concept/",
+  "via_title": "Growth imperatives: Substantiating a contested concept"
+ },
+ "https://doi.org/10.1016/j.techsoc.2019.101181": {
+  "attempts": 1,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "an-offer-you-cant-refuse-enhancing-personal-productivity-through-effic",
+  "reason": "doi.org refused access (status 403): it may block automated downloads or need a login",
+  "status": "failed",
+  "via": "https://zoe-institut.de/en/publication/an-offer-you-cant-refuse-enhancing-personal-productivity-through-efficiency-consumption/",
+  "via_title": "An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’"
+ },
+ "https://doi.org/10.1080/00213624.2017.1320510": {
+  "attempts": 1,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "growth-miracle-or-endangered-development",
+  "reason": "doi.org refused access (status 403): it may block automated downloads or need a login",
+  "status": "failed",
+  "via": "https://zoe-institut.de/en/publication/growth-miracle-or-endangered-development/",
+  "via_title": "Growth Miracle or Endangered Development?"
+ },
+ "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact": {
+  "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner-page",
+  "last_checked": "2026-12-10",
+  "manual_stem": "designing-the-european-competitiveness-fund-for-lasting-impact",
+  "sha256": "a641abd670dc8df1c7e9ceff70dc74a0704f7f4cdf899e466337ea18974e11d9",
+  "status": "ok",
+  "title": "Designing the European Competitiveness Fund for lasting impact",
+  "via": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
+  "via_title": "Designing the European Competitiveness Fund for lasting impact"
+ },
+ "https://futuregenerations.wales/cym/wp-content/uploads/2026/10/Agreed-Definition-of-Prevention-FGC-Slide-Deck.pdf": {
+  "etag": null,
+  "file": "agreed-definition-of-prevention-fgc-slide-deck.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Thu, 22 Oct 2026 13:01:35 GMT",
+  "length": "5939101",
+  "manual_stem": "future-generations-preventative-budget-mapping-tool",
+  "sha256": "635a84d31acdafd67720b4452648135f3e0b7e2145a3ac164adfaee7e249cc5f",
+  "title": "A tool for future-oriented bugdeting",
+  "via": "https://zoe-institut.de/en/publication/future-generations-preventative-budget-mapping-tool/",
+  "via_title": "A tool for future-oriented bugdeting"
+ },
+ "https://futuregenerations.wales/do/tools/prevention/future-generations-preventative-budget-mapping-tool/": {
+  "document": "https://futuregenerations.wales/cym/wp-content/uploads/2026/10/Agreed-Definition-of-Prevention-FGC-Slide-Deck.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "future-generations-preventative-budget-mapping-tool",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/future-generations-preventative-budget-mapping-tool/",
+  "via_title": "A tool for future-oriented bugdeting"
+ },
+ "https://mapsresearch.eu/cms/wp-content/uploads/2026/03/Policy_Brief_Rethinking_Public_Policy_Through_an_Intersectional_Lens_MAPS-1.pdf": {
+  "etag": "\"671c9-64c3295f19168\"",
+  "file": "policy-brief-rethinking-public-policy-through-an-intersectional-lens-m.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Wed, 04 Mar 2026 13:13:27 GMT",
+  "length": "422345",
+  "manual_stem": "rethinking-public-policy-through-an-intersectional-lens",
+  "sha256": "f759e16bd8f1b0a0556cf2efa9c4a6873771562a03201ed00f63341bc8bde04f",
+  "title": "Rethinking public policy through an intersectional lens",
+  "via": "https://zoe-institut.de/en/publication/rethinking-public-policy-through-an-intersectional-lens/",
+  "via_title": "Rethinking public policy through an intersectional lens"
+ },
+ "https://mapsresearch.eu/publications/rethinking-public-policy-through-an-intersectional-lens/": {
+  "document": "https://mapsresearch.eu/cms/wp-content/uploads/2026/03/Policy_Brief_Rethinking_Public_Policy_Through_an_Intersectional_Lens_MAPS-1.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "rethinking-public-policy-through-an-intersectional-lens",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/rethinking-public-policy-through-an-intersectional-lens/",
+  "via_title": "Rethinking public policy through an intersectional lens"
+ },
+ "https://mergeproject.eu/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/": {
+  "document": "https://mergeproject.eu/wp-content/uploads/2026/04/Deliverable-5.1-v1.1.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "data-harmonisation-and-collection-for-wellbeing-and-sustainability-ind",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/",
+  "via_title": "Data harmonisation and collection for wellbeing and sustainability indicators"
+ },
+ "https://mergeproject.eu/publications-consolidation-metrics/": {
+  "document": "https://mergeproject.eu/wp-content/uploads/2024/09/Are-Beyond-GDP-metrics-converging-D1.1.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "are-beyond-gdp-metrics-converging",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/are-beyond-gdp-metrics-converging/",
+  "via_title": "Are Beyond-GDP metrics converging?"
+ },
+ "https://mergeproject.eu/survey-report/": {
+  "document": "https://mergeproject.eu/wp-content/uploads/2024/11/MERGE-D4.1-Survey-report.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "a-survey-report-on-the-perceptions-on-beyond-gdp-approach",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/a-survey-report-on-the-perceptions-on-beyond-gdp-approach/",
+  "via_title": "A Survey Report on the Perceptions on Beyond-GDP Approach"
+ },
+ "https://mergeproject.eu/synthesis/": {
+  "document": "https://mergeproject.eu/wp-content/uploads/2024/11/D1.3_Meta-synthesis-PDF-.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclu",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclusive-wellbeing-future/",
+  "via_title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2024/09/Are-Beyond-GDP-metrics-converging-D1.1.pdf": {
+  "etag": "\"66d495f4-2cec5c\"",
+  "file": "are-beyond-gdp-metrics-converging-d1-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Sun, 01 Sep 2024 16:27:32 GMT",
+  "length": "2944092",
+  "manual_stem": "are-beyond-gdp-metrics-converging",
+  "sha256": "4632dfb8fab7c84e833f1ca435c81f185104f0e16fbacc07aa879b9effc67edb",
+  "title": "Are Beyond-GDP metrics converging?",
+  "via": "https://zoe-institut.de/en/publication/are-beyond-gdp-metrics-converging/",
+  "via_title": "Are Beyond-GDP metrics converging?"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2024/11/D1.3_Meta-synthesis-PDF-.pdf": {
+  "etag": "\"6724e647-4f7ea5\"",
+  "file": "d1-3-meta-synthesis-pdf.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Fri, 01 Nov 2024 14:31:35 GMT",
+  "length": "5209765",
+  "manual_stem": "a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclu",
+  "sha256": "b53e4096e5fbcb92f1b067027c7d4814e40114755b2acf8677efb81a5e8d6195",
+  "title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?",
+  "via": "https://zoe-institut.de/en/publication/a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclusive-wellbeing-future/",
+  "via_title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2024/11/MERGE-D4.1-Survey-report.pdf": {
+  "etag": "\"6724ea4a-297f67\"",
+  "file": "merge-d4-1-survey-report.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Fri, 01 Nov 2024 14:48:42 GMT",
+  "length": "2719591",
+  "manual_stem": "a-survey-report-on-the-perceptions-on-beyond-gdp-approach",
+  "sha256": "d8e5549978ecc5e180d963c5fdf3bcf95d2a6a03c62f439f1a346cec12ced4e1",
+  "title": "A Survey Report on the Perceptions on Beyond-GDP Approach",
+  "via": "https://zoe-institut.de/en/publication/a-survey-report-on-the-perceptions-on-beyond-gdp-approach/",
+  "via_title": "A Survey Report on the Perceptions on Beyond-GDP Approach"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2026/04/Deliverable-5.1-v1.1.pdf": {
+  "etag": "\"69d4cd21-1ae3b7\"",
+  "file": "deliverable-5-1-v1-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Tue, 07 Apr 2026 09:23:45 GMT",
+  "length": "1762231",
+  "manual_stem": "data-harmonisation-and-collection-for-wellbeing-and-sustainability-ind",
+  "sha256": "fba8e2b07ca592132b2b974d161a286af3a88e358bf464f575ec452248f7796d",
+  "title": "Data harmonisation and collection for wellbeing and sustainability indicators",
+  "via": "https://zoe-institut.de/en/publication/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/",
+  "via_title": "Data harmonisation and collection for wellbeing and sustainability indicators"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2026/07/MERGE_Summary-of-EU-and-UN-policy-engagement.pdf": {
+  "etag": "\"6a706cb2-1215e8\"",
+  "file": "merge-summary-of-eu-and-un-policy-engagement.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 03 Aug 2026 10:25:54 GMT",
+  "length": "1185256",
+  "manual_stem": "summary-merge-eu-un-policy-engagement",
+  "sha256": "cf373da018350b857931dac21f5ac564c55178e22a5b2b06aa8009ab36be4b9b",
+  "status": "ok",
+  "title": "MERGE – measuring what matters: EU and UN policy engagement",
+  "via": "https://zoe-institut.de/en/publication/summary-merge-eu-un-policy-engagement/",
+  "via_title": "MERGE – measuring what matters: EU and UN policy engagement"
+ },
+ "https://mergeproject.eu/wp-content/uploads/2026/08/MERGE_Overview-of-technical-deep-dives.pdf": {
+  "etag": "\"6a6d1a01-189c75\"",
+  "file": "merge-overview-of-technical-deep-dives.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Fri, 31 Jul 2026 21:56:17 GMT",
+  "length": "1612917",
+  "manual_stem": "merge-technical-data-deep-dives",
+  "sha256": "cef0a771f6d80db239ba6c121172eb315dd138a106fd4ff606fe6e611e0476a5",
+  "status": "ok",
+  "title": "MERGE – measuring what matters: Technical and data deep dives",
+  "via": "https://zoe-institut.de/en/publication/merge-technical-data-deep-dives/",
+  "via_title": "MERGE – measuring what matters: Technical and data deep dives"
+ },
+ "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/": {
+  "attempts": 1,
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "a-review-of-macroeconomic-approaches-to-modelling",
+  "reason": "no PDF found on wisehorizons.world, and the page has too little text to keep (it may need JavaScript or a login)",
+  "status": "failed",
+  "via": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
+  "via_title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability"
+ },
+ "https://wisehorizons.world/tilting-the-scale/": {
+  "file": "tilting-the-scale.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner-page",
+  "last_checked": "2026-12-10",
+  "manual_stem": "tilting-the-scale",
+  "sha256": "c36ca66e16042fd0731c56e536470555162875931ff406cb1077b486dcc2bb7e",
+  "status": "ok",
+  "title": "Tilting the Scale",
+  "via": "https://zoe-institut.de/en/publication/tilting-the-scale/",
+  "via_title": "Tilting the Scale"
+ },
+ "https://www.boell.de/de/2024/12/10/industriepolitik-neu-denken": {
+  "file": "industriepolitik-neu-denken-warum-gute-arbeitsplatze-im-zentrum-stehen.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner-page",
+  "last_checked": "2026-12-10",
+  "manual_stem": "industriepolitik-neu-denken-warum-gute-arbeitsplaetze-im-zentrum-stehe",
+  "sha256": "55f0004b5bad105a0bc1485dacaed19d2736ba79ec6d1ca07e55bdd7e0874cfb",
+  "status": "ok",
+  "title": "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten",
+  "via": "https://zoe-institut.de/publication/industriepolitik-neu-denken-warum-gute-arbeitsplaetze-im-zentrum-stehen-sollten/",
+  "via_title": "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten"
+ },
+ "https://www.swins.eu/eu-law-social-services/": {
+  "document": "https://www.swins.eu/wp-content/uploads/2026/07/D2.2-Legal-Mapping_layout.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "swins-legal-mapping",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/swins-legal-mapping/",
+  "via_title": "SWINS: Legal Mapping"
+ },
+ "https://www.swins.eu/wp-content/uploads/2026/07/D2.2-Legal-Mapping_layout.pdf": {
+  "etag": null,
+  "file": "d2-2-legal-mapping-layout.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": "Fri, 24 Jul 2026 15:45:18 GMT",
+  "length": "8475384",
+  "manual_stem": "swins-legal-mapping",
+  "sha256": "066464df90d3ce33184443e4518f7ce326439bd96a1e3b77b95061595a587b45",
+  "status": "ok",
+  "title": "SWINS: Legal Mapping",
+  "via": "https://zoe-institut.de/en/publication/swins-legal-mapping/",
+  "via_title": "SWINS: Legal Mapping"
+ },
+ "https://zenodo.org/records/12731602": {
+  "document": "https://zenodo.org/records/12731602/files/A%20European%20Agenda%20To%20Navigate%20Uncertain%20Times.pdf",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "manual_stem": "a-european-agenda-to-navigate-uncertain-times",
+  "status": "ok",
+  "via": "https://zoe-institut.de/en/publication/a-european-agenda-to-navigate-uncertain-times/",
+  "via_title": "A European agenda to navigate uncertain times"
+ },
+ "https://zenodo.org/records/12731602/files/A%20European%20Agenda%20To%20Navigate%20Uncertain%20Times.pdf": {
+  "etag": null,
+  "file": "a-20european-20agenda-20to-20navigate-20uncertain-20times.md",
+  "first_seen": "2026-12-10",
+  "kind": "partner",
+  "last_checked": "2026-12-10",
+  "last_modified": null,
+  "length": "2000210",
+  "manual_stem": "a-european-agenda-to-navigate-uncertain-times",
+  "sha256": "6ddf3f202c8db4bba4bf849d6ccd7dd1a8ec99faeefe0a650717860a9f1b8bab",
+  "title": "A European agenda to navigate uncertain times",
+  "via": "https://zoe-institut.de/en/publication/a-european-agenda-to-navigate-uncertain-times/",
+  "via_title": "A European agenda to navigate uncertain times"
+ },
+ "https://zoe-institut.de/en/news/20-innovative-and-inpatient-care-facilities-for-the-elderly-are-project-partners/": {
+  "file": "20-innovative-and-inpatient-care-facilities-for-the-elderly-are-projec.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "d8dc34044911cc6390f6cf6e625dc99570aa1b9f8dbe571d437735e6ea908be7",
+  "title": "20 innovative and inpatient care facilities for the elderly are project partners",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/2024-has-been-a-game-changing-year/": {
+  "file": "2024-has-been-a-game-changing-year.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "081e6f1a0a489cc52d5ba230885ec8ce73cc910dfe37b9a502b086e38912c2a9",
+  "title": "2024 has been a game-changing year",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/a-new-eu-commisioner-for-intergenerational-fairness/": {
+  "file": "a-new-eu-commisioner-for-intergenerational-fairness.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "add467974f1c255a7d79b123c0bf57b911fec18f85fd5848aef3686f5b1e02b6",
+  "title": "A new EU Commisioner for Intergenerational Fairness",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-economy/": {
+  "file": "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-ec.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "56362bcf324958ac66d51c4293687ce310785b6a0e81f87fe8f57b449c3707e6",
+  "title": "A new fiscal era in Germany: a chance for democracy and a future-fit economy?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/a-new-social-contract-a-way-to-wellbeing-for-all/": {
+  "file": "a-new-social-contract-a-way-to-wellbeing-for-all.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "e22822bb4bbac84d0e0a68bbb8a5c3506f3f9901ec62af87dda68c653a3b4d37",
+  "title": "A new social contract  – a way to wellbeing for all?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/beyond-growth-2023-conference-a-journal/": {
+  "file": "beyond-growth-2023-conference-a-journal.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "2058e3a659de1f2c6a7c86ff6728c57e0514679a38e84f962d120f23ffe269d5",
+  "title": "Beyond Growth 2023 Conference – a journal",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/building-back-better-a-promise-fulfilled/": {
+  "file": "building-back-better-a-promise-fulfilled.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "5aa9cd0e474cd32e538e5a0f6b5e902477c55460d054228f714e52ba15cf8a6f",
+  "title": "‘Building back better’: a promise fulfilled?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/citizen-engagement-and-trust-in-building-long-term-action/": {
+  "file": "citizen-engagement-and-trust-in-building-long-term-action.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "9a138e755801af95c9b1d76fbbaafd7e280796f8b9323dc17c500d01388119a8",
+  "title": "Citizen engagement and trust in building long-term action",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/descending-from-the-un-summit-of-the-future/": {
+  "file": "descending-from-the-un-summit-of-the-future.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "ef8bd98df59f6bc83d2e83d54d1ac39a7fa49441e7738780beea8c29c05240c5",
+  "title": "Descending from the UN Summit of the Future",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/dr-christoph-gran-at-directorate-general-for-research-and-innovation/": {
+  "file": "dr-christoph-gran-at-directorate-general-for-research-and-innovation.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "dc035bec6b0958f550555092852ae049f03a258cf14c7f77bc1839bf17a57d98",
+  "title": "Dr Christoph Gran at Directorate-General for Research and Innovation",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy/": {
+  "file": "draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "c9118e377fd12aa3e7c023c007339d95781bd98f16828bb3379b3f554c1d2138",
+  "title": "Draghi competitiveness report not a blueprint for a future-fit economy",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/economic-policy-is-crucial-in-the-fight-against-fascism-in-germany/": {
+  "file": "economic-policy-is-crucial-in-the-fight-against-fascism-in-germany.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f6eafbaecf2b9382a4fa187b868ae2cc7f27ff2d981741a147588f65e8bc2afc",
+  "title": "Economic policy is crucial in the fight against fascism in Germany",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/economic-transformation-for-intergenerational-fairness/": {
+  "file": "economic-transformation-for-intergenerational-fairness.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "dc645ae70b963dfedc9d26814cd6102eae8efb8f808da553e7d4c59c275eb5a3",
+  "title": "Economic transformation for intergenerational fairness",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/eu-clean-transition-dialogues/": {
+  "file": "eu-clean-transition-dialogues.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "8d802606f0ccfb99a5a0d3dfd0544259c857de1fec08b4eb5460a63d3f3f2679",
+  "title": "EU clean transition dialogues",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/first-meeting-of-the-energy-independence-council-for-a-long-term-strategy-for-germanys-gas-phase-out/": {
+  "file": "first-meeting-of-the-energy-independence-council-for-a-long-term-strat.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "3c2ffb039ad35e8cb35ec8399aa5789fae1cc03ca7043e5e9a92785a09aa838b",
+  "title": "First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundation/": {
+  "file": "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundat.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "64580db49bb55611571347a6261be40a7b170b107c223018f8872495d57d2275",
+  "title": "'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/future-fit-policy-watch-april-2026/": {
+  "file": "future-fit-policy-watch-april-2026.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "1e066cf856edd9168e1b1572e21a8ebe10d5f3e102f556b4a31438e36d521c2e",
+  "title": "Future-Fit Policy Watch – April 2026",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/future-fit-policy-watch-february-2026/": {
+  "file": "future-fit-policy-watch-february-2026.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "e92c6163cd3fa7981bac0fe34a9769d5aed0d261134be8615892178d3ae5db51",
+  "title": "Future-Fit Policy Watch – February 2026",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/future-fit-policy-watch-july-2026/": {
+  "file": "future-fit-policy-watch-july-2026.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "3cc55279e0c672838c18094b95320f1dc9ec521c398fb4af0bebce019396b314",
+  "title": "Future-Fit Policy Watch – July 2026",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/future-fit-policy-watch-may-2026/": {
+  "file": "future-fit-policy-watch-may-2026.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "d10c715b004db1792cd70ccd03c4e48b6522052453bda95e84ba930876397ca5",
+  "title": "Future-Fit Policy Watch – May 2026",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/future-generations-must-given-seat-table/": {
+  "file": "future-generations-must-be-given-a-seat-at-the-table.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "da9474987a33a0f33392df4426b55ad1bfb4e8848bf019e8839636f156f92a0f",
+  "title": "Future generations must be given a seat at the table",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/geopolitics-requires-decoupling-from-natural-gas/": {
+  "file": "geopolitics-requires-decoupling-from-natural-gas.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "b519212469121710af08677b78dbf11b91623d67865ca27503f147522475e067",
+  "title": "Geopolitics requires decoupling from natural gas",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/germanys-extreme-right-profited-from-economic-decline/": {
+  "file": "germany-s-extreme-right-profited-from-economic-decline.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "3ff695b5b1b43865e2727904bf6422d5a006a12b4682762c8b82267457c7dfe7",
+  "title": "Germany's extreme right profited from economic decline",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/global-experts-call-time-on-gdp/": {
+  "file": "global-experts-call-time-on-gdp.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "5da4ae8f059efc3074070c93c872bb4fef892714cab922fcf39d5d5c1e10a992",
+  "title": "Global experts call time on GDP",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/how-europe-can-fix-its-competitiveness-problem/": {
+  "file": "how-europe-can-fix-its-competitiveness-problem.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "ab44c28da4f5f49dbd74dc26ee649d7dde6374aec779afdd735152283e0e893d",
+  "title": "How Europe can fix its competitiveness problem",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/how-future-fit-next-european-commission/": {
+  "file": "how-future-fit-is-the-next-european-commission.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a1c4a9b96844019553c3bbb5994f6a53d7149c82ab02a5b2687096434d3b03fd",
+  "title": "How future-fit is the next European-Commission?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/how-the-industrial-decarbonisation-bank-can-complement-the-ets/": {
+  "file": "made-for-each-other-how-the-industrial-decarbonisation-bank-can-comple.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "509ba1536c748c2b971f44797f5b43cd6f404a950d32dd1a7b2f38e4d47803c8",
+  "title": "Made for each other: How the Industrial Decarbonisation Bank can complement the ETS",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/in-government-we-trust/": {
+  "file": "in-government-we-trust.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a6846bf647f744903df7f03e1a7f2501b36a8f67b138cc367adf2d9082402aa0",
+  "title": "In government we trust?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/intergenerational-fairness-can-be-a-powerful-positive-force/": {
+  "file": "intergenerational-fairness-can-be-a-powerful-positive-force.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f45a541c065155a1aa3765187d8683325b3cd7b2f45bd5dd91426be4d8652b10",
+  "title": "Intergenerational fairness can be a powerful positive force",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymaking/": {
+  "file": "is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymakin.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "94a9cf09ec5a66188611a7cc843d39000ac634108afc5a4bcd7c6de42a89937f",
+  "title": "Is the EU about to take a step backwards in evidence-based policymaking?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/is-the-new-german-budget-future-fit/": {
+  "file": "is-the-new-german-budget-future-fit.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "ae444a707c87e47db1917050e6bbdafded5f0355264efd4835c7e1b8fff9098b",
+  "title": "Is the new German budget future-fit?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/making-made-in-eu-work-for-workers/": {
+  "file": "making-made-in-eu-work-for-workers.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a09a0b8a952e1cc158fabd8db55d32c2af7f255b1229efd75f9f76efa62ebae9",
+  "title": "Making 'Made in EU' work for workers",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/making-the-voice-of-youth-heard-on-beyond-gdp/": {
+  "file": "making-the-voice-of-youth-heard-on-beyond-gdp.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "e2d2ce4f192037dfa4d56265adb7078dcd4104d5fee5f76d2651f88c53bd9ff5",
+  "title": "Making the voice of youth heard on Beyond GDP",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working/": {
+  "file": "marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "51ab92309425e28d4fc93306ea9c327ca2d13516cc4203d61181a23bbbc35ab1",
+  "title": "‘Marathon not a sprint’ – but EU’s resilience funding seems to be working",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/measuring-the-right-things-reveals-a-stronger-europe/": {
+  "file": "measuring-the-right-things-reveals-a-stronger-europe.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "8d14de13e62326b1c96c9137cc483227cb47a309e01d637a2ddec279ee865d7d",
+  "title": "Measuring the right things reveals a stronger Europe",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/member-states-struggling-to-deliver-systemic-transformation-through-their-nrrps/": {
+  "file": "member-states-struggling-to-deliver-systemic-transformation-through-th.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "d2e250d8736b7b0bb011113b33adee3d534656e2d7a430e8168561dae052cf11",
+  "title": "Member States struggling to deliver systemic transformation through their NRRPs",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/moving-europe-towards-1-5-degree-lifestyles/": {
+  "file": "moving-europe-towards-1-5-degree-lifestyles.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "5565400e7ce425aac611864408beafe6dd21931b18f774e16d3db9d3d7c7a9b3",
+  "title": "Moving Europe towards 1.5-Degree Lifestyles",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-of-permacrisis/": {
+  "file": "new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "8dbbfc5c5331ae40bf67675f55100ce1b432ac3943dc2a7b5a18acb8286f1353",
+  "title": "New commissioner for intergenerational fairness is the EU’s ticket out of permacrisis",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/new-economic-resilience-index-finds-big-differences-in-how-eu-economies-can-handle-crises/": {
+  "file": "new-economic-resilience-index-finds-big-differences-in-how-eu-economie.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "8d89de28f361859943a538246679d6e5f506570008b16e29c39068665b14fb30",
+  "title": "New 'Economic Resilience Index' finds big differences in how EU economies can handle crises",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/one-year-on-from-the-summit-of-the-future/": {
+  "file": "one-year-on-from-the-summit-of-the-future.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f5d8211d129304dd98b3c0783ce6f3107f723bed471df85f71d3210bd8a7fadb",
+  "title": "One year on from the Summit of the Future",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/policy-toolbox-green-finance-investment-barriers/": {
+  "file": "helping-policymakers-mobilise-and-redirect-private-finance-for-the-gre.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "db84430d0fb9df9efa5982d9bf09152e2c5c5e6b0097f23df8100e159ad6a550",
+  "title": "Helping policymakers mobilise and redirect private finance for the green transition – new toolbox",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/reaching-new-heights-at-the-un-summit-of-the-future/": {
+  "file": "reaching-new-heights-at-the-un-summit-of-the-future.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "1633569082fea3aa2792e4db30ae5b9e32755906e58fa9ce362518baa39b3e41",
+  "title": "Reaching new heights at the UN Summit of the Future",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/recommendations-on-the-skills-gap-in-the-german-heating-transition/": {
+  "file": "recommendations-on-the-skills-gap-in-the-german-heating-transition.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "7d8c48ca8820f83140ff55105d933f0e8a5a4fc809bb6c8cbbc79e69c20a3089",
+  "title": "Recommendations on the skills gap in the German heating transition",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/reflecting-on-the-history-of-the-movement-to-care-for-future-generations/": {
+  "file": "the-movement-to-care-for-future-generations.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "0c84eee5f669dc207dd858a93a4bec8e8ae0f08f5e98e0ab3bd8cda3a626923b",
+  "title": "The movement to care for future generations",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/reimagining-models-through-co-creation-connecting-a-sustainable-and-inclusive-wellbeing-vision-to-reality/": {
+  "file": "reimagining-models-through-co-creation-connecting-a-sustainable-and-in.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "0548ed352c476153fbdbc1a34941c918c610c38391625dff4e25e65d47dc27b2",
+  "title": "Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/resurgence-of-industrial-policy/": {
+  "file": "industrial-policy-is-back-and-thats-a-good-thing.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "2d5fb9b916c8b3cf43d29b803d801c55a2ac91a8facf2ade07d0eb53284cc6fa",
+  "title": "Industrial policy is back – and that’s a good thing",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/shaping-intergenerational-fairness/": {
+  "file": "shaping-intergenerational-fairness.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "33940a3abf9893920e63fa8a081d67a1202f628596254a0b31e99b094b7d8647",
+  "title": "Shaping intergenerational fairness",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/simplification-spectacle-a-diversion-from-europes-complex-investment-challenges/": {
+  "file": "simplification-spectacle-a-diversion-from-europe-s-complex-investment-.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "b66298bb14600a0651537a54ddced362a28128a63cf65624b1975bde9e65d240",
+  "title": "Simplification ‘spectacle': a diversion from Europe's complex investment challenges",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresight/": {
+  "file": "sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresigh.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "0106dc95a986d2ed7fc4c4a0bf4859b92e416548e4e4daebe4c1e69d287ad315",
+  "title": "Sustainability and wellbeing front and centre of EU Strategic Foresight",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/sustainable-prosperity-made-in-europe/": {
+  "file": "sustainable-prosperity-made-in-europe.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "587785b45b2fd19ba95ab68ec080bfc80a73fbeeb7d87ce6e987f907cfd0bd94",
+  "title": "Sustainable prosperity - made in Europe",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/thank-you-to-jonathan-barth/": {
+  "file": "thank-you-to-jonathan-barth-as-he-embarks-on-a-new-career-chapter.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "d3d133ddc0f653e8ba902a698f382c6a6d2df396afd94243496f65ef3ef8fa25",
+  "title": "Thank you to Jonathan Barth as he embarks on a new career chapter",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/the-case-for-a-eu-vice-president-for-future-generations/": {
+  "file": "the-case-for-an-executive-vice-president-for-future-generations-in-the.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "9bf12867ff4df5eafcbdef5a1352cae0ebbcb72ac4144871879e55d6e881fac1",
+  "title": "The case for an Executive Vice-President for Future Generations in the next European Commission",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/the-next-eu-budget-a-vehicle-for-wellbeing/": {
+  "file": "the-next-eu-budget-a-vehicle-for-sustainable-and-inclusive-wellbeing.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "3a9d7ac01dcefb107c81655c57c467e5e9c938b955afe242423c0c3975acb36a",
+  "title": "The next EU Budget: a vehicle for sustainable and inclusive wellbeing?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0/": {
+  "file": "the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "991bf24a83b378c3ac5426fa9c6cb9e93865ae6890203127839bb5d2f14c1450",
+  "title": "The Omnibus Package and why the EU needs a Policy Cycle 2.0",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-sectors/": {
+  "file": "the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-se.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "af284df4a461fe007d0128bd9f3a4ea993ba236b18a1279f1f9a9411483ffefa",
+  "title": "The resurgence of industrial policy – safeguarding jobs in future-fit sectors",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/the-zoe-new-economics-fellowship-programme/": {
+  "file": "the-zoe-new-economics-fellowship-programme.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "4d50d5c893d2a2bf57d749109ecdec2272d3ee2438f8f3824e1bd763afec06f7",
+  "title": "The ZOE New Economics Fellowship Programme",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-policy-website-sustainable-prosperity-made-in-europe/": {
+  "file": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-poli.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f7ccdaaf452ae33f245d63862bd481d6581ef08cb503d8fa56a52b31eaf6f04a",
+  "title": "Towards a sustainable Europe: ZOE Institute launches one of a kind policy-website “Sustainable Prosperity made in Europe”",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/understandable-monthly-heating-information-as-a-key-to-reducing-consumption/": {
+  "file": "understandable-monthly-heating-information-as-a-key-to-reducing-consum.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "04b8822c4e3ba8e3abe431015eb573578bf7fc95b8f4054d94d2c316c6c5943a",
+  "title": "Understandable monthly heating information as a key to reducing consumption",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/willkommen-to-sven-christian-kindler/": {
+  "file": "willkommen-to-sven-christian-kindler.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "2432ca77d485664a7d5cc495b84a6ffc7de1313c0bba3109e72b70a94909ef5f",
+  "title": "Willkommen to Sven-Christian Kindler!",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-frontiers-planet-prize/": {
+  "file": "wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-fr.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a4a94d292c0e2f01b271d60120add283f5682e895593062f075d9e6c594539d9",
+  "title": "WISE Horizon’s lead Rutger Hoekstra awarded National Champion of the Frontiers Planet Prize",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-at-the-german-bundestag-and-eu-parliament/": {
+  "file": "zoe-at-the-german-bundestag-and-eu-parliament.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "bccfb101dc5fef9bea385eed24e6ce6165edd52250312a7cb8a094fadfb67dd5",
+  "title": "ZOE at the German Bundestag and EU Parliament",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-comments-on-german-national-strategy-for-sustainable-development/": {
+  "file": "zoe-comments-on-german-national-strategy-for-sustainable-development.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "19dc3ec133d868a8168a2ebfdeb3c05e0a4dd88a3e7ed055ffbf2026d2638f41",
+  "title": "ZOE comments on German National Strategy for Sustainable Development",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-identifies-leverage-points-for-sustainable-prosperity/": {
+  "file": "zoe-identifies-leverage-points-for-sustainable-prosperity.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "0a39a145fe4a5186cae1bcc38e84e607d55d5eb22c3e91290fbc86dea94b290d",
+  "title": "ZOE identifies leverage points for sustainable prosperity",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-institute-published-report-decoupling-debunked/": {
+  "file": "zoe-institute-published-report-decoupling-debunked.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "1e2cec7056da94db17030b2034218819ad88a61984472e475c937802bef61ce7",
+  "title": "ZOE Institute published report \"Decoupling Debunked\"",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-launches-its-newsletter-the-future-fit-economies-update-2/": {
+  "file": "zoe-launches-its-newsletter-the-future-fit-economies-update.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a72c7876d154cc6011059409cfa97aab3b99a78d76f64e5866b851e8406d7f67",
+  "title": "ZOE launches its newsletter: The Future-fit Economies Update",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-organized-policy-lab-with-the-european-commission/": {
+  "file": "zoe-organized-policy-lab-with-the-european-commission.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "58241db2eed860ff7c41d420cbe2926a3985e1b8e0a5a3af2dfd1c6585ea85ea",
+  "title": "ZOE organized policy lab with the European Commission",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-participated-in-the-workshop-about-doughnut4eu/": {
+  "file": "zoe-participated-in-the-workshop-about-doughnut4eu.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "a78a7e13dd9a40d49851b859b054ddb2cdf3551e5099db02fbadb2ac927ee6b7",
+  "title": "ZOE participated in the workshop about \"Doughnut4EU\"",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/news/zoe-research-meeting/": {
+  "file": "zoe-research-meeting.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "4f1d3b44c405ab0def4ab3345efb63e2813c2391f8e3269baaf14acfade36538",
+  "title": "ZOE research meeting",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/1-5-lifestyles-toolkit-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/3339/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/3487/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/3636/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/3776/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/3852/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/5-point-plan-eu-industrial-policy/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-better-response-to-energy-price-spikes/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-coherent-green-deal/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-compass-towards-2030/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-european-agenda-to-navigate-uncertain-times/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-future-fit-recovery/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-proposal-for-an-executive-vice-president-for-future-generations/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/": {
+  "file": "a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "52618c8623ef272debd93b7f549f351d4a7de9551df42abbbaba0a5715e8340b",
+  "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-survey-report-on-the-perceptions-on-beyond-gdp-approach/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclusive-wellbeing-future/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/a-unified-industrial-strategy-for-the-eu/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/an-analysis-of-the-feasibility-and-impact-of-proposals-for-reforming-fiscal-policy-in-the-eu/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/an-eu-blueprint-for-basic-services/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/an-offer-you-cant-refuse-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/an-offer-you-cant-refuse-enhancing-personal-productivity-through-efficiency-consumption/": {
+  "file": "an-offer-you-cant-refuse-enhancing-personal-productivity-through-effic.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "88a3a822200cbd8df34edace4ec02ac7a54cc5a288330db1dd0ff0bef225a980",
+  "title": "An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/applying-economic-resilience-to-fiscal-policy/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/are-beyond-gdp-metrics-converging/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/briefing-a-single-rulebook-for-eu-funds/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/building-back-better/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/building-our-common-future/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/by-disaster-or-by-design/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/competitiveness-coordination-tool/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/": {
+  "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f88c941a81c3ee6d1127d20cc7e4b434cc1d48e8ad17f6e91be123f98603ab71",
+  "title": "Consistency and stability analysis of models of a monetary growth imperative",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/country-brief-unlocking-private-capital-for-germanys-heating-transition/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/decoupling-debunked/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/defining-resilience-in-economic-policymaking/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/demand-side-solutions-to-address-energy-shortages/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/discussion-paper-eu-wellbeing-economy-coalition/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/economic-resilience-framework/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/economic-resilience-index/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/efficiency-consumption/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/ensuring-the-significance-of-do-no-significant-harm/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/equitable-1-5-degree-lifestyles-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/eu-wellbeing-economy-coalition-vision-statement/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/evidence-informed-policymaking/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/executive-summary-a-compass-towards-2030/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/fear-of-stagnation-a-review-on-growth-imperatives/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/financing-for-a-future-fit-europe/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/framing-competitiveness/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/free-days-for-future-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/future-generations-preventative-budget-mapping-tool/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/future-proof-policymaking/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/governing-green-just-transition/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/growth-imperatives-resource-use-and-accumulation-as-distortions-of-competition/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/growth-imperatives-substantiating-a-contested-concept/": {
+  "file": "growth-imperatives-substantiating-a-contested-concept.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "def178e7ab4c49239f03f28a3779de45749ef55c3b34b43a03f2430cf89db883",
+  "title": "Growth imperatives: Substantiating a contested concept",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/growth-miracle-or-endangered-development/": {
+  "file": "growth-miracle-or-endangered-development.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "1018949c41527f59216cd87611ebe763ce681e2978e08f206f024bbcfc68bae5",
+  "title": "Growth Miracle or Endangered Development?",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/growth-prosperity-and-the-environment-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/history-caring-future-generations/": {
+  "file": "the-history-of-caring-for-future-generations.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "c41b54860f5a43dc00f054823a9e6534636f354f772725757f677a01b2a97a54",
+  "title": "The history of caring for Future Generations",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/housing-in-a-climate-neutral-europe/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/how-imperative-are-the-joneses-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/industry-with-a-future/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/inequality-dynamics-unmet-aspirations-and-social-protest-2/": {
+  "file": "inequality-dynamics-unmet-aspirations-and-social-protest.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "00fa1db0a5a7a94dc84e26b5c87ff86ecfc32d06d94173a3135167d1fbbe9780",
+  "title": "Inequality dynamics, (unmet) aspirations and social protest",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/intergenerational-fairness-in-germany/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/intergenerational-fairness-in-ireland/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/intergenerational-fairness-in-lithuania/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/intergenerational-fairness-in-the-eu-a-path-forward/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/international-examples-of-a-wellbeing-approach-in-practice/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/inventory-of-indicators/": {
+  "file": "inventory-of-eu-indicators.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "f7854cbd54b8f410d550123f8cd95ca38b2a5f18a42aa53270c5ee172798c33c",
+  "title": "Inventory of EU indicators",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/linking-eu-fiscal-rules-to-climate-targets/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/mainstreaming-wellbeing-and-sustainability-in-policymaking/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/making-welfare-resilient-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/merge-technical-data-deep-dives/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/methodology-of-the-ritc/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/mobility-in-a-carbon-neutral-europe/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/more-quality-of-life-less-consumption-sufficiency-policy/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/new-european-competitiveness-deal/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/new-fiscal-rules-for-the-eu-design-choices-matter/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/policy-cycle-2-0-for-the-european-commission/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/policy-toolbox-mobilise-private-finance-green-transition/": {
+  "file": "policy-toolbox-helping-policymakers-mobilise-and-redirect-private-fina.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "c354a353103c2f9719a0c5d7ed903fe44adf3e07d6c89b637d4fe4cb240a9005",
+  "title": "Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/private-finance-fossil-gas-independence/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/progress-over-promises/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/publication-series-policy-pathways-towards-1-5-degree-lifestyles/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/reducing-emissions-through-equitable-1-5-degree-lifestyles-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/rethinking-public-policy-through-an-intersectional-lens/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/securing-future-fit-jobs-in-the-green-transformation/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/security-orientated-energy-policy-in-germany/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/standing-citizen-panels/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/strategic-use-european-preference-criteria/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/summary-merge-eu-un-policy-engagement/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/sustainability-linked-fiscal-leeway/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/swins-legal-mapping/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/systemic-change-for-a-resilient-europe/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/systemic-transformation-or-status-quo/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/the-contested-concept-of-growth-imperatives-technology-and-the-fear-of-stagnation/": {
+  "file": "the-contested-concept-of-growth-imperatives-technology-and-the-fear-of.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "67512d25c894ba53a34b3a425e9a6aa9eee442b1b9ed13fe988ee9bd35f7c56e",
+  "title": "The contested concept of growth imperatives: Technology and the fear of stagnation",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/the-emergence-of-core-periphery-structures-in-the-european-union-a-complexity-perspective/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/the-intergenerational-governance-matrix/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/tilting-the-scale/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/trade-off-or-tension-carbon-pricing-economic-competitiveness/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/unite-pact/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/unlocking-private-finance-for-industrial-electrification/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/untapping-regional-potential-the-key-to-a-europe-wide-industrial-modernisation/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/updating-the-eus-fiscal-rules-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/updating-the-eus-fiscal-rules-part-1/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/en/publication/vice-president-future-generations-portfolio/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/1-5-lifestyles-toolkit/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/10-hebel-fuer-fiskalischen-spielraum/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/3-w-fragen-der-industriepolitik-wer-wofuer-wie/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/3815/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/8th-cohesion-report-economic-convergence-within-the-eu/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/a-coherent-green-deal-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/aktualisierung-der-eu-fiskalregeln-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/aktualisierung-der-eu-fiskalregeln/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/anwendung-von-oekonomischer-resilienz-auf-fiskalpolitik/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/building-a-resilient-economy/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/building-back-better-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/decoupling-debunked_de/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/definitionen-von-resilienz-in-der-wirtschaftspolitik/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/der-index-fuer-wirtschaftliche-resilienz/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/diskussionspapier-zu-co%e2%82%82-bepreisung-und-wettbewerbsfaehigkeit/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/durch-desaster-oder-mit-absicht-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/effizienzkonsum/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/ein-fuenf-punkte-plan-fuer-die-industriepolitik-der-eu/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/einbeziehung-von-wohlbefinden-und-nachhaltigkeit-in-die-politikgestaltung/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/eine-analyse-der-durchfuehrbarkeit-und-der-wirksamkeit-von-vorschlaegen-zur-reform-des-eu-fiskalrahmens/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/eine-gemeinsame-zukunft-aufbauen/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/eine-zukunftsfaehige-genesung/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/einkompassfuerdasjahr2030/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/equitable-1-5-degree-lifestyles-3/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/fachkraefteluecke-im-gebaeudesektor-engpass-fuer-die-waermewende/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/finanzierung-fuer-ein-zukunftsfaehiges-europa/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/free-days-for-future/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/generationengerechtigkeit-in-deutschland/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/gruenen-und-gerechten-wandel-ermoeglichen/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/housing-in-a-climate-neutral-europe-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/industrie-mit-zukunft/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/industriepolitik-neu-denken-warum-gute-arbeitsplaetze-im-zentrum-stehen-sollten/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/internationale-verteilungseffekte-von-ressourceneffizienz/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/land-value-taxation/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/making-welfare-resilient/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/marktwirtschaft-reparieren/": {
+  "file": "marktwirtschaft-reparieren.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "5f7c7ac934015470f39a90910b6993169ce32e5a02ab93424b8cdea5bd18135c",
+  "title": "Marktwirtschaft reparieren",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/mehr-lebensqualitaet-weniger-umweltverbrauch-suffizienzpolitik/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/mobilitaet-in-einem-klimaneutralen-europa/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/nachfrageseitige-loesungen-zur-behebung-der-energieknappheit/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/new-fiscal-rules-for-the-eu-design-choices-matter-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/perspektiven-einer-wirtschaft-ohne-wachstum/": {
+  "file": "perspektiven-einer-wirtschaft-ohne-wachstum.md",
+  "first_seen": "2026-12-10",
+  "kind": "page",
+  "last_checked": "2026-12-10",
+  "sha256": "73220ccb8e831bafa79e65d13c2a391a9f2d7ee176a7489ddb7c543225f988c6",
+  "title": "Perspektiven einer Wirtschaft ohne Wachstum",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/policybrief-zur-signifikanz-des-do-no-significant-harm-grundsatzes/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/reducing-emissions-through-equitable-1-5-degree-lifestyles/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/sicherheitsorientierte-energiepolitik/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/sustainability-linked-fiscal-leeway-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/sustainable-prosperity-made-in-europe/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/systemic-change-for-a-resilient-europe-2/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/the-emergence-of-core-periphery-structures-in-the-european-uniona-complexity-perspective/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/verknuepfung-von-eu-fiskalregeln-mit-klimazielen/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/vorschlag-fuer-eine-vizepraesidentin-oder-einen-vizepraesidenten-fuer-zukuenftige-generationen/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/wachstumszwaenge-ressourcenverbrauch-und-akkumulation-als-wettbewerbsverzerrungen/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/wachstumszwang-eine-uebersicht/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/publication/wider-den-wachstumszwang/": {
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "visited": true
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/2021-06-17_texte_96-2021_internationale_verteilungseffekte_0.pdf": {
+  "etag": "\"2216c2-65e30216d03a3\"",
+  "file": "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:12 GMT",
+  "length": "2234050",
+  "sha256": "499b38cc55c340c66dd775829e754b45838d803e61dbf232adc4dd0bfd1b7ec7",
+  "title": "Internationale Verteilungseffekte von Ressourceneffizienz (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/5-point-plan-EU-Industrial-Policy.pdf": {
+  "etag": "\"80a06-65e30213312fc\"",
+  "file": "5-point-plan-eu-industrial-policy.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:08 GMT",
+  "length": "526854",
+  "sha256": "8debb0d2ffd25aa320a702cc68e3a0625cb74649526872c7c63d9867a237c2ef",
+  "title": "A 5-point plan for EU Industrial Policy"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Building_Our_Common_Future_ZOE_Report_2022.pdf": {
+  "etag": "\"a7d02-65e3021bae210\"",
+  "file": "building-our-common-future-zoe-report-2022.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:17 GMT",
+  "length": "687362",
+  "sha256": "341b7c52334ba26dd321f7d55d074c772c7bc3823d56d545f21d9811d8ddd953",
+  "title": "Building Our Common Future"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/By-disaster-or-by-design.pdf": {
+  "etag": "\"a5401-65e302135c66c\"",
+  "file": "by-disaster-or-by-design.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:08 GMT",
+  "length": "676865",
+  "sha256": "79061e1df4321cec80530e39a20660a9ecf90f1c684ecab1b2648a34d9ab15a4",
+  "title": "By Disaster or by Design? (this policy brief)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/DNSH-policy-brief_final.pdf": {
+  "etag": "\"62ef6-65e302116ff30\"",
+  "file": "dnsh-policy-brief-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:06 GMT",
+  "length": "405238",
+  "sha256": "d25f9a4f6b536c1b2b2a59704e2e359703ce1b9cd29f34b31ac94256c818427c",
+  "title": "Ensuring the Significance of \"Do No Significant Harm\""
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Decoupling-Debunked-FULL-for-ONLINE-1.pdf": {
+  "etag": "\"35bc47-65e3020f1a061\"",
+  "file": "decoupling-debunked-full-for-online-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:04 GMT",
+  "length": "3521607",
+  "sha256": "133528fce19257113e4921ea95ae60c65efa914011e43f6e8d0b215e86fa5a6e",
+  "title": "Decoupling debunked"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Demand-side-solutions-to-address-energy-shortages_update.pdf": {
+  "etag": "\"12736d-65e3021d0b43c\"",
+  "file": "demand-side-solutions-to-address-energy-shortages-update.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:19 GMT",
+  "length": "1209197",
+  "sha256": "ed466fa13a1e908eac6a3a0372cb4c8a4dd1640d8c4be7dd3e07186ba9618845",
+  "title": "Demand-side solutions to address energy shortages"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ERI_Fiscal_Space-1.pdf": {
+  "etag": "\"9a5ef-65e3021563f45\"",
+  "file": "eri-fiscal-space-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:11 GMT",
+  "length": "632303",
+  "sha256": "9afc24885e7f130bafca7d1595324186d5a315bc20858af91b9a2e327a6ce7c7",
+  "title": "Applying Economic Resilience to Fiscal Policy"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_Final-1.pdf": {
+  "etag": "\"129ba5-65e3020cf2f9b\"",
+  "file": "economic-resilience-index-final-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:02 GMT",
+  "length": "1219493",
+  "sha256": "37491b2d62918d8ef0217c5b0503577510733eaf811eade7c4c509e07cdbee7f",
+  "title": "The Economic Resilience Index (Read the full report)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_briefing_FINAL.pdf": {
+  "etag": "\"60d0c-65e3021ca47a2\"",
+  "file": "economic-resilience-index-briefing-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:18 GMT",
+  "length": "396556",
+  "sha256": "0c957710d172701785826dff64fb3442f9c436ee8d594b565dc9143c386a97fc",
+  "title": "The Economic Resilience Index (Read the media briefing)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_press_release_FINAL.pdf": {
+  "etag": "\"30461-65e3021bdcc30\"",
+  "file": "economic-resilience-index-press-release-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:17 GMT",
+  "length": "197729",
+  "sha256": "fc8f6a3449a670d8db7567e33c2761b198af2765965e3c9b3e7ff1d54e8057ad",
+  "title": "The Economic Resilience Index (Read the press release)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Enabling-the-green-and-just-transition.pdf": {
+  "etag": "\"1341c3-65e30212b566f\"",
+  "file": "enabling-the-green-and-just-transition.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:08 GMT",
+  "length": "1262019",
+  "sha256": "ea196511941eb458bff7d8b2c972da8ca6bc840d8b557db83767d2831be82838",
+  "title": "Enabling the green and just transition"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Policy-Brief_Financing-for-a-future-fit-Europe_final2.pdf": {
+  "etag": "\"7bde6-65e302129c02b\"",
+  "file": "policy-brief-financing-for-a-future-fit-europe-final2.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:08 GMT",
+  "length": "507366",
+  "sha256": "d708a00f3a5d2cde31de3a78cd9b311e6c1f43e1a4a65c156871479162bf9079",
+  "title": "Financing for a future-fit Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Policy_Brief_Final_Draft_small.pdf": {
+  "etag": "\"b711d-65e3020f60d3d\"",
+  "file": "policy-brief-final-draft-small.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:04 GMT",
+  "length": "749853",
+  "sha256": "2b8673f2d6b052ba42f04533b230c2addde2faad90c4b50005c2359ca1c9419d",
+  "title": "Systemic change for a resilient Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Resilience-Brief-Final.pdf": {
+  "etag": "\"76a29-65e3021919367\"",
+  "file": "resilience-brief-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:14 GMT",
+  "length": "485929",
+  "sha256": "3e670c3d6418afbb1e53713c10dd09b08a835437d738a9add7d3af62024c18b9",
+  "title": "Defining resilience in economic policymaking"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Richters_Siemoneit_Wachstumszwange.pdf": {
+  "etag": "\"3a17b-65e3021d12d55\"",
+  "file": "richters-siemoneit-wachstumszwange.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:19 GMT",
+  "length": "237947",
+  "sha256": "755ce67bddf9d568d1479b61b61ce78c08f1e2aef483a56ece8ed584a0884ae6",
+  "title": "Growth imperatives: Resource use and accumulation as distortions"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/Sustainability-linked-Fiscal-Leeway-1.pdf": {
+  "etag": "\"ab32c-65e3021c5a7fe\"",
+  "file": "sustainability-linked-fiscal-leeway-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:18 GMT",
+  "length": "701228",
+  "sha256": "51808e752bf0b1123a2e31f7a74ebd6f41a09df7bb410e55915f4d88dfc9ab22",
+  "title": "Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ThesisPaper_PolicyLab_final.pdf": {
+  "etag": "\"1f55d7-65e3021310f57\"",
+  "file": "thesispaper-policylab-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:08 GMT",
+  "length": "2053591",
+  "sha256": "f0e822b9ddbc1ee1eb4b311505f6ea09db6eddbea9e1220f9dcb21c8e8563cd2",
+  "title": "Sustainable Prosperity made in Europe (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Mobility-in-a-Carbon-Neutral-Europe.pdf": {
+  "etag": "\"860038-65e3020c7a5d6\"",
+  "file": "zoe-mobility-in-a-carbon-neutral-europe.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:01 GMT",
+  "length": "8781880",
+  "sha256": "c800b053738e95bbb5ceb3bcfd998d5b6be70228a8ce5662057e580398826a58",
+  "title": "Mobility in a Carbon-Neutral Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf": {
+  "etag": "\"32c863-65e3020d22573\"",
+  "file": "zoe-policy-brief-6-a-coherent-green-deal.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:02 GMT",
+  "length": "3328099",
+  "sha256": "aace1fc5e7f0bf18f2e4711fec339ca8b43bb208a6e91f49138e082133124d6f",
+  "title": "A coherent Green Deal"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf": {
+  "etag": "\"13736e-65e302100ea9b\"",
+  "file": "zoe-stakeholder-consultation-reducing-disparities.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:05 GMT",
+  "length": "1274734",
+  "sha256": "7d3ba5c14119ee775e21defcdc4083054718a708e96440f07735d0cf64d44819",
+  "title": "8th Cohesion Report: Economic Convergence within the EU"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_Policy_Equitable_Lifestyles_WEB_211221_2.pdf": {
+  "etag": "\"1ffab0-65e30214af486\"",
+  "file": "zoe-1-5-degree-policy-equitable-lifestyles-web-211221-2.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:10 GMT",
+  "length": "2095792",
+  "sha256": "5bd37355fdb29a51e5aff5f883cbf52c71c8201fc29618f2899a0f51a67d20cf",
+  "title": "Equitable 1.5 Degree Lifestyles"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_Policy_Housing_220211.pdf": {
+  "etag": "\"35f7b0-65e3021cbed87\"",
+  "file": "zoe-1-5-degree-policy-housing-220211.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:18 GMT",
+  "length": "3536816",
+  "sha256": "37e4b331cfa80639277b578a8ae94588cea8a079dedd4caf97e2aa11eea773ed",
+  "title": "Housing in a Climate-Neutral Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_Policy_Reducing_Emissions_WEB_3-1.pdf": {
+  "etag": "\"1e9f19-65e302170c885\"",
+  "file": "zoe-1-5-degree-policy-reducing-emissions-web-3-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:12 GMT",
+  "length": "2006809",
+  "sha256": "716ea5a7e6e2828a59abdfbc8a4c6df42f903ec6ce6a5392885d1e199215a377",
+  "title": "Reducing Emissions through Equitable 1.5 Degree Lifestyles"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_toolkit_221220-2.pdf": {
+  "etag": "\"f4ea71-65e30212130ab\"",
+  "file": "zoe-1-5-degree-toolkit-221220-2.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:07 GMT",
+  "length": "16050801",
+  "sha256": "e77a387f1f92f9f560d8b264180aebab8ba8ffc64974f5c4c2d64b9b56c179fd",
+  "title": "How to Talk with Policymakers About 1.5-Degree Lifestyles"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Linking-EU-fiscal-rules-to-climate-targets-1.pdf": {
+  "etag": "\"11f521-65e3021dffe76\"",
+  "file": "zoe-linking-eu-fiscal-rules-to-climate-targets-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:20 GMT",
+  "length": "1176865",
+  "sha256": "97293dcde59f6712b5137139d423c04cce523a746e1d53e18dcba5215d6149ef",
+  "title": "Linking EU fiscal rules to climate targets"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Mainstreaming-wellbeing-and-sustainability-in-policymaking-1.pdf": {
+  "etag": "\"15aae2-65e3020c0f2ec\"",
+  "file": "zoe-mainstreaming-wellbeing-and-sustainability-in-policymaking-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:01 GMT",
+  "length": "1420002",
+  "sha256": "3c807063f76e5a45c290af1c8aa15b8f232ed514ed06c9a609024dffcf5a791b",
+  "title": "Mainstreaming wellbeing and sustainability in policymaking"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Brief_Fiscal_Reform_221102.pdf": {
+  "etag": "\"bafb0-65e3020c59a61\"",
+  "file": "zoe-policy-brief-fiscal-reform-221102.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:01 GMT",
+  "length": "765872",
+  "sha256": "e72391ceb933d17c85bc8e83f684c1d70fc065d75d8a1f525e60e8f4549009f2",
+  "title": "New Fiscal Rules for the EU"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_1-5-Degree_Final.pdf": {
+  "etag": "\"1190f3-65e302185f2b7\"",
+  "file": "zoe-policy-note-1-5-degree-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:14 GMT",
+  "length": "1151219",
+  "sha256": "76d1f1dbba46c18917fb00fd04e92d36e941ef01a1999bea08f818e13a8f4426",
+  "title": "1.5 Degree Policy Mix"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Free_Days_201210.pdf": {
+  "etag": "\"5fd4f-65e30216a7f14\"",
+  "file": "zoe-policy-note-free-days-201210.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:12 GMT",
+  "length": "392527",
+  "sha256": "24198735c82f0595d22ca3c3f7ba2d4e389238a4d9e1133853fac2c7ebaed23a",
+  "title": "Free days for future"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Land-Tax-Value_201207.pdf": {
+  "etag": "\"b4ce5-65e3021bbff3b\"",
+  "file": "zoe-policy-note-land-tax-value-201207.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:17 GMT",
+  "length": "740581",
+  "sha256": "151b0c9f54a61a7cb6f816815e1df77f16c0880bffa15c17b38205836a5c013c",
+  "title": "Land value taxation"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Welfare_201213.pdf": {
+  "etag": "\"55883-65e30218039d0\"",
+  "file": "zoe-policy-note-welfare-201213.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:13 GMT",
+  "length": "350339",
+  "sha256": "995b989d9c82f1dbbe7204202d4d05769cf7010984e6b15e635687ac3bcb6ba7",
+  "title": "Making welfare resilient"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_A-future-fit-recovery_FINAL.pdf": {
+  "etag": "\"a5d33-65e30215e3282\"",
+  "file": "zoe-report-a-future-fit-recovery-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:11 GMT",
+  "length": "679219",
+  "sha256": "830d77e8ed85df9d567dc3aec53208aca35041e8e318f48b3ee4d5524aa0a5dc",
+  "title": "A future-fit recovery? (available below for download)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_Towards-Europe.pdf": {
+  "etag": "\"1b18ca-65e30210a7bed\"",
+  "file": "zoe-report-towards-europe.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:06 GMT",
+  "length": "1775818",
+  "sha256": "da63c9a12aaa4ba21c895862c7945bd05b280a81d1649eb091ef3bfaa6600426",
+  "title": "A compass towards 2030"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part1-1.pdf": {
+  "etag": "\"9186c-65e302194cba8\"",
+  "file": "zoe-study-fiscal-part1-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:15 GMT",
+  "length": "596076",
+  "sha256": "4a465a6b183d4ceef1d41879a904adcecc65286e135bfefe1669acb7990343f7",
+  "title": "Updating the EU’s fiscal rules (Part 1)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part2.pdf": {
+  "etag": "\"a17ad-65e3021d40005\"",
+  "file": "zoe-study-fiscal-part2.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:19 GMT",
+  "length": "661421",
+  "sha256": "788bba46ee9309cfee1d1e35630eea2dcdcb288ed38e6f3a0cfac70d60a296e6",
+  "title": "Updating the EU’s fiscal rules (Part 2)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_WWF-Report_210121.pdf": {
+  "etag": "\"30a55f-65e3021167e46\"",
+  "file": "zoe-wwf-report-210121.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:06 GMT",
+  "length": "3188063",
+  "sha256": "0d369591e68e071286ca8be8e95cc5030f07bf30e040c632e23a909c609458af",
+  "title": "Building a Resilient Economy"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-barth-wider-wachstumszwang.pdf": {
+  "etag": "\"c764d-65e3021a06c58\"",
+  "file": "zoe-dp-barth-wider-wachstumszwang.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:15 GMT",
+  "length": "816717",
+  "sha256": "3576337bcd3247a268c2a3e0df95aeaa93c312155cad45c26f43075f55e59a13",
+  "title": "Wider den Wachstumszwang (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-richters-siemoneit-wachstumszwang.pdf": {
+  "etag": "\"cbadc-65e302154e399\"",
+  "file": "zoe-dp-richters-siemoneit-wachstumszwang.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:10 GMT",
+  "length": "834268",
+  "sha256": "53f27a060e8be84c0765afa65240b323c852bb622bd36f0a718c9ae3dc32a727",
+  "title": "Wachstumszwang – eine Übersicht (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp9-hafele-kuhls-carbon-pricing.pdf": {
+  "etag": "\"1461e6-65e3021a11c22\"",
+  "file": "zoe-dp9-hafele-kuhls-carbon-pricing.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:15 GMT",
+  "length": "1335782",
+  "sha256": "2825a87c952be22b2280011a2f5330adeef3723bf8f7251a8966f75b48be49e4",
+  "title": "Trade-off or tension: Can carbon be priced without risking economic competitiveness?"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Background-Document-.pdf": {
+  "etag": "\"69753-65e301bfec60b\"",
+  "file": "background-document.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:41 GMT",
+  "length": "431955",
+  "sha256": "cab4dd9c1222e9643c7ee7c4feb4a5f85184d54a4c2ead2ff4c0017c123ed2c8",
+  "title": "Fiscal Policy for a Thriving Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Decoupling-Debunked.pdf": {
+  "etag": "\"391791-65e301c5f712c\"",
+  "file": "decoupling-debunked.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:47 GMT",
+  "length": "3741585",
+  "sha256": "a80f6721566333b04cbeee2f14a6e38c49afa7a88b32a4a12cd4a4d81efb4af5",
+  "title": "ZOE Institute published report \"Decoupling Debunked\" (here.)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Executive-Summary.pdf": {
+  "etag": "\"42835-65e30203b7d6e\"",
+  "file": "demand-side-solutions-executive-summary.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:52 GMT",
+  "length": "272437",
+  "sha256": "56249f49e21cbfa5299f43b6b9f83058d0ffa6222a448c10e6f7f952319ee88e",
+  "title": "Demand-side solutions to address energy shortages (Executive Summary (Englisch))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Zusammenfassung.pdf": {
+  "etag": "\"3ea70-65e301c83f538\"",
+  "file": "demand-side-solutions-zusammenfassung.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:50 GMT",
+  "length": "256624",
+  "sha256": "20ca7771c991cbf180947edaf0b55f3ce6bcd007e6838441e0c5bcf0438255a9",
+  "title": "Demand-side solutions to address energy shortages (Executive Summary (German))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Discussion-Paper-FINAL-2023-EU-Wellbeing-Economy-Coalition.pdf": {
+  "etag": "\"b8677-65e301baadcad\"",
+  "file": "discussion-paper-final-2023-eu-wellbeing-economy-coalition.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:35 GMT",
+  "length": "755319",
+  "sha256": "01e1e664cba5c9032f48c670613639795ce16ef46bac91915dd342042e579757",
+  "title": "Our vision for a wellbeing economy in the EU: A discussion paper by the EU Wellbeing Economy Coalition"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/EU-Wellbeing-Coalition-vision-paper.pdf": {
+  "etag": "\"11aece-65e301c8623d6\"",
+  "file": "eu-wellbeing-coalition-vision-paper.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:50 GMT",
+  "length": "1158862",
+  "sha256": "35a5598b4780845cdd47a6f958953df3b6650a7023643f6a350988bbf2398d0b",
+  "title": "EU Wellbeing Economy Coalition: Vision statement (Read the Vision Statement.)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-eng.pdf": {
+  "etag": "\"12ba8-65e301b6497a4\"",
+  "file": "executive-summary-eng.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:31 GMT",
+  "length": "76712",
+  "sha256": "4955c760c78fc3d81add717ae3f1824c55a293710950d203ae87fdffcb96894a",
+  "title": "Defining resilience in economic policymaking (Executive Summary (English))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-ger.pdf": {
+  "etag": "\"139d9-65e301c827664\"",
+  "file": "executive-summary-ger.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:50 GMT",
+  "length": "80345",
+  "sha256": "d5ce8925bd64a7af26f05ab20d66a178f374032853b365fb31d020ed4623ce0f",
+  "title": "Defining resilience in economic policymaking (Executive Summary (German))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Kommentar-Nachhaltigkeitsstrategie-1.pdf": {
+  "etag": "\"1c6ae-65e301f148e47\"",
+  "file": "kommentar-nachhaltigkeitsstrategie-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:33 GMT",
+  "length": "116398",
+  "sha256": "24c6b9e3584a522ff8fddbf3c5031c52a35e8370757d155cfba81827d2a6b30f",
+  "title": "ZOE comments on German National Strategy for Sustainable Development (here.)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Mehr-Lebensqualitaet-Weniger-Umweltverbrauch_Suffizienzpolitik.pdf": {
+  "etag": "\"6a1a4d-65e301cb43934\"",
+  "file": "mehr-lebensqualitaet-weniger-umweltverbrauch-suffizienzpolitik.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:53 GMT",
+  "length": "6953549",
+  "sha256": "7d924bdfdf0aa71b8098af3ef0c00f62814b40c7bfbf1af3d5b036fb3bde429d",
+  "title": "More quality of life, less consumption"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Methodology-brief_VFinal-1.pdf": {
+  "etag": "\"78aa9e-65e302081800e\"",
+  "file": "methodology-brief-vfinal-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:57 GMT",
+  "length": "7907998",
+  "sha256": "178f77faced97f57036ab98545eaa373890f183a8b59df5408c7cd074cf594c9",
+  "title": "Methodology of the RITC"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/NL_Wellbeing_-Policies_Final_ZOE_dissemination.pdf": {
+  "etag": "\"285ccb-65e301f5e6181\"",
+  "file": "nl-wellbeing-policies-final-zoe-dissemination.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:37 GMT",
+  "length": "2645195",
+  "sha256": "c6f2a053002532b7fcbe120fa80ac0370545bafbf723a8070ac12546e246715e",
+  "title": "International Examples of a Wellbeing Approach in Practice"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/RECOVERY-WATCH-Systemic-Transformation-PP.pdf": {
+  "etag": "\"5cfd56-65e301f7f4f8b\"",
+  "file": "recovery-watch-systemic-transformation-pp.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:40 GMT",
+  "length": "6094166",
+  "sha256": "eb392643c752322eee3b0269c00a4c65beedc05c50546523bee83924b1146543",
+  "title": "Systemic transformation or status quo? (In this policy study)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ResilienceDoughnut_final_210318-1.pdf": {
+  "etag": "\"21c08b-65e3020931056\"",
+  "file": "resiliencedoughnut-final-210318-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:58 GMT",
+  "length": "2211979",
+  "sha256": "eb31565d6aaded7cf59d71bb0e3236007df32d4f1430dbbfee5d99831852a783",
+  "title": "Towards a Resilience Doughnut"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Richters_Siemoneit_Fear-of-stagnation.pdf": {
+  "etag": "\"6dc77-65e301e5fc6ff\"",
+  "file": "richters-siemoneit-fear-of-stagnation.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:21 GMT",
+  "length": "449655",
+  "sha256": "bd520a4199575e64638c0a437bdf644ab7879d3b2e4f8a64cb74b1ce3d3c21ed",
+  "title": "Fear of stagnation? A review on growth imperatives"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Siemoneit_Effizienzkonsum.pdf": {
+  "etag": "\"70994-65e301ecf6281\"",
+  "file": "siemoneit-effizienzkonsum.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:28 GMT",
+  "length": "461204",
+  "sha256": "9e0f655f718bb09f167231459a62793702ec400fa0467e4959a42527e36250d3",
+  "title": "Efficiency Consumption"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ThesisPaper_PolicyLab_191129.pdf": {
+  "etag": "\"1f2204-65e301c11dcf7\"",
+  "file": "thesispaper-policylab-191129.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:42 GMT",
+  "length": "2040324",
+  "sha256": "09fb06d4223a49d049a9c064c71fae3be025837c687d1022f1402892863d691b",
+  "title": "ZOE identifies leverage points for sustainable prosperity"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/Workshop_slides_website.pdf": {
+  "etag": "\"f75b0c-65e301f25c89e\"",
+  "file": "workshop-slides-website.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:34 GMT",
+  "length": "16210700",
+  "sha256": "2341e232d81e90d6fdf3d96fe2f38dcc7c3aba1f6fc7a7df547eb63afebfbcb9",
+  "title": "Fiscal Policy for a Thriving Europe"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_1-5-Degree_Policy_Equitable_Lifestyles_WEB_211221_2-1.pdf": {
+  "duplicate_of": "zoe-1-5-degree-policy-equitable-lifestyles-web-211221-2.md",
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "sha256": "5bd37355fdb29a51e5aff5f883cbf52c71c8201fc29618f2899a0f51a67d20cf"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_1-5-Degree_Policy_Equitable_Lifestyles_WEB_211221_2.pdf": {
+  "duplicate_of": "zoe-1-5-degree-policy-equitable-lifestyles-web-211221-2.md",
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "sha256": "5bd37355fdb29a51e5aff5f883cbf52c71c8201fc29618f2899a0f51a67d20cf"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_1-5-Degree_Policy_Reducing_Emissions_WEB_3-1.pdf": {
+  "duplicate_of": "zoe-1-5-degree-policy-reducing-emissions-web-3-1.md",
+  "first_seen": "2026-12-10",
+  "last_checked": "2026-12-10",
+  "sha256": "716ea5a7e6e2828a59abdfbc8a4c6df42f903ec6ce6a5392885d1e199215a377"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Economic_Resilience_Framework.pdf": {
+  "etag": "\"23454d-65e301b943f5f\"",
+  "file": "zoe-economic-resilience-framework.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:34 GMT",
+  "length": "2311501",
+  "sha256": "dc2443083c1ef99a83fa68af34b4e0e9c4be71d5126fb5f06c93dde0fadd3505",
+  "title": "A framework for economic resilience"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Executive_Summary_Towards-Europe.pdf": {
+  "etag": "\"c74cb-65e302099ea51\"",
+  "file": "zoe-executive-summary-towards-europe.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:58 GMT",
+  "length": "816331",
+  "sha256": "8c7c0ee216ef4cd5a447987c337cd9401934afc1749ba97e977f2bc54b87d7d2",
+  "title": "Executive summary: A compass towards 2030"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Fiscal_Reform_Webinar_ppt_221103.pdf": {
+  "etag": "\"332b46-65e301e27c28e\"",
+  "file": "zoe-fiscal-reform-webinar-ppt-221103.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:17 GMT",
+  "length": "3353414",
+  "sha256": "8dcb3bad395b0ddbed6a5cecb9a7899c8e35fbc5635379c56defaf3bad257a2b",
+  "title": "New Fiscal Rules for the EU (download the webinar’s slides)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Policy_Brief_Feasibility_211130.pdf": {
+  "etag": "\"facb3-65e301fe20a09\"",
+  "file": "zoe-policy-brief-feasibility-211130.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:46 GMT",
+  "length": "1027251",
+  "sha256": "84922e03914652dd0b4ff71a1cfea302593e47e8193bce94562b0ac47ed72bf2",
+  "title": "Fiscal Policy for a Thriving Europe (this current version)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf": {
+  "etag": "\"46753c-65e301ef5bf3a\"",
+  "file": "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-2021-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:31 GMT",
+  "length": "4617532",
+  "sha256": "d6a72782aa21c9003314d4588be5d4596d4fe5f4143e86f09f3de59f8e664b47",
+  "title": "A compass towards 2030 (presentation slides)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/gran-gechert-barth-growth-prosperity-environment.pdf": {
+  "etag": "\"a5e3f-65e301e4fc52c\"",
+  "file": "gran-gechert-barth-growth-prosperity-environment.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:20 GMT",
+  "length": "679487",
+  "sha256": "dcaa6e7738bf174d8e08379d5d7ae20da7b55f312338d4d2e32e9a84a9152f87",
+  "title": "Growth, Prosperity and the environment"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/voeoe-dp4-richters-siemoneit-joneses-social-imperative.pdf": {
+  "etag": "\"6b8e0-65e301c16a794\"",
+  "file": "voeoe-dp4-richters-siemoneit-joneses-social-imperative.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:42 GMT",
+  "length": "440544",
+  "sha256": "1657bd4467cc883c1ea04e43d3280538e7468860435177bff3ce15baa22ad282",
+  "title": "How imperative are the Joneses?"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/wpn2030-Relexionspapier2019-1.pdf": {
+  "etag": "\"4f937-65e301decc45c\"",
+  "file": "wpn2030-relexionspapier2019-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:13 GMT",
+  "length": "325943",
+  "sha256": "dc014996893f79ecaa0b29ea97bae6498bf289a8ba337476a533d333c383f1f4",
+  "title": "ZOE comments on German National Strategy for Sustainable Development (reflection paper)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp-siemoneit-efficiency-consumption.pdf": {
+  "etag": "\"dfac5-65e301d973902\"",
+  "file": "zoe-dp-siemoneit-efficiency-consumption.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:50:08 GMT",
+  "length": "916165",
+  "sha256": "108d246b59dbc5b0b13d9f0b43b861e23025c3004dbc5e133c7294bdebbca2db",
+  "title": "An offer you can’t refuse"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp10-Hafele-Le-Lannou-Rochowicz-Kuhls-Grabner-Radkowitsch-industrial-policy.pdf": {
+  "etag": "\"30cb5e-65e301bd6560c\"",
+  "file": "zoe-dp10-hafele-le-lannou-rochowicz-kuhls-grabner-radkowitsch-industri.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:38 GMT",
+  "length": "3197790",
+  "sha256": "9793dca7f54044cebb22420d7e514ee10c83bb8520d01d00fdcf5655a27da094",
+  "title": "Securing future-fit jobs in the green transformation"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp6-graebner-hafele-core-periphery.pdf": {
+  "etag": "\"14bbd3-65e301c05afa6\"",
+  "file": "zoe-dp6-graebner-hafele-core-periphery.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:41 GMT",
+  "length": "1358803",
+  "sha256": "31896f4b6a02ab6835f126e167bd15d53120edb37521aaa4d9df4fd86f039c3f",
+  "title": "The Emergence of Core-Periphery Structures in the European Union: a Complexity Perspective (Discussion Paper)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2023/11/ZOE_Policy-Brief_3-W-Fragen-der-Industriepolitik.pdf": {
+  "etag": "\"8de72-65e301adf1e3f\"",
+  "file": "zoe-policy-brief-3-w-fragen-der-industriepolitik.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:49:22 GMT",
+  "length": "581234",
+  "sha256": "0adf3a2e21bd4eab165746194471470f0f7bed3811ce276530fc27ad2ad3286d",
+  "title": "3 W-Fragen der Industriepolitik: Wer? Wofür? Wie? (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/01/Sicherheitsorientierte-Energiepolitik-Bericht-Fachrat.pdf": {
+  "etag": "\"45baf9-65e3023673afd\"",
+  "file": "sicherheitsorientierte-energiepolitik-bericht-fachrat.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:45 GMT",
+  "length": "4569849",
+  "sha256": "282570b04872f842d92248b0b23238fd7029f6b4122542cd8af8f7a3116a5997",
+  "title": "Sicherheitsorientierte Energiepolitik (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/02/Building-Back-Better-economic-resilience-RRF.pdf": {
+  "etag": "\"be30b-65e3023c5c720\"",
+  "file": "building-back-better-economic-resilience-rrf.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:51 GMT",
+  "length": "779019",
+  "sha256": "85ca6eae46d97f641263972f9684c3505bd2724a1c135e16f98b6ad553fafc1a",
+  "title": "Building back better? (Read the full report)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/02/EVP-Future-Generations-proposal.pdf": {
+  "etag": "\"203a3a-65e3023e9a332\"",
+  "file": "evp-future-generations-proposal.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:54 GMT",
+  "length": "2112058",
+  "sha256": "65f84fda1d0623d94ca03abcabbe8bebecebaf273b96ccf8e3bc1a3e5ca11bb4",
+  "title": "A proposal for an Executive Vice-President for Future Generations"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/02/ZOE-Institute_economic-resilience-era-RRF_media-brief.pdf": {
+  "etag": "\"9ed41-65e3023c03549\"",
+  "file": "zoe-institute-economic-resilience-era-rrf-media-brief.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:51 GMT",
+  "length": "650561",
+  "sha256": "df00f8254144f2f1d07d27b89d496eaa4befa893d889fbd4ae32807c37b07f6c",
+  "title": "Building back better? (Read the media briefing)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/04/EU-Blueprint-Basic-Services.pdf": {
+  "etag": "\"2c289-65e302292ae8f\"",
+  "file": "eu-blueprint-basic-services.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:31 GMT",
+  "length": "180873",
+  "sha256": "5c3251a1c6d043022fc42b4dcf85974a178f473380ffc6106e50657e45403dea",
+  "title": "An EU Blueprint for Basic Services"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/Mobilizing-Private-Finance-for-Natural-Gas-Independence_Energy-Independence-Council.pdf": {
+  "etag": "\"5e4bc-65e30242852be\"",
+  "file": "mobilizing-private-finance-for-natural-gas-independence-energy-indepen.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:58 GMT",
+  "length": "386236",
+  "sha256": "e764ba2349d076133af85668f8dbe195b45e7d831988b01ec70bc7d50a713556",
+  "title": "Advancing Energy Security"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/New-European-Competitiveness-Deal.pdf": {
+  "etag": "\"87d5b-65e302464a8b3\"",
+  "file": "new-european-competitiveness-deal.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:02 GMT",
+  "length": "556379",
+  "sha256": "d73ba9a61c07701108fc38995973924e881eed1b2379fd9b507bba3ea8b0de82",
+  "title": "Building a New European Competitiveness Deal"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/Security-oriented-energy-policy-Energy-Independence-Council.pdf": {
+  "etag": "\"3b989d-65e30242ff7db\"",
+  "file": "security-oriented-energy-policy-energy-independence-council.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:58 GMT",
+  "length": "3905693",
+  "sha256": "20c255cfaed76145a9963b0c89f3bf72976878158f3aa4e76a9317e338c22557",
+  "title": "Security-orientated energy policy (Download the English report)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/UnITE-Pact-Proposal.pdf": {
+  "etag": "\"f0e91-65e30246db14c\"",
+  "file": "unite-pact-proposal.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:02 GMT",
+  "length": "986769",
+  "sha256": "cbcc4ba73f6bc087229b3d5674a81c70d858510256adf20b3e03bc93dbd3f847",
+  "title": "A Unified Industrial Transition for Europe (UnITE) Pact"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/ZOE_Future_proof_Policymaking_240528.pdf": {
+  "etag": "\"12cf72-65e30240dd535\"",
+  "file": "zoe-future-proof-policymaking-240528.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:56 GMT",
+  "length": "1232754",
+  "sha256": "ea7ce085bc30930ed95351e9261215ff75a99e3c6e325dfa8e067aa117b00327",
+  "title": "Future-proof policymaking"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/05/ZOE_Policy_Cycle_240502.pdf": {
+  "etag": "\"aa758-65e302482f2ee\"",
+  "file": "zoe-policy-cycle-240502.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:04 GMT",
+  "length": "698200",
+  "sha256": "56ba7a0065f2c5b6dbfe72acc61fb0ef07c8c34257e1cc68e22ede455ff56c41",
+  "title": "A policy cycle 2.0 for the European Commission"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/07/Executive-Vice-President-Future-Generations-Portfolio-w-SH-Foreword.pdf": {
+  "etag": "\"809d8-65e30220b1dfc\"",
+  "file": "executive-vice-president-future-generations-portfolio-w-sh-foreword.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:51:22 GMT",
+  "length": "526808",
+  "sha256": "065dbf613f78987e626e44e7d73c2a34f447e819f5af79c2763ea661c5ecc13f",
+  "title": "An Executive Vice President for Future Generations – role portfolio"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/09/Untapping-regional-potential_ZOE_Institute.pdf": {
+  "etag": "\"5e19b-65e3025c12b45\"",
+  "file": "untapping-regional-potential-zoe-institute.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:25 GMT",
+  "length": "385435",
+  "sha256": "0dd9b254917760928536d2033f393ec9c8f487ae3e2f62f7b53ace88545d8e06",
+  "title": "Untapping regional potential: the key to a Europe-wide industrial modernisation"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/12/E-Paper-Industriepolitik-neu-denken-ENDF_12122024.pdf": {
+  "etag": "\"bf230-65e30250445c8\"",
+  "file": "e-paper-industriepolitik-neu-denken-endf-12122024.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:12 GMT",
+  "length": "782896",
+  "sha256": "a98cb890fdeb2b02843ded70fbda62bef738369b40039bf4a80c7c2d349605a7",
+  "title": "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/12/Unified-Industrial-Strategy-for-the-EU.pdf": {
+  "etag": "\"334b33-65e3024e8fd1d\"",
+  "file": "unified-industrial-strategy-for-the-eu.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:10 GMT",
+  "length": "3361587",
+  "sha256": "f17bb0fd2ef8baf372e6819a6558219f3662cc5a9e274d4ea876cbf32467fdca",
+  "title": "A unified industrial strategy for the EU"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2024/12/ZOE_IA_Report_241211_final.pdf": {
+  "etag": "\"13ff06-65e3025109641\"",
+  "file": "zoe-ia-report-241211-final.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:52:13 GMT",
+  "length": "1310470",
+  "sha256": "ffa98d9532e4151c0537276cd17590ac9e6f4164603c2403afb83de7ba60dfe1",
+  "title": "Evidence-informed policymaking"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/02/Briefing_Tensions-EU-funds.pdf": {
+  "etag": "\"56a8a-65e2fd2d4c57f\"",
+  "file": "briefing-tensions-eu-funds.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:13 GMT",
+  "length": "354954",
+  "sha256": "f1bbba549a816c890500c592978d6390f3adf3d2978562732fc620fa94cb9f67",
+  "title": "Briefing: A single rulebook for EU funds?"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/03/Intergenerational-Fairness-Strategy_briefing.pdf": {
+  "etag": "\"4320b-65e2fd2ab9617\"",
+  "file": "intergenerational-fairness-strategy-briefing.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:11 GMT",
+  "length": "274955",
+  "sha256": "8d5f9c9a75f4b2988ec0a0cd05eee404090000ad79892164ec6f6edf234101b1",
+  "title": "Intergenerational Fairness in the EU: a path forward"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/03/standing-citizen-panels.pdf": {
+  "etag": "\"51ac3-65e2fd2c4d34c\"",
+  "file": "standing-citizen-panels.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:12 GMT",
+  "length": "334531",
+  "sha256": "41ed2a55e4f76503f41065966e07a6352feb86cc28c1ffd6b08db63c462cce07",
+  "title": "Standing Citizen Panels"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/04/Framing-Competitiveness.pdf": {
+  "etag": "\"347823-65e2fd292d9cc\"",
+  "file": "framing-competitiveness.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:09 GMT",
+  "length": "3438627",
+  "sha256": "fdf1b799a643268f87f4daa639c1bdb409304fbd4d8091e305961f9193c43ea0",
+  "title": "Framing Competitiveness"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/05/Fachrat-Energieunabhangigkeit_10-Hebel-fur-fiskalischen-Spielraum.pdf": {
+  "etag": "\"88215-65e2fd2eb3004\"",
+  "file": "fachrat-energieunabhangigkeit-10-hebel-fur-fiskalischen-spielraum.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:15 GMT",
+  "length": "557589",
+  "sha256": "fdbf3dea21d6449188aec3d972ed6e87f8f3c8d9bf7bf2ca4002feeeee69c67c",
+  "title": "10 Hebel für fiskalischen Spielraum (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/05/Factsheet-Fachkraftemangel-fur-die-Warmewende-Fachrat-Energieunabhangigkeit.pdf": {
+  "etag": "\"9f802-65e2fd2f08b2b\"",
+  "file": "factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energieunabhangi.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:15 GMT",
+  "length": "653314",
+  "sha256": "dd6e10c6a4ccac8aed8689f0e94ac921943299b8e85238578b42427490b5176e",
+  "title": "Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende (Download hier)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/06/Progress_Dependent_Principle.pdf": {
+  "etag": "\"166570-65e2fd2fd933e\"",
+  "file": "progress-dependent-principle.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:16 GMT",
+  "length": "1467760",
+  "sha256": "7c8821a7ae1f8c5163d653aae57548fd40431e8223859e6a9b2dcb9b440f4dff",
+  "title": "Progress Over Promises"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/06/private_finance_for_industrial_electrification.pdf": {
+  "etag": "\"170fe7-65e2fd305c4fc\"",
+  "file": "private-finance-for-industrial-electrification.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:17 GMT",
+  "length": "1511399",
+  "sha256": "b12cb0081b3d974974f4734af1ca0b70cb6f3d03622600eb34b9340b004c922a",
+  "title": "Unlocking private finance for industrial electrification"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/07/Unlocking-private-capital-for-Germanys-heating-transition-1.pdf": {
+  "etag": "\"11ff71-65e2fd28c6d33\"",
+  "file": "unlocking-private-capital-for-germanys-heating-transition-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:09 GMT",
+  "length": "1179505",
+  "sha256": "17fe03ec5b4ba91ad91a3f10d439dafe952d3faa08602ee1db9f91c910c7b174",
+  "title": "Country brief: Unlocking private capital for Germany’s heating transition"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2025/12/The-competitiveness-coordination-tool.pdf": {
+  "etag": "\"6b3ca-65e2fd2f88250\"",
+  "file": "the-competitiveness-coordination-tool.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:29:16 GMT",
+  "length": "439242",
+  "sha256": "848690de0c2ade0e596b0ff1b08bbe33d77496b6f8de654fe678ba7fefad3ad9",
+  "title": "The Competitiveness Coordination Tool (This paper outlines what the Competitiveness Coordination Tool could look)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/01/EUPC_Application.pdf": {
+  "etag": "\"143915-65e2fd0502708\"",
+  "file": "eupc-application.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:31 GMT",
+  "length": "1325333",
+  "sha256": "1af92862fbce16f8f1f53ff006d781f9583dca90547b36a9e6132fe8b70b5e4d",
+  "title": "Making 'Made in EU' work for workers (Targeting European Preference Criteria Where They Matter Most)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/01/Strategic-Use-European-Preference-Criteria-1.pdf": {
+  "etag": "\"286278-65e2fd051c134\"",
+  "file": "strategic-use-european-preference-criteria-1.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:31 GMT",
+  "length": "2646648",
+  "sha256": "a072da1023bc2c2af80f31a146c976aa412dfa086955742f00ea492ec5488f95",
+  "title": "Strategic use of European Preference Criteria (Strategic Use of European Preference Criteria)"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/04/Better-response-energy-price-spikes.pdf": {
+  "etag": "\"90500-65e2fd03a6c4d\"",
+  "file": "better-response-energy-price-spikes.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:30 GMT",
+  "length": "591104",
+  "sha256": "5b687010ecaefd337f277574c032366804d0ed12af3874cf2e311a194618971c",
+  "title": "A better response to energy price spikes"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/07/Intergenerational-Fairness-in-Ireland.pdf": {
+  "etag": "\"59d85-65e2fd02d7ba9\"",
+  "file": "intergenerational-fairness-in-ireland.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:29 GMT",
+  "length": "368005",
+  "sha256": "8b351e3ebce89a2f60f9506acbdbc5981446da824e1a9eaac00a6bd77c0f784e",
+  "title": "Intergenerational Fairness in Ireland"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/07/ZOE-Institute-Intergenerational-Governance-Matrix.pdf": {
+  "etag": "\"975af-65e2fd03301c8\"",
+  "file": "zoe-institute-intergenerational-governance-matrix.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:29 GMT",
+  "length": "619951",
+  "sha256": "3714da6a6009cb8404b318bfcb3290763c8dbef2b9b222ff12aa7885c7986391",
+  "title": "The Intergenerational Governance Matrix"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/09/Intergenerational-Fairness-in-Lithuania-policy-brief.pdf": {
+  "etag": "\"7e83c-66236712f65c9\"",
+  "file": "intergenerational-fairness-in-lithuania-policy-brief.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Wed, 09 Dec 2026 17:03:46 GMT",
+  "length": "518204",
+  "sha256": "99c672505953e2f9eca902f219cb7c9f561be51ada0c4ed7c63cfc62ba673d7c",
+  "title": "Intergenerational Fairness in Lithuania"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/10/Industrie-mit-Zukunft-Policy-Brief.pdf": {
+  "etag": "\"f7c3a-65e2fd06d3ca7\"",
+  "file": "industrie-mit-zukunft-policy-brief.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Mon, 19 Oct 2026 11:28:33 GMT",
+  "length": "1014842",
+  "sha256": "f77700a2a06b44ef831bbb14c89fd9dedd99203410fc95139714b280b4b8fdc0",
+  "title": "Industry with a future (Policy Brief (German))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/10/Industrie-mit-Zukunft.pdf": {
+  "etag": "\"b4a3b1-65f60e30ae772\"",
+  "file": "industrie-mit-zukunft.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Tue, 03 Nov 2026 15:26:30 GMT",
+  "length": "11838385",
+  "sha256": "7a27c989c62fea7725c5eab94d8c7a3a1255d7f752dcbdc441d7e4e4d85ff6b4",
+  "title": "Industry with a future (Download the publication (German))"
+ },
+ "https://zoe-institut.de/wp-content/uploads/2026/11/Intergenerational-Fairness-in-Germany.pdf": {
+  "etag": "\"f3cde-6611af7b82ebf\"",
+  "file": "intergenerational-fairness-in-germany.md",
+  "first_seen": "2026-12-10",
+  "kind": "pdf",
+  "last_checked": "2026-12-10",
+  "last_modified": "Wed, 25 Nov 2026 14:51:53 GMT",
+  "length": "998622",
+  "sha256": "113a185c73e3b914bb04ebb69a355d84a5b7fd2427d4fff1be0eed5e1f3b091a",
+  "title": "Intergenerational Fairness in Germany (how can Germany make policymaking work in more a long-term way?)"
+ }
+}
