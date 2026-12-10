@@ -1,8 +1,8 @@
 ---
 id: "zoe-1-5-degree-toolkit-221220-2"
 title: "How to Talk with Policymakers About 1.5-Degree Lifestyles"
-authors: ""
-year: ""
+authors: "Timmer, V., L. Korinek, G. Marshall, C. Gran, L. Le Lannou, L. Akenji and L. Mastny"
+year: "2022"
 source_file: "zoe-1-5-degree-toolkit-221220-2.md"
 pages: "71"
 ---

@@ -2,7 +2,7 @@
 id: "the-case-for-an-executive-vice-president-for-future-generati"
 title: "The case for an Executive Vice-President for Future Generations in the next European Commission"
 authors: ""
-year: ""
+year: "2024"
 source_file: "the-case-for-an-executive-vice-president-for-future-generations-in-the.md"
 pages: "1"
 ---

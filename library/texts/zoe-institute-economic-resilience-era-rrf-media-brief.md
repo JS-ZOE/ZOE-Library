@@ -2,7 +2,7 @@
 id: "zoe-institute-economic-resilience-era-rrf-media-brief"
 title: "Building back better? (Read the media briefing)"
 authors: ""
-year: ""
+year: "2024"
 source_file: "zoe-institute-economic-resilience-era-rrf-media-brief.md"
 pages: "5"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "dnsh-policy-brief-final"
 title: "Ensuring the Significance of 'Do No Significant Harm'"
-authors: ""
-year: ""
+authors: "Miller, C. and Davies, W., Korinek, L., Dastbaz, M., Leminski, M."
+year: "2022"
 source_file: "dnsh-policy-brief-final.md"
 pages: "18"
 ---

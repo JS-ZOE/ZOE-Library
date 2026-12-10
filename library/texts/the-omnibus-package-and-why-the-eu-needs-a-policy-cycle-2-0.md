@@ -2,7 +2,7 @@
 id: "the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0"
 title: "The Omnibus Package and why the EU needs a Policy Cycle 2.0"
 authors: ""
-year: ""
+year: "2025"
 source_file: "the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0.md"
 pages: "1"
 ---

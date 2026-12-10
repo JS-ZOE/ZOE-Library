@@ -2,7 +2,7 @@
 id: "how-europe-can-fix-its-competitiveness-problem"
 title: "How Europe can fix its competitiveness problem"
 authors: ""
-year: ""
+year: "2024"
 source_file: "how-europe-can-fix-its-competitiveness-problem.md"
 pages: "1"
 ---

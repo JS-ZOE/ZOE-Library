@@ -2,7 +2,7 @@
 id: "merge-overview-of-technical-deep-dives"
 title: "MERGE – measuring what matters: Technical and data deep dives"
 authors: ""
-year: ""
+year: "2026"
 source_file: "merge-overview-of-technical-deep-dives.md"
 pages: "41"
 ---

@@ -2,7 +2,7 @@
 id: "inventory-of-eu-indicators"
 title: "Inventory of EU indicators"
 authors: ""
-year: ""
+year: "2021"
 source_file: "inventory-of-eu-indicators.md"
 pages: "1"
 ---

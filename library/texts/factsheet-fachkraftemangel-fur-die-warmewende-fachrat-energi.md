@@ -1,6 +1,6 @@
 ---
 id: "factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energi"
-title: "Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende (Download hier)"
+title: "Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende"
 authors: ""
 year: ""
 source_file: "factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energieunabhangi.md"

@@ -1,8 +1,8 @@
 ---
 id: "strategic-use-european-preference-criteria-1"
 title: "Strategic use of European Preference Criteria (Strategic Use of European Preference Criteria)"
-authors: ""
-year: ""
+authors: "Bertram, L. Barth, J. Hofmann, L. Hafele, J."
+year: "2026"
 source_file: "strategic-use-european-preference-criteria-1.md"
 pages: "22"
 ---

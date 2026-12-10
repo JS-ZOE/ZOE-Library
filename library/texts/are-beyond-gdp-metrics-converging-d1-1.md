@@ -2,7 +2,7 @@
 id: "are-beyond-gdp-metrics-converging-d1-1"
 title: "Are Beyond-GDP metrics converging?"
 authors: ""
-year: ""
+year: "2024"
 source_file: "are-beyond-gdp-metrics-converging-d1-1.md"
 pages: "55"
 ---

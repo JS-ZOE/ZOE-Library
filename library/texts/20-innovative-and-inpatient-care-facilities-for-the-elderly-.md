@@ -2,7 +2,7 @@
 id: "20-innovative-and-inpatient-care-facilities-for-the-elderly-"
 title: "20 innovative and inpatient care facilities for the elderly are project partners"
 authors: ""
-year: ""
+year: "2019"
 source_file: "20-innovative-and-inpatient-care-facilities-for-the-elderly-are-projec.md"
 pages: "1"
 ---

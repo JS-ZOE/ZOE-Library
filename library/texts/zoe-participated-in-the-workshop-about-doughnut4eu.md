@@ -2,7 +2,7 @@
 id: "zoe-participated-in-the-workshop-about-doughnut4eu"
 title: "ZOE participated in the workshop about 'Doughnut4EU'"
 authors: ""
-year: ""
+year: "2020"
 source_file: "zoe-participated-in-the-workshop-about-doughnut4eu.md"
 pages: "1"
 ---

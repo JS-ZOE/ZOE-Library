@@ -1,8 +1,8 @@
 ---
 id: "zoe-report-towards-europe"
 title: "A compass towards 2030"
-authors: ""
-year: ""
+authors: "Barth, J., Lavorel, C., Miller, C., & Hafele, J."
+year: "2021"
 source_file: "zoe-report-towards-europe.md"
 pages: "55"
 ---

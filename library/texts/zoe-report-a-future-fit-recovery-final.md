@@ -1,8 +1,8 @@
 ---
 id: "zoe-report-a-future-fit-recovery-final"
-title: "A future-fit recovery? (available below for download)"
-authors: ""
-year: ""
+title: "A future-fit recovery?"
+authors: "Dirth, E., Barth, J., Davies, W., Gründahl, M., Hafele, J., Korinek, L., Kiberd, E., Miller, C."
+year: "2021"
 source_file: "zoe-report-a-future-fit-recovery-final.md"
 pages: "31"
 ---

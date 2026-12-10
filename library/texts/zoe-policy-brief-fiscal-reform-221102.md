@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-brief-fiscal-reform-221102"
 title: "New Fiscal Rules for the EU"
-authors: ""
-year: ""
+authors: "Bertram, L. and Hafele, J., Korinek, L., Malvezzi, M., Temory, F., Engel, M."
+year: "2022"
 source_file: "zoe-policy-brief-fiscal-reform-221102.md"
 pages: "40"
 ---

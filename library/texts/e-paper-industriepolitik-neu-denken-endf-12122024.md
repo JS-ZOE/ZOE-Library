@@ -1,6 +1,6 @@
 ---
 id: "e-paper-industriepolitik-neu-denken-endf-12122024"
-title: "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten (Download hier)"
+title: "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten"
 authors: ""
 year: ""
 source_file: "e-paper-industriepolitik-neu-denken-endf-12122024.md"

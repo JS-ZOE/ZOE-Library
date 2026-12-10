@@ -2,7 +2,7 @@
 id: "sustainability-and-wellbeing-front-and-centre-of-eu-strategi"
 title: "Sustainability and wellbeing front and centre of EU Strategic Foresight"
 authors: ""
-year: ""
+year: "2023"
 source_file: "sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresigh.md"
 pages: "1"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "zoe-1-5-degree-policy-housing-220211"
 title: "Housing in a Climate-Neutral Europe"
-authors: ""
-year: ""
+authors: "Lorek, S. et al."
+year: "2022"
 source_file: "zoe-1-5-degree-policy-housing-220211.md"
 pages: "14"
 ---

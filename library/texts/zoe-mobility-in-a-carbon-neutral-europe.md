@@ -1,8 +1,8 @@
 ---
 id: "zoe-mobility-in-a-carbon-neutral-europe"
 title: "Mobility in a Carbon-Neutral Europe"
-authors: ""
-year: ""
+authors: "Gran, C., Korinek, L., Le-Lannou, L.-A."
+year: "2022"
 source_file: "zoe-mobility-in-a-carbon-neutral-europe.md"
 pages: "14"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "zoe-study-fiscal-part2"
 title: "Updating the EU’s fiscal rules (Part 2)"
-authors: ""
-year: ""
+authors: "Bertram, L., Hafele, J., Temory, F. & Siebert, J."
+year: "2022"
 source_file: "zoe-study-fiscal-part2.md"
 pages: "20"
 ---

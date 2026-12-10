@@ -2,7 +2,7 @@
 id: "one-year-on-from-the-summit-of-the-future"
 title: "One year on from the Summit of the Future"
 authors: ""
-year: ""
+year: "2025"
 source_file: "one-year-on-from-the-summit-of-the-future.md"
 pages: "1"
 ---

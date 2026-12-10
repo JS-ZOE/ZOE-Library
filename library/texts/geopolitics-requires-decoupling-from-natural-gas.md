@@ -2,7 +2,7 @@
 id: "geopolitics-requires-decoupling-from-natural-gas"
 title: "Geopolitics requires decoupling from natural gas"
 authors: ""
-year: ""
+year: "2024"
 source_file: "geopolitics-requires-decoupling-from-natural-gas.md"
 pages: "1"
 ---

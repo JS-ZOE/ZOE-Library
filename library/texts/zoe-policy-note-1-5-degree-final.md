@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-note-1-5-degree-final"
 title: "1.5 Degree Policy Mix"
-authors: ""
-year: ""
+authors: "Lorek, S. et al."
+year: "2021"
 source_file: "zoe-policy-note-1-5-degree-final.md"
 pages: "12"
 ---

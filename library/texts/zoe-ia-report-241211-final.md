@@ -1,8 +1,8 @@
 ---
 id: "zoe-ia-report-241211-final"
 title: "Evidence-informed policymaking"
-authors: ""
-year: ""
+authors: "Miller, C., Danilaviciute, L., Chevallier, R. and Kormann da Silva, N."
+year: "2024"
 source_file: "zoe-ia-report-241211-final.md"
 pages: "44"
 ---

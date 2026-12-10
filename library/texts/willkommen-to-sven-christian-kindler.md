@@ -2,7 +2,7 @@
 id: "willkommen-to-sven-christian-kindler"
 title: "Willkommen to Sven-Christian Kindler!"
 authors: ""
-year: ""
+year: "2026"
 source_file: "willkommen-to-sven-christian-kindler.md"
 pages: "1"
 ---

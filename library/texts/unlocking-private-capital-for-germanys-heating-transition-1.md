@@ -1,8 +1,8 @@
 ---
 id: "unlocking-private-capital-for-germanys-heating-transition-1"
 title: "Country brief: Unlocking private capital for Germany’s heating transition"
-authors: ""
-year: ""
+authors: "Van Ballegooy, C., Müller, E."
+year: "2025"
 source_file: "unlocking-private-capital-for-germanys-heating-transition-1.md"
 pages: "25"
 ---

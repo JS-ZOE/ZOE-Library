@@ -1,8 +1,8 @@
 ---
 id: "zoe-future-proof-policymaking-240528"
 title: "Future-proof policymaking"
-authors: ""
-year: ""
+authors: "Miller, C., Danilaviciute, L., and Dirth, E."
+year: "2024"
 source_file: "zoe-future-proof-policymaking-240528.md"
 pages: "25"
 ---

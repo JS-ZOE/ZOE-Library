@@ -1,8 +1,8 @@
 ---
 id: "zoe-linking-eu-fiscal-rules-to-climate-targets-1"
 title: "Linking EU fiscal rules to climate targets"
-authors: ""
-year: ""
+authors: "Korinek, L., Bertram, L., Frohn, J., Hafele, J."
+year: "2023"
 source_file: "zoe-linking-eu-fiscal-rules-to-climate-targets-1.md"
 pages: "18"
 ---

@@ -1,6 +1,6 @@
 ---
 id: "economic-resilience-index-final-1"
-title: "The Economic Resilience Index (Read the full report)"
+title: "The Economic Resilience Index"
 authors: ""
 year: ""
 source_file: "economic-resilience-index-final-1.md"

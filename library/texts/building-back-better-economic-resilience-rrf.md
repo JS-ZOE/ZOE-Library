@@ -1,8 +1,8 @@
 ---
 id: "building-back-better-economic-resilience-rrf"
-title: "Building back better? (Read the full report)"
-authors: ""
-year: ""
+title: "Building back better?"
+authors: "Bertram, L., Schiefeling, M., Kaufmann, R., Korinek, L., Hafele, J."
+year: "2024"
 source_file: "building-back-better-economic-resilience-rrf.md"
 pages: "32"
 ---

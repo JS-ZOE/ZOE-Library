@@ -2,7 +2,7 @@
 id: "making-the-voice-of-youth-heard-on-beyond-gdp"
 title: "Making the voice of youth heard on Beyond GDP"
 authors: ""
-year: ""
+year: "2025"
 source_file: "making-the-voice-of-youth-heard-on-beyond-gdp.md"
 pages: "1"
 ---

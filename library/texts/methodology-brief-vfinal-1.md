@@ -1,8 +1,8 @@
 ---
 id: "methodology-brief-vfinal-1"
 title: "Methodology of the RITC"
-authors: ""
-year: ""
+authors: "Miller, C. and Davies, W., Barth, J., Hafele,J., Dirth, E., Korinek, L., Schulze, N., Kögel, N., Kiberd, E."
+year: "2021"
 source_file: "methodology-brief-vfinal-1.md"
 pages: "15"
 ---

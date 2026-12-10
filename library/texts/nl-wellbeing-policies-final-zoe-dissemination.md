@@ -1,8 +1,8 @@
 ---
 id: "nl-wellbeing-policies-final-zoe-dissemination"
 title: "International Examples of a Wellbeing Approach in Practice"
-authors: ""
-year: ""
+authors: "Siebert, J., Bertram, L., Dirth, E., Hafele, J., Castro, E. & Barth, J."
+year: "2022"
 source_file: "nl-wellbeing-policies-final-zoe-dissemination.md"
 pages: "54"
 ---

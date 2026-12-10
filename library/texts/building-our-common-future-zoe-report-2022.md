@@ -1,8 +1,8 @@
 ---
 id: "building-our-common-future-zoe-report-2022"
 title: "Building Our Common Future"
-authors: ""
-year: ""
+authors: "Dirth, E., Kormann da Silva, N."
+year: "2022"
 source_file: "building-our-common-future-zoe-report-2022.md"
 pages: "23"
 ---

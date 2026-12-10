@@ -2,7 +2,7 @@
 id: "draghi-competitiveness-report-not-a-blueprint-for-a-future-f"
 title: "Draghi competitiveness report not a blueprint for a future-fit economy"
 authors: ""
-year: ""
+year: "2024"
 source_file: "draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy.md"
 pages: "1"
 ---

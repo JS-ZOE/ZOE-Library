@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-brief-feasibility-211130"
 title: "Fiscal Policy for a Thriving Europe (this current version)"
-authors: ""
-year: ""
+authors: "Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J."
+year: "2021"
 source_file: "zoe-policy-brief-feasibility-211130.md"
 pages: "37"
 ---

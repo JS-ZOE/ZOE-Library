@@ -2,7 +2,7 @@
 id: "citizen-engagement-and-trust-in-building-long-term-action"
 title: "Citizen engagement and trust in building long-term action"
 authors: ""
-year: ""
+year: "2025"
 source_file: "citizen-engagement-and-trust-in-building-long-term-action.md"
 pages: "1"
 ---

@@ -2,7 +2,7 @@
 id: "the-next-eu-budget-a-vehicle-for-sustainable-and-inclusive-w"
 title: "The next EU Budget: a vehicle for sustainable and inclusive wellbeing?"
 authors: ""
-year: ""
+year: "2025"
 source_file: "the-next-eu-budget-a-vehicle-for-sustainable-and-inclusive-wellbeing.md"
 pages: "1"
 ---

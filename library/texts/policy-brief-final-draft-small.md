@@ -1,8 +1,8 @@
 ---
 id: "policy-brief-final-draft-small"
 title: "Systemic change for a resilient Europe"
-authors: ""
-year: ""
+authors: "Dirth E. and Barth J., Miller C., Bertram L., Korinek L., Hafele J."
+year: "2021"
 source_file: "policy-brief-final-draft-small.md"
 pages: "15"
 ---

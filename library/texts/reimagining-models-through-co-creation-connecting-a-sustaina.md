@@ -2,7 +2,7 @@
 id: "reimagining-models-through-co-creation-connecting-a-sustaina"
 title: "Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality"
 authors: ""
-year: ""
+year: "2025"
 source_file: "reimagining-models-through-co-creation-connecting-a-sustainable-and-in.md"
 pages: "1"
 ---

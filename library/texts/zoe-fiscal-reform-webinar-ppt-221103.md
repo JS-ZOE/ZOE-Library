@@ -1,6 +1,6 @@
 ---
 id: "zoe-fiscal-reform-webinar-ppt-221103"
-title: "New Fiscal Rules for the EU (download the webinar’s slides)"
+title: "New Fiscal Rules for the EU"
 authors: ""
 year: ""
 source_file: "zoe-fiscal-reform-webinar-ppt-221103.md"

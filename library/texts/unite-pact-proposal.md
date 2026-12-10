@@ -1,8 +1,8 @@
 ---
 id: "unite-pact-proposal"
 title: "A Unified Industrial Transition for Europe (UnITE) Pact"
-authors: ""
-year: ""
+authors: "ZOE Institute"
+year: "2024"
 source_file: "unite-pact-proposal.md"
 pages: "11"
 ---

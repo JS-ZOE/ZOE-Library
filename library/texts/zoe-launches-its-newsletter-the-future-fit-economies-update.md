@@ -2,7 +2,7 @@
 id: "zoe-launches-its-newsletter-the-future-fit-economies-update"
 title: "ZOE launches its newsletter: The Future-fit Economies Update"
 authors: ""
-year: ""
+year: "2022"
 source_file: "zoe-launches-its-newsletter-the-future-fit-economies-update.md"
 pages: "1"
 ---

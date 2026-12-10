@@ -1,8 +1,8 @@
 ---
 id: "eri-fiscal-space-1"
 title: "Applying Economic Resilience to Fiscal Policy"
-authors: ""
-year: ""
+authors: "Bertram, L., Korinek, L., Engel, M."
+year: "2023"
 source_file: "eri-fiscal-space-1.md"
 pages: "9"
 ---

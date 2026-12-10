@@ -1,8 +1,8 @@
 ---
 id: "richters-siemoneit-wachstumszwange"
 title: "Growth imperatives: Resource use and accumulation as distortions"
-authors: ""
-year: ""
+authors: "Richters, Oliver; Siemoneit, Andreas"
+year: "2017"
 source_file: "richters-siemoneit-wachstumszwange.md"
 pages: "15"
 ---

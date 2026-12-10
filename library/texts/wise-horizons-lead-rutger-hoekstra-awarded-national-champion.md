@@ -2,7 +2,7 @@
 id: "wise-horizons-lead-rutger-hoekstra-awarded-national-champion"
 title: "WISE Horizon’s lead Rutger Hoekstra awarded National Champion of the Frontiers Planet Prize"
 authors: ""
-year: ""
+year: "2026"
 source_file: "wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-fr.md"
 pages: "1"
 ---

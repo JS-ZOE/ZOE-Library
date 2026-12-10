@@ -1,8 +1,8 @@
 ---
 id: "private-finance-for-industrial-electrification"
 title: "Unlocking private finance for industrial electrification"
-authors: ""
-year: ""
+authors: "Van Ballegooy et al."
+year: "2025"
 source_file: "private-finance-for-industrial-electrification.md"
 pages: "27"
 ---

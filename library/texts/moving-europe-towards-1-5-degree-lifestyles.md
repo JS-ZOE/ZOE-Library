@@ -2,7 +2,7 @@
 id: "moving-europe-towards-1-5-degree-lifestyles"
 title: "Moving Europe towards 1.5-Degree Lifestyles"
 authors: ""
-year: ""
+year: "2021"
 source_file: "moving-europe-towards-1-5-degree-lifestyles.md"
 pages: "1"
 ---

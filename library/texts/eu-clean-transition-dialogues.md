@@ -2,7 +2,7 @@
 id: "eu-clean-transition-dialogues"
 title: "EU clean transition dialogues"
 authors: ""
-year: ""
+year: "2024"
 source_file: "eu-clean-transition-dialogues.md"
 pages: "1"
 ---

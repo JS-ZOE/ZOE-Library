@@ -1,8 +1,8 @@
 ---
 id: "zoe-mainstreaming-wellbeing-and-sustainability-in-policymaki"
 title: "Mainstreaming wellbeing and sustainability in policymaking"
-authors: ""
-year: ""
+authors: "Kaufmann, R., Barth, J., Steffens, L., Le Lannou, L-A., Gerer, A., Kiecker, S."
+year: "2023"
 source_file: "zoe-mainstreaming-wellbeing-and-sustainability-in-policymaking-1.md"
 pages: "49"
 ---

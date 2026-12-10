@@ -2,7 +2,7 @@
 id: "new-commissioner-for-intergenerational-fairness-is-the-eus-t"
 title: "New commissioner for intergenerational fairness is the EU’s ticket out of permacrisis"
 authors: ""
-year: ""
+year: "2024"
 source_file: "new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-.md"
 pages: "1"
 ---

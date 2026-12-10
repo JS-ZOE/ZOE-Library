@@ -1,8 +1,8 @@
 ---
 id: "security-oriented-energy-policy-energy-independence-council"
-title: "Security-orientated energy policy (Download the English report)"
-authors: ""
-year: ""
+title: "Security-orientated energy policy"
+authors: "Energy Independence Council"
+year: "2024"
 source_file: "security-oriented-energy-policy-energy-independence-council.md"
 pages: "127"
 ---

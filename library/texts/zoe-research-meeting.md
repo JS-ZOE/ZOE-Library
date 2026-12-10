@@ -2,7 +2,7 @@
 id: "zoe-research-meeting"
 title: "ZOE research meeting"
 authors: ""
-year: ""
+year: "2019"
 source_file: "zoe-research-meeting.md"
 pages: "1"
 ---

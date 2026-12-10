@@ -2,7 +2,7 @@
 id: "sustainable-prosperity-made-in-europe"
 title: "Sustainable prosperity - made in Europe"
 authors: ""
-year: ""
+year: "2019"
 source_file: "sustainable-prosperity-made-in-europe.md"
 pages: "1"
 ---

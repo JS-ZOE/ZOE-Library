@@ -2,7 +2,7 @@
 id: "future-generations-must-be-given-a-seat-at-the-table"
 title: "Future generations must be given a seat at the table"
 authors: ""
-year: ""
+year: "2023"
 source_file: "future-generations-must-be-given-a-seat-at-the-table.md"
 pages: "1"
 ---

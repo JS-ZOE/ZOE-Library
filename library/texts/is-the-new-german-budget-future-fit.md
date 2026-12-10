@@ -2,7 +2,7 @@
 id: "is-the-new-german-budget-future-fit"
 title: "Is the new German budget future-fit?"
 authors: ""
-year: ""
+year: "2026"
 source_file: "is-the-new-german-budget-future-fit.md"
 pages: "1"
 ---

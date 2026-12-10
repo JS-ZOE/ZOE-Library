@@ -1,6 +1,6 @@
 ---
 id: "industrie-mit-zukunft"
-title: "Industry with a future (Download the publication (German))"
+title: "Industry with a future"
 authors: ""
 year: ""
 source_file: "industrie-mit-zukunft.md"

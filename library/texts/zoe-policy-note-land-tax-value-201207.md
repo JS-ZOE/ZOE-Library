@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-note-land-tax-value-201207"
 title: "Land value taxation"
-authors: ""
-year: ""
+authors: "Löhr D. and Richters O."
+year: "2020"
 source_file: "zoe-policy-note-land-tax-value-201207.md"
 pages: "8"
 ---

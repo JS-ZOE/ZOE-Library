@@ -1,8 +1,8 @@
 ---
 id: "evp-future-generations-proposal"
 title: "A proposal for an Executive Vice-President for Future Generations"
-authors: ""
-year: ""
+authors: "Dirth, E., Miller, C., Kormann da Silva, N., Danilaviciute, L., Kaufmann, R."
+year: "2023"
 source_file: "evp-future-generations-proposal.md"
 pages: "5"
 ---

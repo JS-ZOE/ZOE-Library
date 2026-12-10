@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-cycle-240502"
 title: "A policy cycle 2.0 for the European Commission"
-authors: ""
-year: ""
+authors: "Miller, C., Danilaviciute, L., Kormann da Silva, N., and Dirth, E."
+year: "2024"
 source_file: "zoe-policy-cycle-240502.md"
 pages: "38"
 ---

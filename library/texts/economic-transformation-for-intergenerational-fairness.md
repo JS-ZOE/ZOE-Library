@@ -2,7 +2,7 @@
 id: "economic-transformation-for-intergenerational-fairness"
 title: "Economic transformation for intergenerational fairness"
 authors: ""
-year: ""
+year: "2025"
 source_file: "economic-transformation-for-intergenerational-fairness.md"
 pages: "1"
 ---

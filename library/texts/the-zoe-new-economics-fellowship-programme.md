@@ -2,7 +2,7 @@
 id: "the-zoe-new-economics-fellowship-programme"
 title: "The ZOE New Economics Fellowship Programme"
 authors: ""
-year: ""
+year: "2022"
 source_file: "the-zoe-new-economics-fellowship-programme.md"
 pages: "1"
 ---

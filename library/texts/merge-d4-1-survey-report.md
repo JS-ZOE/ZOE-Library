@@ -2,7 +2,7 @@
 id: "merge-d4-1-survey-report"
 title: "A Survey Report on the Perceptions on Beyond-GDP Approach"
 authors: ""
-year: ""
+year: "2024"
 source_file: "merge-d4-1-survey-report.md"
 pages: "60"
 ---

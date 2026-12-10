@@ -2,7 +2,7 @@
 id: "a-new-social-contract-a-way-to-wellbeing-for-all"
 title: "A new social contract – a way to wellbeing for all?"
 authors: ""
-year: ""
+year: "2024"
 source_file: "a-new-social-contract-a-way-to-wellbeing-for-all.md"
 pages: "1"
 ---

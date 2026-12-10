@@ -1,8 +1,8 @@
 ---
 id: "progress-dependent-principle"
 title: "Progress Over Promises"
-authors: ""
-year: ""
+authors: "Hafele et al."
+year: "2025"
 source_file: "progress-dependent-principle.md"
 pages: "19"
 ---

@@ -2,7 +2,7 @@
 id: "first-meeting-of-the-energy-independence-council-for-a-long-"
 title: "First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out"
 authors: ""
-year: ""
+year: "2023"
 source_file: "first-meeting-of-the-energy-independence-council-for-a-long-term-strat.md"
 pages: "1"
 ---

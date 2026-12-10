@@ -2,7 +2,7 @@
 id: "growth-miracle-or-endangered-development"
 title: "Growth Miracle or Endangered Development?"
 authors: ""
-year: ""
+year: "2017"
 source_file: "growth-miracle-or-endangered-development.md"
 pages: "1"
 ---

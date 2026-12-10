@@ -1,6 +1,6 @@
 ---
 id: "zoe-dp-barth-wider-wachstumszwang"
-title: "Wider den Wachstumszwang (Download hier)"
+title: "Wider den Wachstumszwang"
 authors: ""
 year: ""
 source_file: "zoe-dp-barth-wider-wachstumszwang.md"

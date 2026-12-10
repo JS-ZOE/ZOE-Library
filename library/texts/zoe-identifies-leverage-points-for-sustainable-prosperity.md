@@ -2,7 +2,7 @@
 id: "zoe-identifies-leverage-points-for-sustainable-prosperity"
 title: "ZOE identifies leverage points for sustainable prosperity"
 authors: ""
-year: ""
+year: "2020"
 source_file: "zoe-identifies-leverage-points-for-sustainable-prosperity.md"
 pages: "1"
 ---

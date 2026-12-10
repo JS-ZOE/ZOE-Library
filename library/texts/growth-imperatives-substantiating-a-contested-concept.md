@@ -2,7 +2,7 @@
 id: "growth-imperatives-substantiating-a-contested-concept"
 title: "Growth imperatives: Substantiating a contested concept"
 authors: ""
-year: ""
+year: "2019"
 source_file: "growth-imperatives-substantiating-a-contested-concept.md"
 pages: "1"
 ---

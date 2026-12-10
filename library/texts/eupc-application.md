@@ -1,8 +1,8 @@
 ---
 id: "eupc-application"
 title: "Making 'Made in EU' work for workers (Targeting European Preference Criteria Where They Matter Most)"
-authors: ""
-year: ""
+authors: "Barth, J. and Bertram, L."
+year: "2026"
 source_file: "eupc-application.md"
 pages: "21"
 ---

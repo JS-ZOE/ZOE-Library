@@ -2,7 +2,7 @@
 id: "a-new-eu-commisioner-for-intergenerational-fairness"
 title: "A new EU Commisioner for Intergenerational Fairness"
 authors: ""
-year: ""
+year: "2024"
 source_file: "a-new-eu-commisioner-for-intergenerational-fairness.md"
 pages: "1"
 ---

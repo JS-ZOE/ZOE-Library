@@ -1,8 +1,8 @@
 ---
 id: "framing-competitiveness"
 title: "Framing Competitiveness"
-authors: ""
-year: ""
+authors: "Gater, F., Hofmann L."
+year: "2025"
 source_file: "framing-competitiveness.md"
 pages: "22"
 ---

@@ -2,7 +2,7 @@
 id: "d1-3-meta-synthesis-pdf"
 title: "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?"
 authors: ""
-year: ""
+year: "2024"
 source_file: "d1-3-meta-synthesis-pdf.md"
 pages: "46"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "zoe-economic-resilience-framework"
 title: "A framework for economic resilience"
-authors: ""
-year: ""
+authors: "Hafele, J., Barth, J., Le Lannou, L-A., Bertram, L., Tripathi, R., Kaufmann, R., Engel, M."
+year: "2022"
 source_file: "zoe-economic-resilience-framework.md"
 pages: "35"
 ---

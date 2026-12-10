@@ -1,8 +1,8 @@
 ---
 id: "executive-vice-president-future-generations-portfolio-w-sh-f"
 title: "An Executive Vice President for Future Generations – role portfolio"
-authors: ""
-year: ""
+authors: "ZOE Institute"
+year: "2024"
 source_file: "executive-vice-president-future-generations-portfolio-w-sh-foreword.md"
 pages: "19"
 ---

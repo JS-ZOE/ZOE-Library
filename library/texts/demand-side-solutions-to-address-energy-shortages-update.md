@@ -1,8 +1,8 @@
 ---
 id: "demand-side-solutions-to-address-energy-shortages-update"
 title: "Demand-side solutions to address energy shortages"
-authors: ""
-year: ""
+authors: "Barth, J,. Korinek, L., Leuser, L., Hafele, J., Tomany, S., Gran, C."
+year: "2022"
 source_file: "demand-side-solutions-to-address-energy-shortages-update.md"
 pages: "45"
 ---

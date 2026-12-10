@@ -1,8 +1,8 @@
 ---
 id: "sustainability-linked-fiscal-leeway-1"
 title: "Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.)"
-authors: ""
-year: ""
+authors: "Hafele, J., Korinek, L., Bertram, L."
+year: "2023"
 source_file: "sustainability-linked-fiscal-leeway-1.md"
 pages: "16"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "zoe-1-5-degree-policy-reducing-emissions-web-3-1"
 title: "Reducing Emissions through Equitable 1.5 Degree Lifestyles"
-authors: ""
-year: ""
+authors: "Tomany, S. et al."
+year: "2021"
 source_file: "zoe-1-5-degree-policy-reducing-emissions-web-3-1.md"
 pages: "13"
 ---

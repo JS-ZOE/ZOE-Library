@@ -2,7 +2,7 @@
 id: "simplification-spectacle-a-diversion-from-europe-s-complex-i"
 title: "Simplification ‘spectacle': a diversion from Europe's complex investment challenges"
 authors: ""
-year: ""
+year: "2025"
 source_file: "simplification-spectacle-a-diversion-from-europe-s-complex-investment-.md"
 pages: "1"
 ---

@@ -2,7 +2,7 @@
 id: "zoe-comments-on-german-national-strategy-for-sustainable-dev"
 title: "ZOE comments on German National Strategy for Sustainable Development"
 authors: ""
-year: ""
+year: "2020"
 source_file: "zoe-comments-on-german-national-strategy-for-sustainable-development.md"
 pages: "1"
 ---

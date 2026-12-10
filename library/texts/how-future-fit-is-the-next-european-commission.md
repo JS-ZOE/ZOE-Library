@@ -2,7 +2,7 @@
 id: "how-future-fit-is-the-next-european-commission"
 title: "How future-fit is the next European-Commission?"
 authors: ""
-year: ""
+year: "2024"
 source_file: "how-future-fit-is-the-next-european-commission.md"
 pages: "1"
 ---

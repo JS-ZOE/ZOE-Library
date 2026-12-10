@@ -2,7 +2,7 @@
 id: "zoe-at-the-german-bundestag-and-eu-parliament"
 title: "ZOE at the German Bundestag and EU Parliament"
 authors: ""
-year: ""
+year: "2019"
 source_file: "zoe-at-the-german-bundestag-and-eu-parliament.md"
 pages: "1"
 ---

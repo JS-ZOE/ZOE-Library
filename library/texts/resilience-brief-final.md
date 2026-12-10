@@ -1,8 +1,8 @@
 ---
 id: "resilience-brief-final"
 title: "Defining resilience in economic policymaking"
-authors: ""
-year: ""
+authors: "Kuhls, S., Kormann da Silva, N., Memmen, M., Schulze, N., Hafele, J., Tripathi, R., Temory, F., Dirth, E., Barth, J."
+year: "2022"
 source_file: "resilience-brief-final.md"
 pages: "22"
 ---

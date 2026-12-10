@@ -1,8 +1,8 @@
 ---
 id: "enabling-the-green-and-just-transition"
 title: "Enabling the green and just transition"
-authors: ""
-year: ""
+authors: "Miller, C. and Kormann da Silva, N."
+year: "2023"
 source_file: "enabling-the-green-and-just-transition.md"
 pages: "44"
 ---

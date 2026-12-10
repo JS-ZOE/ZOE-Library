@@ -1,8 +1,8 @@
 ---
 id: "5-point-plan-eu-industrial-policy"
 title: "A 5-point plan for EU Industrial Policy"
-authors: ""
-year: ""
+authors: "Hafele, J., Barth, J."
+year: "2023"
 source_file: "5-point-plan-eu-industrial-policy.md"
 pages: "9"
 ---

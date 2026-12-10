@@ -1,8 +1,8 @@
 ---
 id: "zoe-policy-note-free-days-201210"
 title: "Free days for future"
-authors: ""
-year: ""
+authors: "Heyden A."
+year: "2020"
 source_file: "zoe-policy-note-free-days-201210.md"
 pages: "9"
 ---

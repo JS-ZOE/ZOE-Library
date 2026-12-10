@@ -1,8 +1,8 @@
 ---
 id: "zoe-institute-intergenerational-governance-matrix"
 title: "The Intergenerational Governance Matrix"
-authors: ""
-year: ""
+authors: "Chevallier, R., Miller, C. and Danilaviciute, D."
+year: "2026"
 source_file: "zoe-institute-intergenerational-governance-matrix.md"
 pages: "13"
 ---

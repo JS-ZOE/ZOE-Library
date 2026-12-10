@@ -1,8 +1,8 @@
 ---
 id: "policy-brief-financing-for-a-future-fit-europe-final2"
 title: "Financing for a future-fit Europe"
-authors: ""
-year: ""
+authors: "Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J."
+year: "2021"
 source_file: "policy-brief-financing-for-a-future-fit-europe-final2.md"
 pages: "12"
 ---

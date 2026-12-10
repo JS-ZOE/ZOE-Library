@@ -1,8 +1,8 @@
 ---
 id: "zoe-1-5-degree-policy-equitable-lifestyles-web-211221-2"
 title: "Equitable 1.5 Degree Lifestyles"
-authors: ""
-year: ""
+authors: "Lorek, S. et al."
+year: "2021"
 source_file: "zoe-1-5-degree-policy-equitable-lifestyles-web-211221-2.md"
 pages: "16"
 ---

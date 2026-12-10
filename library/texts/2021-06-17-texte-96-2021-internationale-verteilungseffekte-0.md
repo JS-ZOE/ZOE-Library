@@ -1,6 +1,6 @@
 ---
 id: "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0"
-title: "Internationale Verteilungseffekte von Ressourceneffizienz (Download hier)"
+title: "Internationale Verteilungseffekte von Ressourceneffizienz"
 authors: ""
 year: ""
 source_file: "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0.md"

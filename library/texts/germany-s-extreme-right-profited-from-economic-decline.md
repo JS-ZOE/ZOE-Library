@@ -2,7 +2,7 @@
 id: "germany-s-extreme-right-profited-from-economic-decline"
 title: "Germany's extreme right profited from economic decline"
 authors: ""
-year: ""
+year: "2025"
 source_file: "germany-s-extreme-right-profited-from-economic-decline.md"
 pages: "1"
 ---

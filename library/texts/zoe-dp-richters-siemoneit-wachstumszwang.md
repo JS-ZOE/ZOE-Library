@@ -1,6 +1,6 @@
 ---
 id: "zoe-dp-richters-siemoneit-wachstumszwang"
-title: "Wachstumszwang – eine Übersicht (Download hier)"
+title: "Wachstumszwang – eine Übersicht"
 authors: ""
 year: ""
 source_file: "zoe-dp-richters-siemoneit-wachstumszwang.md"

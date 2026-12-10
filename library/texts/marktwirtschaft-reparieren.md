@@ -2,7 +2,7 @@
 id: "marktwirtschaft-reparieren"
 title: "Marktwirtschaft reparieren"
 authors: ""
-year: ""
+year: "2019"
 source_file: "marktwirtschaft-reparieren.md"
 pages: "1"
 ---

@@ -1,6 +1,6 @@
 ---
 id: "sicherheitsorientierte-energiepolitik-bericht-fachrat"
-title: "Sicherheitsorientierte Energiepolitik (Download hier)"
+title: "Sicherheitsorientierte Energiepolitik"
 authors: ""
 year: ""
 source_file: "sicherheitsorientierte-energiepolitik-bericht-fachrat.md"
