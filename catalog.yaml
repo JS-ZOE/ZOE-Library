@@ -1,0 +1,22 @@
+# Your own descriptions of documents. Optional: documents collected from the website,
+# or uploaded to documents/, are indexed and searched without an entry here.
+# An entry adds or corrects metadata, and a good summary helps Claude judge relevance.
+# Anything here takes precedence over automatic metadata and drafted summaries.
+#
+# For a document collected from the website, "file" is its name in documents/web/
+# (see sources-state.json). Entries without "file" are catalog-only, e.g. a book
+# you can't upload. Example (remove the # signs and edit):
+#
+#  - file: industrie-mit-zukunft.md
+#    title: "Industrie mit Zukunft"
+#    authors: ["Surname, Firstname"]
+#    year: 2026
+#    type: study
+#    language: de
+#    link: https://zoe-institut.de/publication/industrie-mit-zukunft/
+#    keywords: [industrial policy, Germany, good jobs]
+#    summary: >
+#      Three to five sentences: main argument, material or method, key findings.
+#    notes: "Optional: why it matters for this library."
+
+documents: []

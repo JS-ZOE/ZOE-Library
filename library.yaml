@@ -1,0 +1,66 @@
+# Settings for your library skill. Edit these, then commit.
+
+# Short identifier for the skill: lowercase letters, digits and hyphens only.
+skill_name: zoe-library
+
+# The name people will see.
+library_name: "ZOE Institute library"
+
+# One or two sentences about the collection: what it holds, who curates it, why.
+about: >
+  Publications and news posts of the ZOE Institute for Future-fit Economies, in English and
+  German, collected automatically from zoe-institut.de. Edit this description as you like.
+
+# The subjects the library covers, as a comma-separated list. This is what Claude
+# uses to decide when to consult the library, so be generous with related terms.
+topics: "future-fit and wellbeing economies, beyond GDP and wellbeing indicators, EU fiscal rules and the EU budget, industrial policy and competitiveness, the green transition and climate policy, green finance, energy policy, intergenerational fairness and future generations, economic resilience, sufficiency and 1.5-degree lifestyles, growth imperatives and degrowth, policymaking and governance in the EU and Germany"
+
+# Languages the documents are written in (Claude translates search terms into these).
+languages: "English, German"
+
+# Leave repo empty when the library lives on GitHub: it is filled in automatically.
+repo: ""
+branch: main
+
+# Websites to check weekly for new PDFs (and, optionally, web pages).
+# Leave as [] if you only upload documents yourself.
+sources:
+  # English publications: the list links to one page per publication, which links the PDF
+  - url: https://zoe-institut.de/en/publications/
+    max_depth: 1                          # look one click beyond the list
+    follow: ["/en/publication/"]          # ...but only into publication pages
+    include: ["/wp-content/uploads/"]     # keep PDFs hosted on the ZOE site
+    partner_documents: true               # also fetch documents these pages link on partner websites
+    pages_if_no_pdf: ["/en/publication/"] # if no document can be fetched at all, keep the summary page
+  # German publications
+  - url: https://zoe-institut.de/publikationen/
+    max_depth: 1
+    follow: ["/publication/"]
+    include: ["/wp-content/uploads/"]
+    partner_documents: true
+    pages_if_no_pdf: ["/publication/"]
+  # News posts, saved as text (plus any PDFs they link on the ZOE site)
+  - url: https://zoe-institut.de/en/news-2/
+    max_depth: 1
+    follow: ["/en/news/"]
+    pages: ["/en/news/"]
+    include: ["/wp-content/uploads/"]
+
+# Other options per source: exclude: ["..."] never follows matching addresses;
+# max_pages (default 300) caps pages visited per run; recheck_known_pages: true
+# revisits pages already checked in earlier runs (normally only new ones are opened).
+
+# false: from website PDFs, keep only the extracted text (page by page) and link to the
+#        original on the website. Smaller repository, and the PDF files aren't re-hosted.
+# true:  also store the PDF files themselves in the repository.
+keep_website_pdfs: false
+
+# Seconds to wait between requests to the website, to be polite.
+request_delay_seconds: 1.5
+
+# Model used for automatic summaries (only if an ANTHROPIC_API_KEY secret is set).
+summary_model: claude-haiku-5-5
+
+# true: bundle full texts in the skill as an offline fallback.
+# false: bundle only the catalog (smaller file); full texts are read live from GitHub.
+bundle_fulltext: true
