@@ -38,7 +38,9 @@ import yaml
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_library import clean  # noqa: E402
+import build_library  # noqa: E402
+from build_library import clean, low_text, pdf_pages  # noqa: E402
+from urllib.parse import unquote  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "documents" / "web"
@@ -56,6 +58,7 @@ DOWNLOAD_WORDS = re.compile(
     re.I)
 UA = "LibrarySkillBot/1.0 (+builds a reading index for a Claude skill)"
 KEEP_PDFS = False        # set from library.yaml: keep_website_pdfs
+PARTNER_SKIP = []        # set from library.yaml: partner_skip
 MAX_PDF_MB = 45          # GitHub refuses files over 100 MB; keep well below
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".zip", ".mp3", ".mp4",
             ".mov", ".css", ".js", ".ico", ".xml", ".rss", ".doc", ".xls", ".xlsx", ".ppt", ".pptx")
@@ -144,7 +147,7 @@ def crawl(src, f, state, report):
     page_pats = src.get("pages") or []
     fallback_pats = src.get("pages_if_no_pdf") or []
     recheck = bool(src.get("recheck_known_pages", False))
-    partners = bool(src.get("partner_documents", False))
+    partners = src.get("partner_documents", False)   # true: only for pages without their own PDF; "always"
 
     queue, seen, visited = deque([(start, 0)]), {norm(start)}, 0
     pdfs = {}   # url -> title
@@ -199,7 +202,7 @@ def crawl(src, f, state, report):
                 queue.append((link, depth + 1))
 
         partner_ok = 0
-        if depth > 0 and partners:
+        if depth > 0 and partners and (partners == "always" or page_pdfs == 0):
             for link, text in partner_links(soup, r.url, host):
                 if fetch_partner(link, text, url, title, f, state, report):
                     partner_ok += 1
@@ -283,23 +286,21 @@ def save_pdf(url, link_text, f, state, report, extra=None, quiet=False):
         record(state, url, duplicate_of=state[twin]["file"], sha256=digest, **extra)
         report["duplicates"] += 1
         return True, None
-    stem = slug(Path(urlparse(url).path).stem)
+    stem = slug(unquote(Path(urlparse(url).path).stem))
     OUT.mkdir(parents=True, exist_ok=True)
     if KEEP_PDFS:
         name = unique_name(stem, ".pdf", state, url)
         (OUT / name).write_bytes(data)
     else:
-        # store only the extracted text, page by page; the original stays on the website
-        import io
-        from pypdf import PdfReader
+        # store only the extracted text, page by page (text recognition for scans); the original stays online
         try:
-            pages = [clean(pg.extract_text() or "") for pg in PdfReader(io.BytesIO(data)).pages]
+            pages = pdf_pages(data)
         except Exception as e:
             return fail(f"the PDF could not be read ({type(e).__name__})")
         name = unique_name(stem, ".md", state, url)
         body = "\n\n".join(f"=== page {i} ===\n{t}" for i, t in enumerate(pages, 1))
         (OUT / name).write_text(f"# {link_text or stem}\n\nSource: {url}\n\n{body}\n", encoding="utf-8")
-    fields = dict(kind="pdf", sha256=digest, title=link_text or None, etag=r.headers.get("etag"),
+    fields = dict(kind="pdf", sha256=digest, ocr_checked=True, title=link_text or None, etag=r.headers.get("etag"),
                   length=r.headers.get("content-length"), last_modified=r.headers.get("last-modified"))
     fields.update(extra)
     record(state, url, file=name, **fields)
@@ -330,6 +331,8 @@ def partner_links(soup, page_url, host):
         link = urldefrag(urljoin(page_url, a["href"].strip()))[0]
         p = urlparse(link)
         if p.scheme not in ("http", "https") or p.netloc == host or any(x in p.netloc for x in SOCIAL):
+            continue
+        if matches(link, PARTNER_SKIP):
             continue
         text = a.get_text(" ", strip=True)
         if p.path.lower().endswith(".pdf") or "doi.org" in p.netloc or DOWNLOAD_WORDS.search(text) \
@@ -444,10 +447,40 @@ def partner_pdf_candidates(soup, page_url):
     return found
 
 
+def ocr_backfill(state, f, report):
+    """Re-read, with text recognition, PDFs collected earlier that came out (almost) empty."""
+    if KEEP_PDFS:
+        return    # the build reads (and recognises) the stored PDFs itself
+    for url, v in state.items():
+        name = v.get("file")
+        if not name or not name.endswith(".md") or v.get("ocr_checked") or v.get("kind") not in ("pdf", "partner"):
+            continue
+        path = OUT / name
+        if not path.exists():
+            continue
+        v["ocr_checked"] = True
+        text = path.read_text(encoding="utf-8")
+        pages = re.split(r"^=== page \d+ ===$", text, flags=re.M)[1:]
+        if not pages or not low_text(pages):
+            continue
+        try:
+            r = f.get(url)
+            new = pdf_pages(r.content) if r.status_code == 200 and r.content[:4] == b"%PDF" else None
+        except Exception:
+            new = None
+        if new and sum(len(t) for t in new) > sum(len(t.strip()) for t in pages) + 50:
+            head = text.split("=== page 1 ===", 1)[0]
+            body = "\n\n".join(f"=== page {i} ===\n{t}" for i, t in enumerate(new, 1))
+            path.write_text(head + body + "\n", encoding="utf-8")
+            v["ocr"] = True
+            report["ocr"].append(name)
+
+
 def write_manual_list(state):
     rows = []
     for url, v in sorted(state.items(), key=lambda kv: kv[1].get("first_seen", "")):
-        if v.get("kind") != "partner" or v.get("status") != "failed" or manual_file(v["manual_stem"]):
+        if v.get("kind") != "partner" or v.get("status") != "failed" or manual_file(v["manual_stem"]) \
+                or matches(url, PARTNER_SKIP):
             continue
         rows.append(f"| [{v.get('via_title') or v['via']}]({v['via']}) | {url} | {v.get('reason', '')} "
                     f"| `documents/manual/{v['manual_stem']}.pdf` |")
@@ -488,8 +521,10 @@ def main():
     if not sources:
         print("No sources in library.yaml; nothing to check.")
         return
-    global KEEP_PDFS
+    global KEEP_PDFS, PARTNER_SKIP
     KEEP_PDFS = bool(config.get("keep_website_pdfs", False))
+    PARTNER_SKIP = list(config.get("partner_skip") or [])
+    build_library.OCR_LANGS = config.get("ocr_languages") or build_library.OCR_LANGS
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
     if "--list-only" in sys.argv:
         # no website visits: just refresh MANUAL_UPLOADS_NEEDED.md (e.g. after a manual upload)
@@ -497,7 +532,7 @@ def main():
         print(f"{n} partner documents still need uploading by hand." if n else "No manual uploads needed.")
         return
     report = {"new": [], "updated": [], "errors": [], "pages_visited": 0, "robots_skipped": 0,
-              "known_skipped": 0, "duplicates": 0, "partner_tried": 0, "partner_new_failures": []}
+              "known_skipped": 0, "duplicates": 0, "partner_tried": 0, "partner_new_failures": [], "ocr": []}
     f = Fetcher(delay=float(config.get("request_delay_seconds", 1.5)))
     for src in sources:
         if isinstance(src, str):
@@ -507,9 +542,10 @@ def main():
 
     # retry partner documents that failed in earlier runs (pages already visited aren't reopened)
     for url, v in list(state.items()):
-        if v.get("kind") == "partner" and v.get("status") == "failed" \
+        if v.get("kind") == "partner" and v.get("status") == "failed" and not matches(url, PARTNER_SKIP) \
                 and v.get("attempts", 0) < MAX_ATTEMPTS and v.get("last_checked") != dt.date.today().isoformat():
             fetch_partner(url, "", v["via"], v.get("via_title"), f, state, report)
+    ocr_backfill(state, f, report)
     open_manual = write_manual_list(state)
     REPORT_FILE.write_text(json.dumps({"new_partner_failures": len(report["partner_new_failures"]),
                                        "manual_uploads_needed": open_manual}), encoding="utf-8")
@@ -526,6 +562,8 @@ def main():
             print(f"  ~ {line}")
     if report["duplicates"]:
         print(f"Skipped {report['duplicates']} PDFs identical to ones already in the library.")
+    if report["ocr"]:
+        print(f"Text recognition (OCR) recovered the text of {len(report['ocr'])} scanned PDFs: " + ", ".join(report["ocr"]))
     if report["partner_tried"]:
         print(f"Partner websites: tried {report['partner_tried']} document links.")
     for line in report["partner_new_failures"]:

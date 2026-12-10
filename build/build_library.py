@@ -46,19 +46,60 @@ def clean(text):
     return text.strip()
 
 
+OCR_LANGS = "eng+deu"     # set from library.yaml: ocr_languages
+OCR_MAX_PAGES = 150
+
+
+def low_text(pages):
+    return sum(len(p) for p in pages) < 100 * max(1, len(pages))
+
+
+def ocr_pdf(data):
+    """Recognise text in a scanned PDF (bytes). Returns page texts, or None if OCR isn't available."""
+    import shutil, subprocess, tempfile
+    if not (shutil.which("tesseract") and shutil.which("pdftoppm")):
+        return None
+    with tempfile.TemporaryDirectory() as d:
+        src = Path(d) / "in.pdf"
+        src.write_bytes(data)
+        try:
+            subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "-l", str(OCR_MAX_PAGES), str(src),
+                            str(Path(d) / "p")], check=True, capture_output=True, timeout=900)
+        except Exception:
+            return None
+        pages = []
+        for img in sorted(Path(d).glob("p-*.png"), key=lambda p: int(p.stem.rsplit("-", 1)[-1])):
+            try:
+                r = subprocess.run(["tesseract", str(img), "-", "-l", OCR_LANGS],
+                                   capture_output=True, text=True, timeout=300)
+                pages.append(clean(r.stdout))
+            except Exception:
+                pages.append("")
+        return pages
+
+
+def pdf_pages(data):
+    """Page texts of a PDF (bytes), using OCR when the PDF has (almost) no text layer."""
+    import io
+    from pypdf import PdfReader
+    pages = []
+    for page in PdfReader(io.BytesIO(data)).pages:
+        try:
+            pages.append(clean(page.extract_text() or ""))
+        except Exception:
+            pages.append("")
+    if low_text(pages):
+        ocr = ocr_pdf(data)
+        if ocr and sum(len(p) for p in ocr) > sum(len(p) for p in pages):
+            return ocr
+    return pages
+
+
 def extract(path):
     """Return a list of page texts."""
     ext = path.suffix.lower()
     if ext == ".pdf":
-        from pypdf import PdfReader
-        reader = PdfReader(str(path))
-        pages = []
-        for page in reader.pages:
-            try:
-                pages.append(clean(page.extract_text() or ""))
-            except Exception:
-                pages.append("")
-        return pages
+        return pdf_pages(path.read_bytes())
     if ext == ".docx":
         import docx
         d = docx.Document(str(path))
@@ -114,7 +155,9 @@ def load_yaml(name, default):
 
 
 def main():
+    global OCR_LANGS
     config = load_yaml("library.yaml", {})
+    OCR_LANGS = config.get("ocr_languages") or OCR_LANGS
     catalog = load_yaml("catalog.yaml", {}).get("documents") or []
 
     skill_name = slug(config.get("skill_name") or "document-library")
@@ -187,8 +230,6 @@ def main():
         item = {"id": new_id(path.stem), "file": fname, "_path": path}
         fill(item, fname)
         item.setdefault("title", pdf_title(path) or path.stem.replace("_", " ").replace("-", " "))
-        if not item.get("summary"):
-            warnings.append(f"'{fname}' has no summary (add one to catalog.yaml, or enable automatic summaries)")
         entries.append(item)
 
     # fresh output
@@ -205,7 +246,8 @@ def main():
         chars = sum(len(p) for p in pages)
         e["_pages"] = len(pages)
         if chars < 100 * max(1, len(pages)):
-            warnings.append(f"'{path.name}': almost no text extracted (scanned PDF?). Run OCR on it, or add a summary.")
+            warnings.append(f"'{path.name}': almost no text (a scanned PDF?). Text recognition is tried on the "
+                            "next website check; if it stays empty, add a summary in catalog.yaml.")
         if chars == 0:
             continue
         e["_opening"] = one_line(" ".join(pages))[:500]
@@ -219,6 +261,11 @@ def main():
         (LIB / "texts" / f"{e['id']}.md").write_text(f"---\n{head}\n---\n\n{body}\n", encoding="utf-8")
         e["_has_text"] = True
         full_texts += 1
+
+    missing = sum(1 for e in entries if not e.get("summary"))
+    if missing:
+        warnings.append(f"{missing} documents have no summary yet. They are fully searchable; a summary "
+                        "(in catalog.yaml, or drafted automatically with an API key) helps Claude judge relevance.")
 
     built = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     write_index(config, entries, built)
