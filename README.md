@@ -57,7 +57,17 @@ Some sites build their pages with JavaScript, hide documents behind a login or a
 
 To add it by hand: download it in your browser, rename it as shown in `MANUAL_UPLOADS_NEEDED.md`, and upload it to the `documents/manual` folder (**Add file → Upload files**). The library is rebuilt right away, the document is linked to its publication, the summary page is replaced, and it disappears from the list.
 
-**Automatic summaries (optional).** Documents picked up from a website arrive without summaries. They're still fully searchable, but a summary helps Claude judge relevance. To have them drafted automatically, create an API key at console.anthropic.com (it's paid per use; a summary costs a fraction of a cent with the default model), then in the repository go to **Settings → Secrets and variables → Actions → New repository secret**, name it `ANTHROPIC_API_KEY`, and paste the key. Drafts go to `summaries.yaml`, where you can correct them. Anything you write in `catalog.yaml` always wins.
+**Summaries.** Every document is fully searchable. For the catalog, which Claude reads first to pick candidates, each document is described by, in order of preference:
+
+1. your own entry in `catalog.yaml`;
+2. a summary in `summaries.yaml` (written by Claude in a chat, or drafted automatically if you add an API key, see below);
+3. otherwise, an automatic excerpt from the document's own executive summary, abstract, introduction or opening. No setup or API needed.
+
+Authors and year are also picked up automatically from "Please cite as ..." lines and publication dates where the document has them.
+
+**Filling the catalogue in batches, via chat (no API key).** Each build writes `CATALOG_GAPS.md`: every document with a missing or weak summary, author, year or type, most urgent first. To work through it, say in a Claude chat where the skill is added: *"Fill the next catalogue batch for the ZOE Institute library."* Claude reads the next dozen documents on the list and gives you a file named `summaries-batch-<date>.yaml`. Upload it to the top level of the repository. The library rebuilds and those documents drop off the list. Say "another batch" for more in the same chat. You can correct any entry in those files, and anything in `catalog.yaml` takes precedence.
+
+*Optional:* with an Anthropic API key saved as a repository secret named `ANTHROPIC_API_KEY` (**Settings → Secrets and variables → Actions → New repository secret**), new documents get a summary drafted automatically each week, paid per use.
 
 GitHub pauses scheduled runs in public repositories after 60 days without any activity. If that happens, you'll get an email; re-enable the workflow in the **Actions** tab.
 
