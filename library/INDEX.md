@@ -1,6 +1,6 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-10 15:38 UTC.
+198 documents. Built 2026-12-10 15:39 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## 20-innovative-and-inpatient-care-facilities-for-the-elderly-
