@@ -616,28 +616,25 @@ def write_index(config, entries, built):
 def build_skill(config, skill_name, repo, branch, n_docs):
     library_name = one_line(config.get("library_name") or "Document library")
     topics = one_line(config.get("topics") or "the subjects its documents cover")
-    about = (config.get("about") or "").strip() or f"A curated library of {n_docs} documents on {topics}."
+    about = (config.get("about") or "").strip() or f"A curated library of {n_docs} documents."
+    about += f"\n\nIt covers: {topics}."
     languages = one_line(config.get("languages") or "English")
 
-    description = (
-        f"Checks the library \"{library_name}\" ({n_docs} documents on {topics}) for documents relevant to the "
-        "current conversation and reports what they say, with page references. Use whenever the conversation touches "
-        "these topics, the user asks what the library, our documents or the sources say, or drafts or argues something "
-        "the library might support or contradict, even without naming the library. Also for filling the catalogue "
-        "(\"catalogue batch\")."
-    )
-    try:
-        names = json.loads((LIB / "use-cases" / "names.json").read_text(encoding="utf-8"))
-    except Exception:
-        names = []
-    if names:
-        extra = " Pre-scripted tasks: " + ", ".join(n.lower() for n in names) + "."
-        if len(description) + len(extra) <= 1024:
-            description += extra
+    # claude.ai accepts skill descriptions of at most 200 characters
+    limit = int(config.get("description_max_chars") or 200)
+    description = one_line(config.get("skill_description") or "")
+    if len(description) > limit:
+        warnings.append(f"skill_description in library.yaml has {len(description)} characters; claude.ai accepts "
+                        f"at most {limit}. Using a shorter automatic description instead.")
+        description = ""
+    if not description:
+        description = (f"Checks the {library_name} ({n_docs} documents) for what it says on the topic at hand, "
+                       "with page references; also briefings, draft checks, reading lists and catalogue batches.")
+        if len(description) > limit:
+            description = f"Searches the {library_name} for what it says on the topic at hand, with page references."
     description = description.replace("<", "(").replace(">", ")")
-    if len(description) > 1024:
-        warnings.append("Skill description over 1024 characters and was cut off; shorten 'topics' in library.yaml.")
-        description = description[:1020] + "..."
+    if len(description) > limit:
+        description = description[:limit - 3].rsplit(" ", 1)[0] + "..."
 
     out = DIST / skill_name
     shutil.rmtree(out, ignore_errors=True)
