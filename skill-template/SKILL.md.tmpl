@@ -30,7 +30,7 @@ Read the conversation, not just the last message. The topic is the underlying qu
 
 ## 3. Screen the catalog, then the full texts
 
-Read `LIBRARY_DIR/INDEX.md`. It has one entry per document: citation, summary, keywords, link, and whether a full text exists. Summaries marked "drafted automatically" were written by a model from the text and are a guide, not the curator's view. Note candidates from the summaries.
+Read `LIBRARY_DIR/INDEX.md`. It has one entry per document: citation, summary, keywords, link, and whether a full text exists. Where no curated summary exists, the entry shows an excerpt from the document's own summary, introduction or opening, or a summary marked "written by Claude from the document". Treat both as a guide to what the document covers, not as the curator's view. Note candidates from the summaries.
 
 Then search the full texts, because summaries miss things:
 
@@ -85,3 +85,42 @@ Guidance on the report:
 - **Page numbers** are positions in the PDF, which can differ from the printed page numbers of a journal or book. Label them "PDF p." so the user can find them.
 - **Don't merge the library with your own knowledge** without marking it. If you add context from outside the library, say so explicitly, so the user always knows what the library itself supports.
 - Offer a natural follow-up when it helps: reading a document more closely, comparing two documents, or searching for an angle you didn't cover.
+
+## Maintaining the catalogue (only when asked)
+
+When the user asks to fill or update the catalogue, or for a "catalogue batch", don't search the library. Write catalogue entries for documents whose entry is missing or weak instead:
+
+```bash
+python3 scripts/get_library.py --refresh
+python3 scripts/catalog_batch.py LIBRARY_DIR --size 12
+```
+
+This prints the next documents from the gaps list (most urgent first). For each one you get what is already known, what is missing, and the opening and closing text. Read more of a document with `search_library.py LIBRARY_DIR --show ID --pages ...` when the printed text doesn't show what it argues. If the user asks for another batch in the same chat before uploading the first, continue with the `--start` number the script prints.
+
+For each document, write an entry with the fields that are missing or weak:
+
+- `title`: the document's own title, in its original language
+- `authors`: as named in the document, e.g. `["Hafele, Jakob", "Barth, Jonathan"]`. Use the issuing organisation if no people are named, and leave the field out if neither is stated.
+- `year`: only if the document states it
+- `type`: e.g. report, policy brief, discussion paper, journal article, briefing, slide deck, news post, project deliverable
+- `language`: ISO code (en, de, ...)
+- `keywords`: 5 to 10 terms, including the key places, institutions, policies and concepts
+- `summary`: 3 to 5 sentences in English covering the main argument or purpose, the material or method, the key findings or recommendations, and what is distinctive about it. Base it only on the text, and don't evaluate it.
+
+Never guess an author, year or finding. When the text doesn't settle something, leave the field out. When a document has no readable text and you can't see its content, leave it out of the file and tell the user.
+
+Put all entries in one YAML file, keyed by the FILE KEY the script printed. Name it `summaries-batch-YYYY-MM-DD.yaml` with today's date, adding `-2`, `-3` for further batches on the same day:
+
+```yaml
+industrie-mit-zukunft.md:
+  title: "Industrie mit Zukunft"
+  authors: ["ZOE Institute for Future-fit Economies"]
+  year: 2026
+  type: study
+  language: de
+  keywords: [industrial policy, Germany, good jobs, structural change]
+  summary: >
+    Three to five sentences ...
+```
+
+Check that the file parses (`python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" FILE`), then give it to the user as a downloadable file. Tell them in one or two lines to upload it to the top level of the library's repository (**Add file → Upload files**). The library then rebuilds, and these documents drop off the gaps list (`CATALOG_GAPS.md` in the repository). Entries the user writes in `catalog.yaml` always take precedence over these.
