@@ -198,6 +198,39 @@ def auto_citation(pages, is_web):
     return out
 
 
+TYPE_RULES = [   # (pattern in title/file name/address, type); first match wins
+    (r"press[- ]?release|pressemitteilung", "press release"),
+    (r"media[- ]?brief", "media brief"),
+    (r"executive[- ]?summary|zusammenfassung", "executive summary"),
+    (r"policy[- _]?brief", "policy brief"),
+    (r"policy[- _]?note", "policy note"),
+    (r"discussion[- _]?paper|\bdp\d*\b|-dp\d*-|voeoe-dp", "discussion paper"),
+    (r"working[- _]?paper", "working paper"),
+    (r"fact[- _]?sheet", "factsheet"),
+    (r"slide|\bppt\b|webinar", "slide deck"),
+    (r"deliverable|\bd\d\.\d", "project deliverable"),
+    (r"briefing", "briefing"),
+    (r"toolkit|toolbox|tool\b", "toolkit"),
+    (r"country[- _]?brief", "country brief"),
+    (r"methodolog", "methodology note"),
+    (r"proposal", "proposal"),
+    (r"report|bericht|studie|study", "report"),
+]
+
+
+def auto_type(e, path):
+    link = str(e.get("link") or "")
+    if "/news/" in link or "/blog/" in link:
+        return "news post"
+    hay = " ".join([str(e.get("title") or ""), path.name, link]).lower()
+    for pat, kind in TYPE_RULES:
+        if re.search(pat, hay):
+            return kind
+    if e.get("_webpage"):
+        return "web page"
+    return None
+
+
 def pdf_title(path):
     if path.suffix.lower() in (".md", ".txt"):
         for line in path.read_text(encoding="utf-8", errors="replace").splitlines()[:20]:
@@ -332,6 +365,13 @@ def main():
         entries.append(item)
 
     # fresh output
+    previous_added = {}
+    try:
+        for d in json.loads((LIB / "catalog.json").read_text(encoding="utf-8"))["documents"]:
+            if d.get("added") and d.get("file"):
+                previous_added[d["file"]] = d["added"]
+    except Exception:
+        pass
     shutil.rmtree(LIB, ignore_errors=True)
     (LIB / "texts").mkdir(parents=True)
 
@@ -358,6 +398,10 @@ def main():
             label, excerpt = auto_excerpt(pages, is_web)
             if excerpt:
                 e["_excerpt"], e["_excerpt_label"] = excerpt, label
+        if not e.get("type"):
+            guessed = auto_type(e, path)
+            if guessed:
+                e["type"], e["_auto_type"] = guessed, True
         if not e.get("authors") or not e.get("year"):
             for k, v in auto_citation(pages, is_web).items():
                 e.setdefault(k, v) if e.get(k) else e.__setitem__(k, v)
@@ -382,6 +426,10 @@ def main():
 
     built = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     write_index(config, entries, built)
+    write_catalog_json(entries, built, previous_added)
+    n_cases = copy_use_cases()
+    if n_cases:
+        print(f"{n_cases} use cases published.")
     gaps = write_gaps(config, entries, built, repo)
     if gaps:
         print(f"{gaps} documents have missing or weak catalogue information: see CATALOG_GAPS.md")
@@ -393,6 +441,67 @@ def main():
     print(f"Built {len(entries)} documents ({full_texts} with full text) -> library/ and dist/{skill_name}.skill")
     for w in warnings:
         print(f"WARNING: {w}")
+
+
+def write_catalog_json(entries, built, previous_added):
+    """Structured catalogue for filtering by date, year, type or keyword (scripts/list_documents.py)."""
+    today = dt.date.today().isoformat()
+    docs = []
+    for e in entries:
+        f = e.get("file")
+        added = previous_added.get(f) or e.get("found") or today
+        docs.append({
+            "id": e["id"], "file": f, "title": clean_title(e.get("title")) or e["id"],
+            "authors": as_list(e.get("authors")), "year": e.get("year"), "type": e.get("type"),
+            "language": e.get("language"), "keywords": as_list(e.get("keywords")), "link": e.get("link"),
+            "listed_on": e.get("listed_on"), "added": str(added)[:10], "full_text": bool(e.get("_has_text")),
+            "pages": e.get("_pages") or 0,
+            "description": one_line(e.get("summary") or e.get("_excerpt") or "")[:600],
+            "description_kind": "summary" if e.get("summary") and not e.get("_auto_summary")
+            else "claude summary" if e.get("summary") else (f"excerpt ({e.get('_excerpt_label')})" if e.get("_excerpt") else None),
+        })
+    (LIB / "catalog.json").write_text(json.dumps({"built": built, "documents": docs}, indent=1, ensure_ascii=False),
+                                      encoding="utf-8")
+
+
+def read_front_matter(text):
+    if text.startswith("---\n"):
+        end = text.find("\n---", 4)
+        if end != -1:
+            try:
+                return yaml.safe_load(text[4:end]) or {}, text[end + 4:].lstrip("\n")
+            except yaml.YAMLError:
+                pass
+    return {}, text
+
+
+def copy_use_cases():
+    """Publish use-cases/*.md (not starting with _) to library/use-cases/ with an index."""
+    src = ROOT / "use-cases"
+    files = sorted(p for p in src.glob("*.md") if not p.name.startswith("_")) if src.is_dir() else []
+    if not files:
+        return 0
+    dst = LIB / "use-cases"
+    dst.mkdir(parents=True, exist_ok=True)
+    lines = ["# Pre-scripted use cases", "",
+             "When a request matches one of these (or the user names it), read its file and follow it.", ""]
+    names = []
+    for p in files:
+        meta, _ = read_front_matter(p.read_text(encoding="utf-8"))
+        shutil.copy(p, dst / p.name)
+        title = meta.get("title") or p.stem.replace("-", " ").capitalize()
+        names.append(title)
+        lines.append(f"## {title}  (`use-cases/{p.name}`)")
+        if meta.get("use_when"):
+            lines.append(f"- Use when: {one_line(meta['use_when'])}")
+        if meta.get("triggers"):
+            lines.append("- Typical requests: " + "; ".join(f'"{t}"' for t in as_list(meta["triggers"])))
+        if meta.get("needs"):
+            lines.append("- Needs from the user: " + "; ".join(as_list(meta["needs"])))
+        lines.append("")
+    (dst / "INDEX.md").write_text("\n".join(lines), encoding="utf-8")
+    (dst / "names.json").write_text(json.dumps(names, ensure_ascii=False), encoding="utf-8")
+    return len(files)
 
 
 def catalogue_gaps(e):
@@ -512,11 +621,19 @@ def build_skill(config, skill_name, repo, branch, n_docs):
 
     description = (
         f"Checks the library \"{library_name}\" ({n_docs} documents on {topics}) for documents relevant to the "
-        "current conversation: which ones speak to it, key passages with page references, a synthesis, and gaps. "
-        "Use whenever the conversation touches these topics, the user asks what the library, our documents or the "
-        "sources say, wants evidence from the library, or drafts or argues something it might support or contradict, "
-        "even without naming the library. Also use it to fill the library's catalogue (\"catalogue batch\")."
+        "current conversation and reports what they say, with page references. Use whenever the conversation touches "
+        "these topics, the user asks what the library, our documents or the sources say, or drafts or argues something "
+        "the library might support or contradict, even without naming the library. Also for filling the catalogue "
+        "(\"catalogue batch\")."
     )
+    try:
+        names = json.loads((LIB / "use-cases" / "names.json").read_text(encoding="utf-8"))
+    except Exception:
+        names = []
+    if names:
+        extra = " Pre-scripted tasks: " + ", ".join(n.lower() for n in names) + "."
+        if len(description) + len(extra) <= 1024:
+            description += extra
     description = description.replace("<", "(").replace(">", ")")
     if len(description) > 1024:
         warnings.append("Skill description over 1024 characters and was cut off; shorten 'topics' in library.yaml.")
@@ -539,8 +656,11 @@ def build_skill(config, skill_name, repo, branch, n_docs):
     snap.mkdir()
     shutil.copy(LIB / "INDEX.md", snap / "INDEX.md")
     shutil.copy(LIB / "BUILD_INFO.json", snap / "BUILD_INFO.json")
-    if (LIB / "CATALOG_GAPS.json").exists():
-        shutil.copy(LIB / "CATALOG_GAPS.json", snap / "CATALOG_GAPS.json")
+    for extra in ("CATALOG_GAPS.json", "catalog.json"):
+        if (LIB / extra).exists():
+            shutil.copy(LIB / extra, snap / extra)
+    if (LIB / "use-cases").is_dir():
+        shutil.copytree(LIB / "use-cases", snap / "use-cases")
     if config.get("bundle_fulltext", True):
         shutil.copytree(LIB / "texts", snap / "texts")
     else:
