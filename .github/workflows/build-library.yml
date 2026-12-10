@@ -57,7 +57,7 @@ jobs:
         run: |
           git config user.name "library-bot"
           git config user.email "library-bot@users.noreply.github.com"
-          git add library documents
+          git add library; git add documents || true
           for f in sources-state.json summaries.yaml MANUAL_UPLOADS_NEEDED.md; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
