@@ -1,18 +1,17 @@
 {
- "built": "2026-12-10 16:47 UTC",
+ "built": "2026-12-10 16:54 UTC",
  "documents": [
   {
    "id": "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-fut",
    "file": "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-ec.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "A new fiscal era in Germany: a chance for democracy and a future-fit economy?",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-economy/",
    "listed_on": null,
@@ -23,13 +22,12 @@
    "file": "a-new-social-contract-a-way-to-wellbeing-for-all.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "A new social contract – a way to wellbeing for all?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/a-new-social-contract-a-way-to-wellbeing-for-all/",
    "listed_on": null,
@@ -42,13 +40,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "A tool for future-oriented bugdeting",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "slide deck",
    "language": null,
    "link": "https://futuregenerations.wales/cym/wp-content/uploads/2026/10/Agreed-Definition-of-Prevention-FGC-Slide-Deck.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/future-generations-preventative-budget-mapping-tool/",
@@ -60,13 +57,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/an-offer-you-cant-refuse-enhancing-personal-productivity-through-efficiency-consumption/",
    "listed_on": null,
@@ -78,13 +74,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Are Beyond-GDP metrics converging?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "project deliverable",
    "language": null,
    "link": "https://mergeproject.eu/wp-content/uploads/2024/09/Are-Beyond-GDP-metrics-converging-D1.1.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/are-beyond-gdp-metrics-converging/",
@@ -114,13 +109,12 @@
    "file": "beyond-growth-2023-conference-a-journal.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Beyond Growth 2023 Conference – a journal",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/beyond-growth-2023-conference-a-journal/",
    "listed_on": null,
@@ -131,13 +125,12 @@
    "file": "building-back-better-a-promise-fulfilled.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "‘Building back better’: a promise fulfilled?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/building-back-better-a-promise-fulfilled/",
    "listed_on": null,
@@ -148,13 +141,12 @@
    "file": "citizen-engagement-and-trust-in-building-long-term-action.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Citizen engagement and trust in building long-term action",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/citizen-engagement-and-trust-in-building-long-term-action/",
    "listed_on": null,
@@ -166,13 +158,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Consistency and stability analysis of models of a monetary growth imperative",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
    "listed_on": null,
@@ -184,13 +175,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "project deliverable",
    "language": null,
    "link": "https://mergeproject.eu/wp-content/uploads/2024/11/D1.3_Meta-synthesis-PDF-.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclusive-wellbeing-future/",
@@ -202,13 +192,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Data harmonisation and collection for wellbeing and sustainability indicators",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "project deliverable",
    "language": null,
    "link": "https://mergeproject.eu/wp-content/uploads/2026/04/Deliverable-5.1-v1.1.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/",
@@ -219,13 +208,12 @@
    "file": "descending-from-the-un-summit-of-the-future.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Descending from the UN Summit of the Future",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/descending-from-the-un-summit-of-the-future/",
    "listed_on": null,
@@ -237,13 +225,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Designing the European Competitiveness Fund for lasting impact",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
    "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
@@ -254,13 +241,12 @@
    "file": "dr-christoph-gran-at-directorate-general-for-research-and-innovation.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Dr Christoph Gran at Directorate-General for Research and Innovation",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/dr-christoph-gran-at-directorate-general-for-research-and-innovation/",
    "listed_on": null,
@@ -271,13 +257,12 @@
    "file": "draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Draghi competitiveness report not a blueprint for a future-fit economy",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy/",
    "listed_on": null,
@@ -288,13 +273,12 @@
    "file": "economic-policy-is-crucial-in-the-fight-against-fascism-in-germany.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Economic policy is crucial in the fight against fascism in Germany",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/economic-policy-is-crucial-in-the-fight-against-fascism-in-germany/",
    "listed_on": null,
@@ -307,13 +291,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "The Economic Resilience Index (Read the media briefing)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "media brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_briefing_FINAL.pdf",
    "listed_on": null,
@@ -326,13 +309,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "The Economic Resilience Index (Read the press release)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "press release",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_press_release_FINAL.pdf",
    "listed_on": null,
@@ -343,13 +325,12 @@
    "file": "economic-transformation-for-intergenerational-fairness.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Economic transformation for intergenerational fairness",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/economic-transformation-for-intergenerational-fairness/",
    "listed_on": null,
@@ -398,13 +379,12 @@
    "file": "eu-clean-transition-dialogues.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "EU clean transition dialogues",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/eu-clean-transition-dialogues/",
    "listed_on": null,
@@ -434,15 +414,14 @@
    "file": "evp-future-generations-proposal.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "A proposal for an Executive Vice-President for Future Generations",
    "authors": [
     "Dirth, E., Miller, C., Kormann da Silva, N., Danilaviciute, L., Kaufmann, R."
    ],
    "year": 2023,
-   "type": null,
+   "type": "proposal",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/02/EVP-Future-Generations-proposal.pdf",
    "listed_on": null,
@@ -493,13 +472,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "factsheet",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2025/05/Factsheet-Fachkraftemangel-fur-die-Warmewende-Fachrat-Energieunabhangigkeit.pdf",
    "listed_on": null,
@@ -510,13 +488,12 @@
    "file": "first-meeting-of-the-energy-independence-council-for-a-long-term-strat.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/first-meeting-of-the-energy-independence-council-for-a-long-term-strategy-for-germanys-gas-phase-out/",
    "listed_on": null,
@@ -527,13 +504,12 @@
    "file": "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundat.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation",
    "authors": [],
    "year": 2022,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundation/",
    "listed_on": null,
@@ -544,13 +520,12 @@
    "file": "future-fit-policy-watch-april-2026.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Future-Fit Policy Watch – April 2026",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/future-fit-policy-watch-april-2026/",
    "listed_on": null,
@@ -561,13 +536,12 @@
    "file": "future-fit-policy-watch-february-2026.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Future-Fit Policy Watch – February 2026",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/future-fit-policy-watch-february-2026/",
    "listed_on": null,
@@ -578,13 +552,12 @@
    "file": "future-fit-policy-watch-july-2026.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Future-Fit Policy Watch – July 2026",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/future-fit-policy-watch-july-2026/",
    "listed_on": null,
@@ -595,13 +568,12 @@
    "file": "future-fit-policy-watch-may-2026.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Future-Fit Policy Watch – May 2026",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/future-fit-policy-watch-may-2026/",
    "listed_on": null,
@@ -612,13 +584,12 @@
    "file": "future-generations-must-be-given-a-seat-at-the-table.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Future generations must be given a seat at the table",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/future-generations-must-given-seat-table/",
    "listed_on": null,
@@ -629,13 +600,12 @@
    "file": "geopolitics-requires-decoupling-from-natural-gas.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Geopolitics requires decoupling from natural gas",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/geopolitics-requires-decoupling-from-natural-gas/",
    "listed_on": null,
@@ -646,13 +616,12 @@
    "file": "germany-s-extreme-right-profited-from-economic-decline.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Germany's extreme right profited from economic decline",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/germanys-extreme-right-profited-from-economic-decline/",
    "listed_on": null,
@@ -663,13 +632,12 @@
    "file": "global-experts-call-time-on-gdp.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Global experts call time on GDP",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/global-experts-call-time-on-gdp/",
    "listed_on": null,
@@ -680,13 +648,12 @@
    "file": "growth-imperatives-substantiating-a-contested-concept.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Growth imperatives: Substantiating a contested concept",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/growth-imperatives-substantiating-a-contested-concept/",
    "listed_on": null,
@@ -697,13 +664,12 @@
    "file": "growth-miracle-or-endangered-development.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Growth Miracle or Endangered Development?",
    "authors": [],
    "year": 2017,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/growth-miracle-or-endangered-development/",
    "listed_on": null,
@@ -714,13 +680,12 @@
    "file": "helping-policymakers-mobilise-and-redirect-private-finance-for-the-gre.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Helping policymakers mobilise and redirect private finance for the green transition – new toolbox",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/policy-toolbox-green-finance-investment-barriers/",
    "listed_on": null,
@@ -731,13 +696,12 @@
    "file": "how-europe-can-fix-its-competitiveness-problem.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "How Europe can fix its competitiveness problem",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/how-europe-can-fix-its-competitiveness-problem/",
    "listed_on": null,
@@ -748,13 +712,12 @@
    "file": "how-future-fit-is-the-next-european-commission.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "How future-fit is the next European-Commission?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/how-future-fit-next-european-commission/",
    "listed_on": null,
@@ -765,13 +728,12 @@
    "file": "in-government-we-trust.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "In government we trust?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/in-government-we-trust/",
    "listed_on": null,
@@ -782,13 +744,12 @@
    "file": "industrial-policy-is-back-and-thats-a-good-thing.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Industrial policy is back – and that’s a good thing",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/resurgence-of-industrial-policy/",
    "listed_on": null,
@@ -801,13 +762,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Industry with a future (Policy Brief (German))",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2026/10/Industrie-mit-Zukunft-Policy-Brief.pdf",
    "listed_on": null,
@@ -819,13 +779,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://www.boell.de/de/2024/12/10/industriepolitik-neu-denken",
    "listed_on": "https://zoe-institut.de/publication/industriepolitik-neu-denken-warum-gute-arbeitsplaetze-im-zentrum-stehen-sollten/",
@@ -837,13 +796,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Inequality dynamics, (unmet) aspirations and social protest",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/inequality-dynamics-unmet-aspirations-and-social-protest-2/",
    "listed_on": null,
@@ -854,13 +812,12 @@
    "file": "intergenerational-fairness-can-be-a-powerful-positive-force.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Intergenerational fairness can be a powerful positive force",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/intergenerational-fairness-can-be-a-powerful-positive-force/",
    "listed_on": null,
@@ -871,13 +828,12 @@
    "file": "inventory-of-eu-indicators.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Inventory of EU indicators",
    "authors": [],
    "year": 2021,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/inventory-of-indicators/",
    "listed_on": null,
@@ -888,13 +844,12 @@
    "file": "is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymakin.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Is the EU about to take a step backwards in evidence-based policymaking?",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymaking/",
    "listed_on": null,
@@ -905,13 +860,12 @@
    "file": "is-the-new-german-budget-future-fit.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Is the new German budget future-fit?",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/is-the-new-german-budget-future-fit/",
    "listed_on": null,
@@ -941,13 +895,12 @@
    "file": "made-for-each-other-how-the-industrial-decarbonisation-bank-can-comple.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Made for each other: How the Industrial Decarbonisation Bank can complement the ETS",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/how-the-industrial-decarbonisation-bank-can-complement-the-ets/",
    "listed_on": null,
@@ -958,13 +911,12 @@
    "file": "making-made-in-eu-work-for-workers.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Making 'Made in EU' work for workers",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/making-made-in-eu-work-for-workers/",
    "listed_on": null,
@@ -975,13 +927,12 @@
    "file": "making-the-voice-of-youth-heard-on-beyond-gdp.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Making the voice of youth heard on Beyond GDP",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/making-the-voice-of-youth-heard-on-beyond-gdp/",
    "listed_on": null,
@@ -992,13 +943,12 @@
    "file": "marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "‘Marathon not a sprint’ – but EU’s resilience funding seems to be working",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working/",
    "listed_on": null,
@@ -1009,13 +959,12 @@
    "file": "marktwirtschaft-reparieren.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Marktwirtschaft reparieren",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/publication/marktwirtschaft-reparieren/",
    "listed_on": null,
@@ -1026,13 +975,12 @@
    "file": "measuring-the-right-things-reveals-a-stronger-europe.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Measuring the right things reveals a stronger Europe",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/measuring-the-right-things-reveals-a-stronger-europe/",
    "listed_on": null,
@@ -1043,13 +991,12 @@
    "file": "member-states-struggling-to-deliver-systemic-transformation-through-th.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Member States struggling to deliver systemic transformation through their NRRPs",
    "authors": [],
    "year": 2021,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/member-states-struggling-to-deliver-systemic-transformation-through-their-nrrps/",
    "listed_on": null,
@@ -1061,13 +1008,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "A Survey Report on the Perceptions on Beyond-GDP Approach",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "project deliverable",
    "language": null,
    "link": "https://mergeproject.eu/wp-content/uploads/2024/11/MERGE-D4.1-Survey-report.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/a-survey-report-on-the-perceptions-on-beyond-gdp-approach/",
@@ -1114,13 +1060,12 @@
    "file": "moving-europe-towards-1-5-degree-lifestyles.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Moving Europe towards 1.5-Degree Lifestyles",
    "authors": [],
    "year": 2021,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/moving-europe-towards-1-5-degree-lifestyles/",
    "listed_on": null,
@@ -1131,13 +1076,12 @@
    "file": "new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "New commissioner for intergenerational fairness is the EU’s ticket out of permacrisis",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-of-permacrisis/",
    "listed_on": null,
@@ -1148,13 +1092,12 @@
    "file": "new-economic-resilience-index-finds-big-differences-in-how-eu-economie.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "New 'Economic Resilience Index' finds big differences in how EU economies can handle crises",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/new-economic-resilience-index-finds-big-differences-in-how-eu-economies-can-handle-crises/",
    "listed_on": null,
@@ -1184,13 +1127,12 @@
    "file": "one-year-on-from-the-summit-of-the-future.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "One year on from the Summit of the Future",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/one-year-on-from-the-summit-of-the-future/",
    "listed_on": null,
@@ -1202,13 +1144,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Perspektiven einer Wirtschaft ohne Wachstum",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/publication/perspektiven-einer-wirtschaft-ohne-wachstum/",
    "listed_on": null,
@@ -1220,13 +1161,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "toolkit",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/policy-toolbox-mobilise-private-finance-green-transition/",
    "listed_on": null,
@@ -1237,13 +1177,12 @@
    "file": "reaching-new-heights-at-the-un-summit-of-the-future.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Reaching new heights at the UN Summit of the Future",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/reaching-new-heights-at-the-un-summit-of-the-future/",
    "listed_on": null,
@@ -1254,13 +1193,12 @@
    "file": "recommendations-on-the-skills-gap-in-the-german-heating-transition.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Recommendations on the skills gap in the German heating transition",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/recommendations-on-the-skills-gap-in-the-german-heating-transition/",
    "listed_on": null,
@@ -1271,13 +1209,12 @@
    "file": "reimagining-models-through-co-creation-connecting-a-sustainable-and-in.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/reimagining-models-through-co-creation-connecting-a-sustainable-and-inclusive-wellbeing-vision-to-reality/",
    "listed_on": null,
@@ -1307,13 +1244,12 @@
    "file": "shaping-intergenerational-fairness.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Shaping intergenerational fairness",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/shaping-intergenerational-fairness/",
    "listed_on": null,
@@ -1324,13 +1260,12 @@
    "file": "simplification-spectacle-a-diversion-from-europe-s-complex-investment-.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Simplification ‘spectacle': a diversion from Europe's complex investment challenges",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/simplification-spectacle-a-diversion-from-europes-complex-investment-challenges/",
    "listed_on": null,
@@ -1341,13 +1276,12 @@
    "file": "sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresigh.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Sustainability and wellbeing front and centre of EU Strategic Foresight",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresight/",
    "listed_on": null,
@@ -1358,13 +1292,12 @@
    "file": "sustainable-prosperity-made-in-europe.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Sustainable prosperity - made in Europe",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/sustainable-prosperity-made-in-europe/",
    "listed_on": null,
@@ -1375,13 +1308,12 @@
    "file": "thank-you-to-jonathan-barth-as-he-embarks-on-a-new-career-chapter.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Thank you to Jonathan Barth as he embarks on a new career chapter",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/thank-you-to-jonathan-barth/",
    "listed_on": null,
@@ -1392,13 +1324,12 @@
    "file": "the-case-for-an-executive-vice-president-for-future-generations-in-the.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The case for an Executive Vice-President for Future Generations in the next European Commission",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/the-case-for-a-eu-vice-president-for-future-generations/",
    "listed_on": null,
@@ -1410,13 +1341,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "The contested concept of growth imperatives: Technology and the fear of stagnation",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/the-contested-concept-of-growth-imperatives-technology-and-the-fear-of-stagnation/",
    "listed_on": null,
@@ -1428,13 +1358,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "The history of caring for Future Generations",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://zoe-institut.de/en/publication/history-caring-future-generations/",
    "listed_on": null,
@@ -1445,13 +1374,12 @@
    "file": "the-movement-to-care-for-future-generations.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The movement to care for future generations",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/reflecting-on-the-history-of-the-movement-to-care-for-future-generations/",
    "listed_on": null,
@@ -1462,13 +1390,12 @@
    "file": "the-next-eu-budget-a-vehicle-for-sustainable-and-inclusive-wellbeing.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The next EU Budget: a vehicle for sustainable and inclusive wellbeing?",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/the-next-eu-budget-a-vehicle-for-wellbeing/",
    "listed_on": null,
@@ -1479,13 +1406,12 @@
    "file": "the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The Omnibus Package and why the EU needs a Policy Cycle 2.0",
    "authors": [],
    "year": 2025,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0/",
    "listed_on": null,
@@ -1496,13 +1422,12 @@
    "file": "the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-se.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The resurgence of industrial policy – safeguarding jobs in future-fit sectors",
    "authors": [],
    "year": 2023,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-sectors/",
    "listed_on": null,
@@ -1513,13 +1438,12 @@
    "file": "the-zoe-new-economics-fellowship-programme.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "The ZOE New Economics Fellowship Programme",
    "authors": [],
    "year": 2022,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/the-zoe-new-economics-fellowship-programme/",
    "listed_on": null,
@@ -1531,13 +1455,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "year",
-    "type"
+    "year"
    ],
    "title": "Tilting the Scale",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "web page",
    "language": null,
    "link": "https://wisehorizons.world/tilting-the-scale/",
    "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
@@ -1548,13 +1471,12 @@
    "file": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-poli.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Towards a sustainable Europe: ZOE Institute launches one of a kind policy-website “Sustainable Prosperity made in Europe”",
    "authors": [],
    "year": 2020,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-policy-website-sustainable-prosperity-made-in-europe/",
    "listed_on": null,
@@ -1565,13 +1487,12 @@
    "file": "understandable-monthly-heating-information-as-a-key-to-reducing-consum.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Understandable monthly heating information as a key to reducing consumption",
    "authors": [],
    "year": 2021,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/understandable-monthly-heating-information-as-a-key-to-reducing-consumption/",
    "listed_on": null,
@@ -1601,13 +1522,12 @@
    "file": "willkommen-to-sven-christian-kindler.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "Willkommen to Sven-Christian Kindler!",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/willkommen-to-sven-christian-kindler/",
    "listed_on": null,
@@ -1618,13 +1538,12 @@
    "file": "wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-fr.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "WISE Horizon’s lead Rutger Hoekstra awarded National Champion of the Frontiers Planet Prize",
    "authors": [],
    "year": 2026,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-frontiers-planet-prize/",
    "listed_on": null,
@@ -1637,13 +1556,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Fiscal Policy for a Thriving Europe",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "slide deck",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Workshop_slides_website.pdf",
    "listed_on": null,
@@ -1673,13 +1591,12 @@
    "file": "zoe-at-the-german-bundestag-and-eu-parliament.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE at the German Bundestag and EU Parliament",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-at-the-german-bundestag-and-eu-parliament/",
    "listed_on": null,
@@ -1690,13 +1607,12 @@
    "file": "zoe-comments-on-german-national-strategy-for-sustainable-development.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE comments on German National Strategy for Sustainable Development",
    "authors": [],
    "year": 2020,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-comments-on-german-national-strategy-for-sustainable-development/",
    "listed_on": null,
@@ -1709,13 +1625,12 @@
    "missing": [
     "summary (only its opening text is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "New Fiscal Rules for the EU",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "slide deck",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Fiscal_Reform_Webinar_ppt_221103.pdf",
    "listed_on": null,
@@ -1726,13 +1641,12 @@
    "file": "zoe-identifies-leverage-points-for-sustainable-prosperity.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE identifies leverage points for sustainable prosperity",
    "authors": [],
    "year": 2020,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-identifies-leverage-points-for-sustainable-prosperity/",
    "listed_on": null,
@@ -1744,13 +1658,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Building back better? (Read the media briefing)",
    "authors": [],
    "year": 2024,
-   "type": null,
+   "type": "media brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/02/ZOE-Institute_economic-resilience-era-RRF_media-brief.pdf",
    "listed_on": null,
@@ -1761,13 +1674,12 @@
    "file": "zoe-institute-published-report-decoupling-debunked.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE Institute published report \"Decoupling Debunked\"",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-institute-published-report-decoupling-debunked/",
    "listed_on": null,
@@ -1778,13 +1690,12 @@
    "file": "zoe-launches-its-newsletter-the-future-fit-economies-update.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE launches its newsletter: The Future-fit Economies Update",
    "authors": [],
    "year": 2022,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-launches-its-newsletter-the-future-fit-economies-update-2/",
    "listed_on": null,
@@ -1795,13 +1706,12 @@
    "file": "zoe-organized-policy-lab-with-the-european-commission.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE organized policy lab with the European Commission",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-organized-policy-lab-with-the-european-commission/",
    "listed_on": null,
@@ -1812,13 +1722,12 @@
    "file": "zoe-participated-in-the-workshop-about-doughnut4eu.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE participated in the workshop about \"Doughnut4EU\"",
    "authors": [],
    "year": 2020,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-participated-in-the-workshop-about-doughnut4eu/",
    "listed_on": null,
@@ -1829,15 +1738,14 @@
    "file": "zoe-policy-brief-3-w-fragen-der-industriepolitik.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "3 W-Fragen der Industriepolitik: Wer? Wofür? Wie?",
    "authors": [
     "Korinek, L., Meinke, J., Bertram, L., Hafele, J., Barth, J., Schiefeling, M."
    ],
    "year": 2023,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/11/ZOE_Policy-Brief_3-W-Fragen-der-Industriepolitik.pdf",
    "listed_on": null,
@@ -1867,13 +1775,12 @@
    "file": "zoe-research-meeting.md",
    "priority": 1,
    "missing": [
-    "summary (only its opening text is shown)",
-    "type"
+    "summary (only its opening text is shown)"
    ],
    "title": "ZOE research meeting",
    "authors": [],
    "year": 2019,
-   "type": null,
+   "type": "news post",
    "language": null,
    "link": "https://zoe-institut.de/en/news/zoe-research-meeting/",
    "listed_on": null,
@@ -1885,13 +1792,12 @@
    "priority": 1,
    "missing": [
     "summary (only its opening text is shown)",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "8th Cohesion Report: Economic Convergence within the EU",
    "authors": [],
    "year": 2021,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf",
    "listed_on": null,
@@ -1942,13 +1848,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Briefing: A single rulebook for EU funds?",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "briefing",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2025/02/Briefing_Tensions-EU-funds.pdf",
    "listed_on": null,
@@ -1980,13 +1885,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Our vision for a wellbeing economy in the EU: A discussion paper by the EU Wellbeing Economy Coalition",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Discussion-Paper-FINAL-2023-EU-Wellbeing-Economy-Coalition.pdf",
    "listed_on": null,
@@ -1997,15 +1901,14 @@
    "file": "dnsh-policy-brief-final.md",
    "priority": 2,
    "missing": [
-    "summary (only an excerpt from its introduction is shown)",
-    "type"
+    "summary (only an excerpt from its introduction is shown)"
    ],
    "title": "Ensuring the Significance of \"Do No Significant Harm\"",
    "authors": [
     "Miller, C. and Davies, W., Korinek, L., Dastbaz, M., Leminski, M."
    ],
    "year": 2022,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/DNSH-policy-brief_final.pdf",
    "listed_on": null,
@@ -2037,13 +1940,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Intergenerational Fairness in the EU: a path forward",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "briefing",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2025/03/Intergenerational-Fairness-Strategy_briefing.pdf",
    "listed_on": null,
@@ -2092,15 +1994,14 @@
    "file": "policy-brief-financing-for-a-future-fit-europe-final2.md",
    "priority": 2,
    "missing": [
-    "summary (only an excerpt from its introduction is shown)",
-    "type"
+    "summary (only an excerpt from its introduction is shown)"
    ],
    "title": "Financing for a future-fit Europe",
    "authors": [
     "Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J."
    ],
    "year": 2021,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Policy-Brief_Financing-for-a-future-fit-Europe_final2.pdf",
    "listed_on": null,
@@ -2113,13 +2014,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Rethinking public policy through an intersectional lens",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://mapsresearch.eu/cms/wp-content/uploads/2026/03/Policy_Brief_Rethinking_Public_Policy_Through_an_Intersectional_Lens_MAPS-1.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/rethinking-public-policy-through-an-intersectional-lens/",
@@ -2130,15 +2030,14 @@
    "file": "security-oriented-energy-policy-energy-independence-council.md",
    "priority": 2,
    "missing": [
-    "summary (only an excerpt from its introduction is shown)",
-    "type"
+    "summary (only an excerpt from its introduction is shown)"
    ],
    "title": "Security-orientated energy policy",
    "authors": [
     "Energy Independence Council"
    ],
    "year": 2024,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/05/Security-oriented-energy-policy-Energy-Independence-Council.pdf",
    "listed_on": null,
@@ -2151,13 +2050,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "The Competitiveness Coordination Tool (This paper outlines what the Competitiveness Coordination Tool could look)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "toolkit",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2025/12/The-competitiveness-coordination-tool.pdf",
    "listed_on": null,
@@ -2189,13 +2087,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Executive summary: A compass towards 2030",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "executive summary",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Executive_Summary_Towards-Europe.pdf",
    "listed_on": null,
@@ -2244,15 +2141,14 @@
    "file": "zoe-report-towards-europe.md",
    "priority": 2,
    "missing": [
-    "summary (only an excerpt from its introduction is shown)",
-    "type"
+    "summary (only an excerpt from its introduction is shown)"
    ],
    "title": "A compass towards 2030",
    "authors": [
     "Barth, J., Lavorel, C., Miller, C., & Hafele, J."
    ],
    "year": 2021,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_Towards-Europe.pdf",
    "listed_on": null,
@@ -2265,13 +2161,12 @@
    "missing": [
     "summary (only an excerpt from its introduction is shown)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "A compass towards 2030 (presentation slides)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "slide deck",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf",
    "listed_on": null,
@@ -2339,15 +2234,14 @@
    "file": "building-back-better-economic-resilience-rrf.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Building back better?",
    "authors": [
     "Bertram, L., Schiefeling, M., Kaufmann, R., Korinek, L., Hafele, J."
    ],
    "year": 2024,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/02/Building-Back-Better-economic-resilience-RRF.pdf",
    "listed_on": null,
@@ -2358,15 +2252,14 @@
    "file": "building-our-common-future-zoe-report-2022.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Building Our Common Future",
    "authors": [
     "Dirth, E., Kormann da Silva, N."
    ],
    "year": 2022,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Building_Our_Common_Future_ZOE_Report_2022.pdf",
    "listed_on": null,
@@ -2379,13 +2272,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "By Disaster or by Design? (this policy brief)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/By-disaster-or-by-design.pdf",
    "listed_on": null,
@@ -2398,13 +2290,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "SWINS: Legal Mapping",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "project deliverable",
    "language": null,
    "link": "https://www.swins.eu/wp-content/uploads/2026/07/D2.2-Legal-Mapping_layout.pdf",
    "listed_on": "https://zoe-institut.de/en/publication/swins-legal-mapping/",
@@ -2417,13 +2308,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "ZOE Institute published report \"Decoupling Debunked\" (here.)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Decoupling-Debunked.pdf",
    "listed_on": null,
@@ -2455,13 +2345,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Demand-side solutions to address energy shortages (Executive Summary (Englisch))",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "executive summary",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Executive-Summary.pdf",
    "listed_on": null,
@@ -2474,13 +2363,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Demand-side solutions to address energy shortages (Executive Summary (German))",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "executive summary",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Zusammenfassung.pdf",
    "listed_on": null,
@@ -2512,13 +2400,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "The Economic Resilience Index",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_Final-1.pdf",
    "listed_on": null,
@@ -2569,13 +2456,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Defining resilience in economic policymaking (Executive Summary (English))",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "executive summary",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-eng.pdf",
    "listed_on": null,
@@ -2588,13 +2474,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Defining resilience in economic policymaking (Executive Summary (German))",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "executive summary",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-ger.pdf",
    "listed_on": null,
@@ -2683,13 +2568,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Intergenerational Fairness in Lithuania",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2026/09/Intergenerational-Fairness-in-Lithuania-policy-brief.pdf",
    "listed_on": null,
@@ -2719,15 +2603,14 @@
    "file": "methodology-brief-vfinal-1.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Methodology of the RITC",
    "authors": [
     "Miller, C. and Davies, W., Barth, J., Hafele,J., Dirth, E., Korinek, L., Schulze, N., Kögel, N., Kiberd, E."
    ],
    "year": 2021,
-   "type": null,
+   "type": "methodology note",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/Methodology-brief_VFinal-1.pdf",
    "listed_on": null,
@@ -2738,15 +2621,14 @@
    "file": "policy-brief-final-draft-small.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Systemic change for a resilient Europe",
    "authors": [
     "Dirth E. and Barth J., Miller C., Bertram L., Korinek L., Hafele J."
    ],
    "year": 2021,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Policy_Brief_Final_Draft_small.pdf",
    "listed_on": null,
@@ -2797,13 +2679,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Systemic transformation or status quo? (In this policy study)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/RECOVERY-WATCH-Systemic-Transformation-PP.pdf",
    "listed_on": null,
@@ -2873,13 +2754,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Sicherheitsorientierte Energiepolitik",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/01/Sicherheitsorientierte-Energiepolitik-Bericht-Fachrat.pdf",
    "listed_on": null,
@@ -2947,15 +2827,14 @@
    "file": "sustainability-linked-fiscal-leeway-1.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.)",
    "authors": [
     "Hafele, J., Korinek, L., Bertram, L."
    ],
    "year": 2023,
-   "type": null,
+   "type": "proposal",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Sustainability-linked-Fiscal-Leeway-1.pdf",
    "listed_on": null,
@@ -3023,15 +2902,14 @@
    "file": "unite-pact-proposal.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "A Unified Industrial Transition for Europe (UnITE) Pact",
    "authors": [
     "ZOE Institute"
    ],
    "year": 2024,
-   "type": null,
+   "type": "proposal",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/05/UnITE-Pact-Proposal.pdf",
    "listed_on": null,
@@ -3042,15 +2920,14 @@
    "file": "unlocking-private-capital-for-germanys-heating-transition-1.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Country brief: Unlocking private capital for Germany’s heating transition",
    "authors": [
     "Van Ballegooy, C., Müller, E."
    ],
    "year": 2025,
-   "type": null,
+   "type": "country brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2025/07/Unlocking-private-capital-for-Germanys-heating-transition-1.pdf",
    "listed_on": null,
@@ -3063,13 +2940,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "How imperative are the Joneses?",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/voeoe-dp4-richters-siemoneit-joneses-social-imperative.pdf",
    "listed_on": null,
@@ -3137,15 +3013,14 @@
    "file": "zoe-1-5-degree-toolkit-221220-2.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "How to Talk with Policymakers About 1.5-Degree Lifestyles",
    "authors": [
     "Timmer, V., L. Korinek, G. Marshall, C. Gran, L. Le Lannou, L. Akenji and L. Mastny"
    ],
    "year": 2022,
-   "type": null,
+   "type": "toolkit",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_toolkit_221220-2.pdf",
    "listed_on": null,
@@ -3158,13 +3033,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Wider den Wachstumszwang",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-barth-wider-wachstumszwang.pdf",
    "listed_on": null,
@@ -3177,13 +3051,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Wachstumszwang – eine Übersicht",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-richters-siemoneit-wachstumszwang.pdf",
    "listed_on": null,
@@ -3196,13 +3069,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "An offer you can’t refuse",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp-siemoneit-efficiency-consumption.pdf",
    "listed_on": null,
@@ -3215,13 +3087,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Securing future-fit jobs in the green transformation",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp10-Hafele-Le-Lannou-Rochowicz-Kuhls-Grabner-Radkowitsch-industrial-policy.pdf",
    "listed_on": null,
@@ -3234,13 +3105,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "The Emergence of Core-Periphery Structures in the European Union: a Complexity Perspective (Discussion Paper)",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp6-graebner-hafele-core-periphery.pdf",
    "listed_on": null,
@@ -3253,13 +3123,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Trade-off or tension: Can carbon be priced without risking economic competitiveness?",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "discussion paper",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp9-hafele-kuhls-carbon-pricing.pdf",
    "listed_on": null,
@@ -3270,15 +3139,14 @@
    "file": "zoe-ia-report-241211-final.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Evidence-informed policymaking",
    "authors": [
     "Miller, C., Danilaviciute, L., Chevallier, R. and Kormann da Silva, N."
    ],
    "year": 2024,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2024/12/ZOE_IA_Report_241211_final.pdf",
    "listed_on": null,
@@ -3346,15 +3214,14 @@
    "file": "zoe-policy-brief-6-a-coherent-green-deal.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "A coherent Green Deal",
    "authors": [
     "Hafele J., Bettin S., and Barth J."
    ],
    "year": 2021,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf",
    "listed_on": null,
@@ -3365,15 +3232,14 @@
    "file": "zoe-policy-brief-feasibility-211130.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Fiscal Policy for a Thriving Europe (this current version)",
    "authors": [
     "Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J."
    ],
    "year": 2021,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Policy_Brief_Feasibility_211130.pdf",
    "listed_on": null,
@@ -3384,15 +3250,14 @@
    "file": "zoe-policy-brief-fiscal-reform-221102.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "New Fiscal Rules for the EU",
    "authors": [
     "Bertram, L. and Hafele, J., Korinek, L., Malvezzi, M., Temory, F., Engel, M."
    ],
    "year": 2022,
-   "type": null,
+   "type": "policy brief",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Brief_Fiscal_Reform_221102.pdf",
    "listed_on": null,
@@ -3403,15 +3268,14 @@
    "file": "zoe-policy-note-1-5-degree-final.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "1.5 Degree Policy Mix",
    "authors": [
     "Lorek, S. et al."
    ],
    "year": 2021,
-   "type": null,
+   "type": "policy note",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_1-5-Degree_Final.pdf",
    "listed_on": null,
@@ -3422,15 +3286,14 @@
    "file": "zoe-policy-note-free-days-201210.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Free days for future",
    "authors": [
     "Heyden A."
    ],
    "year": 2020,
-   "type": null,
+   "type": "policy note",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Free_Days_201210.pdf",
    "listed_on": null,
@@ -3441,15 +3304,14 @@
    "file": "zoe-policy-note-land-tax-value-201207.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Land value taxation",
    "authors": [
     "Löhr D. and Richters O."
    ],
    "year": 2020,
-   "type": null,
+   "type": "policy note",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Land-Tax-Value_201207.pdf",
    "listed_on": null,
@@ -3460,15 +3322,14 @@
    "file": "zoe-policy-note-welfare-201213.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Making welfare resilient",
    "authors": [
     "Bohnenberger K. and Fritz M."
    ],
    "year": 2020,
-   "type": null,
+   "type": "policy note",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Welfare_201213.pdf",
    "listed_on": null,
@@ -3479,15 +3340,14 @@
    "file": "zoe-report-a-future-fit-recovery-final.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "A future-fit recovery?",
    "authors": [
     "Dirth, E., Barth, J., Davies, W., Gründahl, M., Hafele, J., Korinek, L., Kiberd, E., Miller, C."
    ],
    "year": 2021,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_A-future-fit-recovery_FINAL.pdf",
    "listed_on": null,
@@ -3498,15 +3358,14 @@
    "file": "zoe-study-fiscal-part1-1.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Updating the EU’s fiscal rules (Part 1)",
    "authors": [
     "Bertram, L., Temory, F. & Hafele, J."
    ],
    "year": 2022,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part1-1.pdf",
    "listed_on": null,
@@ -3517,15 +3376,14 @@
    "file": "zoe-study-fiscal-part2.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "Updating the EU’s fiscal rules (Part 2)",
    "authors": [
     "Bertram, L., Hafele, J., Temory, F. & Siebert, J."
    ],
    "year": 2022,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part2.pdf",
    "listed_on": null,
@@ -3538,13 +3396,12 @@
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
     "year",
-    "authors (or issuing organisation)",
-    "type"
+    "authors (or issuing organisation)"
    ],
    "title": "Building a Resilient Economy",
    "authors": [],
    "year": null,
-   "type": null,
+   "type": "report",
    "language": null,
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_WWF-Report_210121.pdf",
    "listed_on": null,

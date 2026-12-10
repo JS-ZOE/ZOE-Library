@@ -1,11 +1,11 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-10 16:47 UTC.
+198 documents. Built 2026-12-10 16:54 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## growth-miracle-or-endangered-development
 **Unknown (2017). Growth Miracle or Endangered Development?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/growth-miracle-or-endangered-development/
 - Excerpt (from the document's opening, not a curated summary): Growth Miracle or Endangered Development? Growth Miracle or Endangered Development? Vested Interests, Policy-Making, and Economic Development in the Dominican Republic The Dominican Republic is often considered among the most successful developing countries, based primarily on its high and relatively sustained growth rates over the last two decades. On the other hand, indicators of human and social development, healthcare, and education have been particularly poor. I argue that the polarization of economic power plays an important role for this development.
 
@@ -24,133 +24,133 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## dr-christoph-gran-at-directorate-general-for-research-and-in
 **Unknown (2019). Dr Christoph Gran at Directorate-General for Research and Innovation.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/dr-christoph-gran-at-directorate-general-for-research-and-innovation/
 - Excerpt (from the document's opening, not a curated summary): Brussels, 21 October 2019. ZOE's co-founder Dr Christoph Gran presented his work "Beyond GDP: Redefining Economic Progress" to Jean-Eric Paquet (Director-General of DG RTD) and other members of the European Commission as part of the 'Sustainable Prosperity - made in Europe' project. As DG RTD is a crucial actor of change within the EU, ZOE presented a new “compass” for socio-ecological economic policy-making to design a future-fit economy that focuses on people and the planet. Navigating through the interlinked challenges of the 21st century calls for new narratives, an integrative policy approach and extending the economic foundations.
 
 ## growth-imperatives-substantiating-a-contested-concept
 **Unknown (2019). Growth imperatives: Substantiating a contested concept.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/growth-imperatives-substantiating-a-contested-concept/
 - Excerpt (from the document's opening, not a curated summary): Growth imperatives: Substantiating a contested concept Growth imperatives: Substantiating a contested concept Economic growth remains a prominent political goal, despite its conflicts with ecological sustainability. Are growth policies only a question of political or individual will, or do ‘growth imperatives’ make them inescapable? We structure the debate along two dimensions: (a) degree of coerciveness between free will and coercion, and (b) agents affected. With carefully derived micro level definitions of ‘social coercion’ and ‘growth imperative’, we discuss several mechanisms suspected to make growth necessary for firms, households, and nation states.
 
 ## marktwirtschaft-reparieren
 **Unknown (2019). Marktwirtschaft reparieren.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/publication/marktwirtschaft-reparieren/
 - Excerpt (from the document's opening, not a curated summary): Marktwirtschaft reparieren Marktwirtschaft reparieren Entwurf einer freiheitlichen, gerechten und nachhaltigen Utopie Marktwirtschaft beinhaltet eine attraktive soziale Utopie: eine gerechte Wirtschaftsordnung, in der Kooperation ohne zentrale Steuerung möglich ist. In der Realität des Kapitalismus wird die Leistungsgerechtigkeit jedoch zugunsten weniger Privilegierter verzerrt, und der Wachstumszwang ist ökologisch verheerend. Wer sein Einkommen Bodenspekulation oder Rohstoffverbrauch verdankt, bezieht leistungslose Einkommensanteile, und wer so mächtig ist, dass er die Politik zu seinen Gunsten beeinflussen kann, entzieht sich den regulierenden Kräften des Marktes.
 
 ## sustainable-prosperity-made-in-europe
 **Unknown (2019). Sustainable prosperity - made in Europe.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/sustainable-prosperity-made-in-europe/
 - Excerpt (from the document's opening, not a curated summary): Sustainable prosperity - made in Europe Not a day goes by without a press report on climate change. At the same time, social polarisation is increasing in the EU. But the successes of tackling climate change and social polarisation are still to be seen. This leads to the question of how social and ecological goals can be included in the focus of European economic policy. ZOE is conducting this debate at various points with the EU Commission. Today, economic modelling of policy impacts is particularly central to policy design. Politics faces the challenge of taking into account very different social, ecological and economic objectives.
 
 ## zoe-at-the-german-bundestag-and-eu-parliament
 **Unknown (2019). ZOE at the German Bundestag and EU Parliament.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-at-the-german-bundestag-and-eu-parliament/
 - Excerpt (from the document's opening, not a curated summary): If green growth is not enough as a sole strategy for sustainability - what is needed? In autumn 2019 ZOE presented the results of its report 'Decoupling Debunked' in the German Bundestag and the European Parliament. Subsequently, civil society actors such as BUND or the European Environmental Bureau derived approaches and strategies for a transformative economy and discussed these and green growth with members of the German Bundestag, parliamentarians and EU policy experts. Current German and European sustainability policy is largely efficiency policy.
 
 ## zoe-institute-published-report-decoupling-debunked
 **Unknown (2019). ZOE Institute published report "Decoupling Debunked".**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-institute-published-report-decoupling-debunked/
 - Excerpt (from the document's opening, not a curated summary): ZOE Institute published report "Decoupling Debunked" In cooperation with the European Environment Bureau (EEB) and the German Nature Conservation Ring (DNR), ZOE has published a report showing why the EU and the German government are failing to meet their sustainability targets. This is attributed to the underlying strategy of contemporary environmental policy, which is primarily based on decoupling. In view of the World Overshoot Day in July, the report “Decoupling debunked – Evidence and arguments against green growth as a sole strategy for sustainability” was published. This report takes a critical look at the issue of decoupling and seriously questions the feasibility of green growth.
 
 ## zoe-organized-policy-lab-with-the-european-commission
 **Unknown (2019). ZOE organized policy lab with the European Commission.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-organized-policy-lab-with-the-european-commission/
 - Excerpt (from the document's opening, not a curated summary): Brussels, 02.12.2019. Just one day after the new European Commission started its work, ZOE-Institute organised a Policy Lab with over 50 members from different Directorates-General and policy experts. In an interactive format, the high-level participants have developed strategies to put well-being and sustainability at the centre of economic policy. They also discussed what is needed to unbind the economy from the dependence on economic growth. The results will be published shortly and forwarded as recommendations to the EU Commission. The task of the next European Commission is clear: transforming our economic system so as to make sustainable prosperity possible.
 
 ## zoe-research-meeting
 **Unknown (2019). ZOE research meeting.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-research-meeting/
 - Excerpt (from the document's opening, not a curated summary): ZOE has established regular research meetings as an innovative tool to stregthen plural economic science. On this platform, scientists can further develop their research questions and initiate joint projects in an appreciative exchange. There is a lot of competition in science. This has a quality assurance effect. At the same time, however, it leads to a lack of space for constructive criticism and mutual support. This regularly leads to the isolation of scientists. In addition, knowledge resources cannot be optimally used due to a lack of constructive exchange. With the biannual research meetings ZOE has therefore created an institution that makes exactly this possible.
 
 ## towards-a-sustainable-europe-zoe-institute-launches-one-of-a
 **Unknown (2020). Towards a sustainable Europe: ZOE Institute launches one of a kind policy-website “Sustainable Prosperity made in Europe”.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-policy-website-sustainable-prosperity-made-in-europe/
 - Excerpt (from the document's opening, not a curated summary): Bonn, 29th June 2020 - Finally the time has come: ZOE Institute for future-fit economies announced its all-new website launch ‘Sustainable Prosperity made in Europe.’ Compiling the findings of our two-year ‘Policy-making beyond Growth’ project, our website addresses the key question: How can we create more resilient economies and societies? Can growth be the solution to it all? The website offers new perspectives on a growth-independent economic framework and serves as a platform that informs and reflects on concrete political sustainability strategies.
 
 ## zoe-comments-on-german-national-strategy-for-sustainable-dev
 **Unknown (2020). ZOE comments on German National Strategy for Sustainable Development.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-comments-on-german-national-strategy-for-sustainable-development/
 - Excerpt (from the document's opening, not a curated summary): Bonn, 6 December 2019. The Science Platform Sustainability 2030 has submitted a reflection paper to the German Federal Government on recommendations for action for the further development of the German National Strategy for Sustainable Development. The paper contains our recommendations on absolute resource and emission reduction targets, an expansion of prosperity indicators and a sufficiency strategy. These are important measures for a stable and sustainable German economy beyond economic growth. The German National Strategy for Sustainable Development forms the framework of the German Sustainability Policy.
 
 ## zoe-identifies-leverage-points-for-sustainable-prosperity
 **Unknown (2020). ZOE identifies leverage points for sustainable prosperity.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-identifies-leverage-points-for-sustainable-prosperity/
 - Excerpt (from the document's opening, not a curated summary): Bonn, 1 December 2019. Immediately after the new EU Commission has started its work, ZOE-Institute published a thesis paper with 10 leverage points to focus European economic policymaking on wellbeing and sustainability. The work was the basis for ZOE’s co-creative Policy Lab with members from the EU Commission on the 2 December in Brussels and will be used for further policy recommendations. The agenda of the new Commission intends to adjust the concept of prosperity by focusing political action on sustainability and wellbeing. The EU’s success will be determined by how well its economic policy can respond to conflicting political goals and future uncertainties.
 
 ## zoe-participated-in-the-workshop-about-doughnut4eu
 **Unknown (2020). ZOE participated in the workshop about "Doughnut4EU".**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-participated-in-the-workshop-about-doughnut4eu/
 - Excerpt (from the document's opening, not a curated summary): ZOE participated in the workshop about "Doughnut4EU" Brussels, 5 – 6 March 2020 - The aim of the workshop was to explore in more detail how the Doughnut model could be applied in the EU context. Doughnut4EU is a cross-DG working group that explores and advocates the application and further conceptualisation of the “Doughnut Economics” framework developed by Kate Raworth in EU analytical and policy frameworks. The group was set up as one of the operational results of the workshop on “Sustainable prosperity” organised by ZOE in December 2019.
 
 ## zoe-policy-note-free-days-201210
 **Heyden A. (2020). Free days for future.**
-- Added from website: 2026-12-10 | Full text: yes (9 pages)
+- Type: policy note | Added from website: 2026-12-10 | Full text: yes (9 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Free_Days_201210.pdf
 - Excerpt (from the document's own summary, not a curated summary): Work-time reduction (WTR), in the form of work-sharing, is an effective policy to limit the unemployment impacts of economic crises, including the Covid-19 crisis. With further economic and environmental challenges ahead, this policy brief recommends that Covid-19 short-time work schemes, which have been supported by SURE (Support to mitigate Unemployment Risks in an Emergency), should evolve into longer-term policies to lower average working hours and be included e. g. in national Resilience and Recovery Plans (RRPs), Country Specific Recommendations (CSRs), or National Reform Programmes (NRPs).
 
 ## zoe-policy-note-land-tax-value-201207
 **Löhr D. and Richters O. (2020). Land value taxation.**
-- Added from website: 2026-12-10 | Full text: yes (8 pages)
+- Type: policy note | Added from website: 2026-12-10 | Full text: yes (8 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Land-Tax-Value_201207.pdf
 - Excerpt (from the document's own summary, not a curated summary): With regard to land, the current economic order shows significant undesirable developments in ecological, economic and social terms. Rising land prices prevent affordable housing and create social tensions. On the other hand, the mitigation of this social problem by further soil sealing endangers among others biodiversity and soil fertility. Although a land value tax (LVT) cannot be considered primarily as a steering tax, it may help to reconcile various sustainability goals; research shows the potential to ease housing markets, reduce land prices and create more compact settlement patterns. It also supports spatial and urban planning.
 
 ## zoe-policy-note-welfare-201213
 **Bohnenberger K. and Fritz M. (2020). Making welfare resilient.**
-- Added from website: 2026-12-10 | Full text: yes (11 pages)
+- Type: policy note | Added from website: 2026-12-10 | Full text: yes (11 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_Welfare_201213.pdf
 - Excerpt (from the document's own summary, not a curated summary): Current welfare systems rely on economic growth to manage the mounting challenges of demographic change, digitalisation and ecological and economic crises. One consequence of this structural dependence on economic growth is that there are often negative social and economic outcomes in times of secular stagnation and recession. Transforming welfare systems so that they flourish without economic growth is a pressing challenge that will have significant implications for the sustainability of our welfare systems and the economic and social resilience of our societies.
 
 ## inventory-of-eu-indicators
 **Unknown (2021). Inventory of EU indicators.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/inventory-of-indicators/
 - No summary yet. Opening text: # Inventory of EU indicators Source: https://zoe-institut.de/en/publication/inventory-of-indicators/ Inventory of EU indicators Inventory of EU indicators Authors: Jonathan Barth, Ajda Pistotnek, Kaitoh Hidano, Théo Venturelli This inventory complements the report A Compass towards 2030 . This file includes over 450 indicators from: The EU SDGs Environmental Indicator Catalogue European Pillar of Social Rights New Cohesion Policy European Semester National Energy and Climate Plans EU Energy Pove...
 
 ## member-states-struggling-to-deliver-systemic-transformation-
 **Unknown (2021). Member States struggling to deliver systemic transformation through their NRRPs.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/member-states-struggling-to-deliver-systemic-transformation-through-their-nrrps/
 - Excerpt (from the document's opening, not a curated summary): Member States struggling to deliver systemic transformation through their NRRPs ZOE Institute publishes sectoral analysis of the NRRPs using the Recovery Index for Transformative Change Member States are largely missing the opportunity to connect new reforms with investments to lead Europe towards a climate-neutral and socially balanced future. This is the result of a comprehensive analysis that ZOE Institute and New Economics Foundation published today ahead of the 18 June ECOFIN, where Member States are supposed to adopt the National Resilience and Recovery Plans.
 
 ## methodology-brief-vfinal-1
 **Miller, C. and Davies, W., Barth, J., Hafele,J., Dirth, E., Korinek, L., Schulze, N., Kögel, N., Kiberd, E. (2021). Methodology of the RITC.**
-- Added from website: 2026-12-10 | Full text: yes (15 pages)
+- Type: methodology note | Added from website: 2026-12-10 | Full text: yes (15 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Methodology-brief_VFinal-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): The COVID-19 pandemic and the shockwaves it caused around the world have exposed vulnerabilities and weaknesses of our current systems to protect people and planet. The response to the pandemic has been unprecedented and the recovery process offers an opportunity to build a resilient economy and a sustainable future. Within the EU context, Member States developed national recovery programmes to not only tackle the short-term challenges of the pandemic, but also implement policies, measures and reforms which address today’s longer-term and broader challenges.
 
 ## moving-europe-towards-1-5-degree-lifestyles
 **Unknown (2021). Moving Europe towards 1.5-Degree Lifestyles.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/moving-europe-towards-1-5-degree-lifestyles/
 - Excerpt (from the document's opening, not a curated summary): The IPCC’s latest report, Climate Change 2021: The Physical Science Basis, has been described as a ‘code red for humanity’ and an urgent call to action. The planet is racing toward the 1.5-degree and 2-degree temperature rise and the latest indications from the IPCC stress the importance of consumption-based emissions. The project led by the ZOE Institute on Policy Pathways to 1.5-Degree Lifestyles is well underway toward integrating behavioral and infrastructural change into policy design to enable lifestyles that are environmentally sustainable and socially just.
 
 ## policy-brief-final-draft-small
 **Dirth E. and Barth J., Miller C., Bertram L., Korinek L., Hafele J. (2021). Systemic change for a resilient Europe.**
-- Added from website: 2026-12-10 | Full text: yes (15 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (15 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Policy_Brief_Final_Draft_small.pdf
 - Excerpt (from the document's own summary, not a curated summary): The COVID-19 pandemic has been a wakeup call for societies around the world to see how vulnerable we all are to large-scale shocks, and in parallel this has exposed the weaknesses in our existing systems and structures to protect people and planet. There is an opportunity for responses to the pandemic to deliver a sustainable recovery and build a resilient future. However, our focus must be on building a prosperous, sustainable, resilient and just future and not on reconstructing the past.
 
 ## policy-brief-financing-for-a-future-fit-europe-final2
 **Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J. (2021). Financing for a future-fit Europe.**
-- Added from website: 2026-12-10 | Full text: yes (12 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (12 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Policy-Brief_Financing-for-a-future-fit-Europe_final2.pdf
 - Excerpt (from the document's introduction, not a curated summary): With the European Green Deal, the EU has set itself an ambitious agenda to transform its economy. Over the course of the next 30 years the EU wants to transition to a green economy that respects planetary boundaries and provides decent jobs and wellbeing for its citizens. Public funding has an essential role to play in achieving these goals and bridge massive financing gaps1. According to estimates by the European Commission, additional investments of €470 billion per year are needed to meet the EU’s climate and environmental targets alone2. And yet, this does not include investment that is needed to address other social and economic challenges.
 
 ## understandable-monthly-heating-information-as-a-key-to-reduc
 **Unknown (2021). Understandable monthly heating information as a key to reducing consumption.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/understandable-monthly-heating-information-as-a-key-to-reducing-consumption/
 - Excerpt (from the document's opening, not a curated summary): More transparency about the monthly individual energy consumption and the costs for heating and hot water should give users impulses for energy-saving behaviour and motivate them to exploit existing energy-saving potentials. From 1 January 2022, a new heating cost regulation will apply in Germany. Building owners and tenants who already have remotely readable heat meters installed will now be informed monthly about their energy consumption for heating and hot water.
 
@@ -168,43 +168,43 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-policy-brief-6-a-coherent-green-deal
 **Hafele J., Bettin S., and Barth J. (2021). A coherent Green Deal.**
-- Added from website: 2026-12-10 | Full text: yes (11 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (11 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Policy-Brief-6_A-coherent-Green-Deal.pdf
 - Excerpt (from the document's own summary, not a curated summary): As Europe recovers from the COVID-19 pandemic, the Recovery and Resilience Facility (RRF) and European Green Deal present policymakers with an excellent opportunity to develop strategies that will help the EU mitigate or adapt to future crises. In order to create policies that work as they design the measures and instruments to build this recovery, it is essential that policymakers consider the interlinkages and synergies between policy objectives for policy coherence across sectors and consistency in the final policy instruments.
 
 ## zoe-policy-brief-feasibility-211130
 **Hafele, J., Bertram, L., Korinek, L., Temory, F., Dirth, E., & Barth, J. (2021). Fiscal Policy for a Thriving Europe (this current version).**
-- Added from website: 2026-12-10 | Full text: yes (37 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (37 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Policy_Brief_Feasibility_211130.pdf
 - Excerpt (from the document's own summary, not a curated summary): The current EU fiscal framework is not fit for purpose to cope with today’s challenges: unprecedented levels of investments are needed to achieve environmental, societal, and economic goals and for a sustainable recovery after the COVID pandemic. Public funding plays an important role to navigate through this transition and build resilient societies. However, the fiscal flexibility of Member States is constrained by the EU governance framework, which requires EU governments to adhere to strict fiscal rules.
 
 ## zoe-policy-note-1-5-degree-final
 **Lorek, S. et al. (2021). 1.5 Degree Policy Mix.**
-- Added from website: 2026-12-10 | Full text: yes (12 pages)
+- Type: policy note | Added from website: 2026-12-10 | Full text: yes (12 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Note_1-5-Degree_Final.pdf
 - Excerpt (from the document's own summary, not a curated summary): To deliver the European Green Deal and meet 2030 and 2050 climate targets, the European Union (EU) needs to ensure that policies effectively and absolutely reduce environmental impact on an unprecedented scale. To this end, EU institutions need to embrace a broader policy mix, complementing current technology-orientated efficiency improvements with ambitious policies tackling scale and patterns of consumption. Both the Sixth Assessment Report of the United Nations Intergovernmental Panel on Climate Change (IPCC) and the United Nations Environmental Programme (UNEP) Emissions Gap Report 2020 feature demand-side mitigation strategies as highly effective measures against the climate crisis¹.
 
 ## zoe-report-a-future-fit-recovery-final
 **Dirth, E., Barth, J., Davies, W., Gründahl, M., Hafele, J., Korinek, L., Kiberd, E., Miller, C. (2021). A future-fit recovery?**
-- Added from website: 2026-12-10 | Full text: yes (31 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (31 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_A-future-fit-recovery_FINAL.pdf
 - Excerpt (from the document's own summary, not a curated summary): The EUR 672.5 bn Recovery and Resilience Facility (RRF) is a once-in-a-generation opportunity for EU Member States to channel new funding towards reshaping economic sectors, supporting communities and restoring ecosystems while simultaneously creating jobs for resilient societies and contributing to a healthy and just economic recovery. To access EU funds for their pandemic recovery, Member States submitted National Recovery and Resilience Plans (NRRPs) to the European Commission that outline reforms and investments for recovering from the pandemic. The disbursement of funds within the NRRPs depends on a variety of conditions.
 
 ## zoe-report-towards-europe
 **Barth, J., Lavorel, C., Miller, C., & Hafele, J. (2021). A compass towards 2030.**
-- Added from website: 2026-12-10 | Full text: yes (55 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (55 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Report_Towards-Europe.pdf
 - Excerpt (from the document's introduction, not a curated summary): With the COVID-19 crisis, the political focus in Europe is on the need to build back better for a resilient and regenerative economy and to focus on securing the health of citizens. In the State of the Union speech 2021 “Strengthening the soul of the Union”1, the focus is on demonstrating to EU citizens the positive impact of the EU on their daily life. Approaching COP26, the European Commission will need to communicate the results of its work for the mid-term mandate and show how Europe is delivering on its priorities as a leader in tackling climate change in a “European Way” that links this to the quest of promoting systemic change, the Social Pillar and economic resilience.
 
 ## zoe-stakeholder-consultation-reducing-disparities
 **Unknown (2021). 8th Cohesion Report: Economic Convergence within the EU.**
-- Added from website: 2026-12-10 | Full text: yes (3 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (3 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE-Stakeholder-Consultation-Reducing-Disparities.pdf
 - Excerpt (from the document's opening, not a curated summary): ZOE Institute for Future-Fit Economies welcomes the initiative by the commission to analyse the trends and challenges for socio-economic cohesion within the 8" cohesion report. With our feedback we want to highlight three key dimensions which we deem essential for the achievement of economic, social and territorial cohesion in the EU: Setting appropriate objectives for resilient economic development, measuring what matters for economic convergence and creating a playing field that favours convergence between EU Regions. “We must lay the foundations of a healthier economy [...] an economy that is more focused on the wellbeing of people.
 
 ## building-our-common-future-zoe-report-2022
 **Dirth, E., Kormann da Silva, N. (2022). Building Our Common Future.**
-- Added from website: 2026-12-10 | Full text: yes (23 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (23 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Building_Our_Common_Future_ZOE_Report_2022.pdf
 - Excerpt (from the document's own summary, not a curated summary): As clearly articulated 40 years ago in the publication of Our Common Future, our current way of living has transformed our planet in a way that will have long-term and permanent impacts for future generations. Because of this, a growing number of initiatives and institutions are advancing intergenerational justice and long-term thinking into the political agenda. This report aims to shed light on these developments, of which the Network of Institutions for Future Generations (NIFG) is a crucial component. In the first section, we explore the global landscape and institutions related to protecting future generations interests, rights, and wellbeing.
 
@@ -216,13 +216,13 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## dnsh-policy-brief-final
 **Miller, C. and Davies, W., Korinek, L., Dastbaz, M., Leminski, M. (2022). Ensuring the Significance of "Do No Significant Harm".**
-- Added from website: 2026-12-10 | Full text: yes (18 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (18 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/DNSH-policy-brief_final.pdf
 - Excerpt (from the document's introduction, not a curated summary): The implementation of the do no significant harm (DNSH) principle is a major step forward in efforts to subject investments, and in particular public investments, to closer scrutiny of their contributions to the green transition. In the past, monetary assessment methods for evaluating environmental impacts, such as cost-benefit analysis or cost-effectiveness analysis, have often been criticised for their shortcomings1 2 3, as they focus on concepts that are linked to monetizable costs only. In this logic, other values, such as social values, could not be captured, because they are harder to monetise, so these methods often led to making decisions based on only one type of value4.
 
 ## fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsma
 **Unknown (2022). 'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundation/
 - Excerpt (from the document's opening, not a curated summary): 'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation Evaluating the potential of Impact Measurement & Valuation approaches to better understand companies' socio-ecological impact How can we measure the socio-ecological impact companies have on society? In our new study “Fit für die Zukunft?” with the Bertelsmann Foundation , we examine and compare four Impact Measurement & Valuation (IMV) approaches that aim to survey the actual social and environmental impacts of business models, products, and services, making them measurable and transparent. To what extent do IMV approaches have the potential to contribute to a more sustainable economy?
 
@@ -240,7 +240,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## the-zoe-new-economics-fellowship-programme
 **Unknown (2022). The ZOE New Economics Fellowship Programme.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/the-zoe-new-economics-fellowship-programme/
 - Excerpt (from the document's opening, not a curated summary): The ZOE New Economics Fellowship Programme connects cutting-edge new economics research with public policy. The ZOE New Economics Fellowship Programme co-creates a network of interdisciplinary experts, by bringing together impactful academics and policy professionals who embrace new economic thinking. Our Fellows work to answer key questions in the fields of the just transition, redefining prosperity, macroeconomics of the green transition, green industrial policy, policy pathways toward sustainable lifestyles, and governance for systemic change. ZOE serves as a translator and makes their contributions available to politics, business and society.
 
@@ -252,7 +252,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-1-5-degree-toolkit-221220-2
 **Timmer, V., L. Korinek, G. Marshall, C. Gran, L. Le Lannou, L. Akenji and L. Mastny (2022). How to Talk with Policymakers About 1.5-Degree Lifestyles.**
-- Added from website: 2026-12-10 | Full text: yes (71 pages)
+- Type: toolkit | Added from website: 2026-12-10 | Full text: yes (71 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_1-5-Degree_toolkit_221220-2.pdf
 - Excerpt (from the document's own summary, not a curated summary): Key takeaways 8 How to Talk with Policymakers About 1.5-Degree Lifestyles Overview Key takeaways – Defining 1.5-Degree Lifestyles We define 1.5-Degree Lifestyles3 as sustainable ways of living that are aligned with the 1.5-Degrees Celsius (°C) target set under the Paris Agreement on climate change. The 1.5°C target reflects the level of ambition that is scientifically determined as necessary for societal transformation.
 
@@ -264,7 +264,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-launches-its-newsletter-the-future-fit-economies-update
 **Unknown (2022). ZOE launches its newsletter: The Future-fit Economies Update.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/zoe-launches-its-newsletter-the-future-fit-economies-update-2/
 - Excerpt (from the document's opening, not a curated summary): ZOE's first volume of its newsletter, where you will find a collection of the latest policy updates, key developments, and a roundup of relevant resources. ZOE Institute for Future-fit Economies is happy to launch the first volume of its newsletter , the Future-fit Economies Update. You will find a collection of the latest policy updates, key developments, and a roundup of relevant resources. Sign up for our newsletter here ! 2021 has been a year of disruption, of challenges but also of hope. The Greek forest fires and the German floods – to name only a few examples – point towards the urgency for doing a lot more to battle climate change, and for doing it quickly.
 
@@ -276,19 +276,19 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-policy-brief-fiscal-reform-221102
 **Bertram, L. and Hafele, J., Korinek, L., Malvezzi, M., Temory, F., Engel, M. (2022). New Fiscal Rules for the EU.**
-- Added from website: 2026-12-10 | Full text: yes (40 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (40 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Policy_Brief_Fiscal_Reform_221102.pdf
 - Excerpt (from the document's own summary, not a curated summary): Public funding plays an important role to meet the massive investment needs required to realise a green and just transition. However, EU Member States are constrained by both national and European fiscal rules. Thus, there is a current and active debate about the reform of the EU fiscal rules and a proposal by the European Commission on the subject to be released in autumn of 2022. In this context two proposals are being intensely debated, namely an expenditure rule and a so called (green) golden rule. Zooming into specific designs of those rules, significant differences come to the fore.
 
 ## zoe-study-fiscal-part1-1
 **Bertram, L., Temory, F. & Hafele, J. (2022). Updating the EU’s fiscal rules (Part 1).**
-- Added from website: 2026-12-10 | Full text: yes (18 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (18 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part1-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): Both the COVID crisis and the implications of the war in the Ukraine for the European economy have highlighted the need for countercyclical fiscal policy that enables the public sector to spend more in recessions and save up in boom periods for the next recession. This allows governments to cushion the negative economic effects of crises without drifting into austerity. While the EU fiscal framework includes a structural budget balance rule that is supposed to trigger countercyclical fiscal policy by EU Member States, the commonly agreed output gap methodology underlying this rule often prevents sufficient spending in recessions.
 
 ## zoe-study-fiscal-part2
 **Bertram, L., Hafele, J., Temory, F. & Siebert, J. (2022). Updating the EU’s fiscal rules (Part 2).**
-- Added from website: 2026-12-10 | Full text: yes (20 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (20 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_Study_Fiscal_Part2.pdf
 - Excerpt (from the document's own summary, not a curated summary): To achieve the objectives of the European Green Deal, the current decade will require the EU to undergo a green and just transition which will trigger huge private and public investment needs. Although governments need large fiscal leeway to meet these investment needs, the EU fiscal framework currently grants many Member States little fiscal space and prevents countercyclical fiscal policy. This in turn deprives Member States of the required fiscal flexibility, especially in crises and recessions, the times when they need it most. As a result, the urgent public investment needs for the green and just transition cannot be met.
 
@@ -307,7 +307,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## beyond-growth-2023-conference-a-journal
 **Unknown (2023). Beyond Growth 2023 Conference – a journal.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/beyond-growth-2023-conference-a-journal/
 - Excerpt (from the document's opening, not a curated summary): An extract from the journal of the Beyond Growth 2023 Conference of Nils Kreft, communications assistant at ZOE Institute Dear Journal, It’s Friday the 19th of May and enough time has passed since the Beyond Growth 2023 Conference to put our emotions aside and reflect thoroughly on what has happened this week. From the beginning… We knew things were about to get serious when all our friends and colleagues from multiple countries arrived at the hotel on Sunday 14 May. With excitement in the air, some of us were meeting in person for the first time. But as we queued to enter the European Parliament on Monday morning, all that was forgotten – we had made it to the heart of European politics.
 
@@ -325,7 +325,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## evp-future-generations-proposal
 **Dirth, E., Miller, C., Kormann da Silva, N., Danilaviciute, L., Kaufmann, R. (2023). A proposal for an Executive Vice-President for Future Generations.**
-- Added from website: 2026-12-10 | Full text: yes (5 pages)
+- Type: proposal | Added from website: 2026-12-10 | Full text: yes (5 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/02/EVP-Future-Generations-proposal.pdf
 - Excerpt (from the document's opening, not a curated summary): (2023): An Executive Vice-President for Future Generations. ZOE Institute for Future-fit Economies: Brussels. Transparency The financial support of our funders is greatly appreciated to make this work possible. Cover photo Jordan Whitt, retrieved from unsplash.com Copyright © ZOE Institute for Future-fit Economies, 2024 The views expressed in this document are those of the authors and do not represent the official position of ZOE Institute for Future-fit Economies. This publication and its contents may be reproduced as long as the reference source is cited.
 
@@ -337,49 +337,49 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## first-meeting-of-the-energy-independence-council-for-a-long-
 **Unknown (2023). First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/first-meeting-of-the-energy-independence-council-for-a-long-term-strategy-for-germanys-gas-phase-out/
 - Excerpt (from the document's opening, not a curated summary): First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out The Energy Independence Council (EIC) convened for the first time on February 2, 2023. The council consists of eight experts who will develop a concrete and implementable strategy for Germany's gas phase-out. The Energy Independence Council ( Fachrat Energieunabhängigkeit ) convened for the first time today. The council consists of eight experts who will develop a concrete and implementable strategy for Germany’s gas phase-out. Among other things, they will devise an economic policy agenda focusing on the building sector and the industrial use of gas.
 
 ## future-generations-must-be-given-a-seat-at-the-table
 **Unknown (2023). Future generations must be given a seat at the table.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/future-generations-must-given-seat-table/
 - Excerpt (from the document's opening, not a curated summary): The case for a European Commissioner for Future Generations The EU needs a European Commissioner for Future Generations in its next college to enshrine long-term thinking and act as a guardian and conduit for future generations’ interests, argued ZOE’s Elizabeth Dirth and Alberto Alemanno, founder of The Good Lobby in this article first published by Euronews . At its origin, the European Union was conceived as a long-term project. Yet as it approaches the end of another five-year term, the structures of the EU are jeopardising its ability to deliver on its long-term promise. Now is the moment to think creatively about the next five-year cycle.
 
 ## industrial-policy-is-back-and-thats-a-good-thing
 **Unknown (2023). Industrial policy is back – and that’s a good thing.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/resurgence-of-industrial-policy/
 - Excerpt (from the document's opening, not a curated summary): In this blog, we discuss the resurgence of industrial policy. And how successful industrial policy can lay the tracks to help enable the green and just transformation. by Lydia Korinek and Jakob Hafele A prosperous future for Europe requires a thriving and decarbonised economy. An economy that provides people with decent work. And industries that embrace clean technology and are fit for the long-term future. European industry needs to pivot to sustainable business models that are globally competitive. Industrial transformation is a prerequisite for the green transition, and the sooner the turnaround the less costly it will be, as European Central Bank studies point out .
 
 ## new-economic-resilience-index-finds-big-differences-in-how-e
 **Unknown (2023). New 'Economic Resilience Index' finds big differences in how EU economies can handle crises.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/new-economic-resilience-index-finds-big-differences-in-how-eu-economies-can-handle-crises/
 - Excerpt (from the document's opening, not a curated summary): New 'Economic Resilience Index' finds big differences in how EU economies can handle crises New ‘Economic Resilience Index’ reveals EU economies differ greatly in their capacities to absorb, recover from, and adapt to shocks Scandinavian countries most likely to prosper despite crisis conditions Italy among least able to overcome crises Countries already hit hardest by crises generally least prepared for future challenges Holistic analysis of the future-preparedness of economies to prosper when faced with continued crises signals huge divergence within Europe.
 
 ## recommendations-on-the-skills-gap-in-the-german-heating-tran
 **Unknown (2023). Recommendations on the skills gap in the German heating transition.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/recommendations-on-the-skills-gap-in-the-german-heating-transition/
 - Excerpt (from the document's opening, not a curated summary): In its new factsheet, the Energy Independence Council proposes ways to close the skilled labour gap in the heating sector in Germany. The council, which is coordinated by the ZOE Institute, is developing a feasible and ambitious strategy to reduce Germany’s dependence on natural gas . One of the topic it engages with is the heating transition. In order to successfully transition to sustainable heating, the main sectors (heating, ventilation and air conditioning, construction electrics) require additional skilled workers. In these sectors, the skilled labor gap is projected to triple by 2026, from 31,000 to 95,000 employees.
 
 ## sustainability-and-wellbeing-front-and-centre-of-eu-strategi
 **Unknown (2023). Sustainability and wellbeing front and centre of EU Strategic Foresight.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/sustainability-and-wellbeing-front-and-centre-of-eu-strategic-foresight/
 - Excerpt (from the document's opening, not a curated summary): European Commission published the Strategic Foresight 2023 report, and doubled-down on human wellbeing and sustainability, putting these at the core of Europe’s future. The new EU Strategic Foresight report analyses challenges ahead for the green and just transition and outlines areas for action. This is the EU’s biggest exercise in future-preparedness and long-term thinking. As ZOE Institute, we are very glad to see a strong emphasis on wellbeing and resilience, which are put at the core of Europe’s long-term future.
 
 ## sustainability-linked-fiscal-leeway-1
 **Hafele, J., Korinek, L., Bertram, L. (2023). Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.).**
-- Added from website: 2026-12-10 | Full text: yes (16 pages)
+- Type: proposal | Added from website: 2026-12-10 | Full text: yes (16 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Sustainability-linked-Fiscal-Leeway-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): ▪ This paper describes a way to reconcile the need for effective green investment with ensuring budgetary control and minimal administrative burden: Sustainability-linked Fiscal Leeway. ▪ This is to be achieved by linking the granting of additional fiscal leeway to the achievement of green goals. ▪ The achievement of the green targets is monitored ex-post. Thus, no ex-ante definition of green investments is needed. Governments do not have to submit comprehensive and binding investment plans, but only formulate targets, e.g., greenhouse gas emission reduction paths. ▪ In case of non-compliance, the additional fiscal leeway can be withdrawn.
 
 ## the-resurgence-of-industrial-policy-safeguarding-jobs-in-fut
 **Unknown (2023). The resurgence of industrial policy – safeguarding jobs in future-fit sectors.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-sectors/
 - Excerpt (from the document's opening, not a curated summary): In this blog, we discuss how to safeguard a just transition for workers whilst enabling the green transformation at the speed and scale required. Wisely employed, industrial policy can scale up clean technologies, improve the quality of jobs and democratically influence what is produced and how. by Jakob Hafele A prosperous future for Europe requires thriving industries that provide people with decent work in sustainable sectors. To achieve this, industrial policy – which can be understood as state intervention aimed at transforming economic activity toward some public good – is experiencing something of a resurgence.
 
@@ -397,7 +397,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-policy-brief-3-w-fragen-der-industriepolitik
 **Korinek, L., Meinke, J., Bertram, L., Hafele, J., Barth, J., Schiefeling, M. (2023). 3 W-Fragen der Industriepolitik: Wer? Wofür? Wie?**
-- Added from website: 2026-12-10 | Full text: yes (9 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (9 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/11/ZOE_Policy-Brief_3-W-Fragen-der-Industriepolitik.pdf
 - Excerpt (from the document's opening, not a curated summary): Transparenz Wir sind dankbar für die Unterstützung unserer Förderer, welche diese Arbeit möglich machen. Titelbild Igor Starkov, pexels.com Urheberrecht © ZOE Institut für zukunftsfähige Ökonomien, 2023 Die in diesem Dokument geäußerten Ansichten sind die der AutorInnen und stellen nicht die offizielle Position des ZOE Instituts für zukunftsfähige Ökonomien dar. Diese Publikation und ihr Inhalt dürfen unter Angabe der Referenzquelle vervielfältigt werden. 3 | S e i t e Drei W-Fragen der Industriepolitik: Wer? Wofür? Wie? Ein Rahmen für zielgerichtete staatliche Unterstützung für ein zukunftsfähiges Deutschland Eine rasche industrielle Transformation birgt großes Potenzial für Deutschland.
 
@@ -417,51 +417,51 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## a-new-social-contract-a-way-to-wellbeing-for-all
 **Unknown (2024). A new social contract – a way to wellbeing for all?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/a-new-social-contract-a-way-to-wellbeing-for-all/
 - Excerpt (from the document's opening, not a curated summary): In this blog, we discuss how the framework of a social contract can help us understand the crises we’re living through, and explore solutions to them on route towards a good life for all. By Daniela Negruti We all want to be able to look optimistically into tomorrow while trusting that we can have a say in the decisions that will affect us and peoples’ wellbeing on the planet. Multiple and overlapping crises characterise the today’s social, political, and ecological context. These are largely due to structural flaws in our economic system.
 
 ## are-beyond-gdp-metrics-converging-d1-1
 **Unknown (2024). Are Beyond-GDP metrics converging?**
-- Added from website: 2026-12-10 | Full text: yes (55 pages)
+- Type: project deliverable | Added from website: 2026-12-10 | Full text: yes (55 pages)
 - Link: https://mergeproject.eu/wp-content/uploads/2024/09/Are-Beyond-GDP-metrics-converging-D1.1.pdf
 - Listed on: https://zoe-institut.de/en/publication/are-beyond-gdp-metrics-converging/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): 1 MEASURING WHAT MATTERS Policy pathways to sustainable and inclusive wellbeing Deliverable D1.1. Are Beyond-GDP metrics converging? Consolidation of the measurement of sustainable and inclusive wellbeing Version 4 | Date 31.07.2024 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them. Are Beyond-GDP metrics converging? Author: Rum et al. (2024) Date: 31.07.2024 2 About The goal of MERGE is to develop “policies for sustainable and inclusive wellbeing”.
 
 ## building-back-better-a-promise-fulfilled
 **Unknown (2024). ‘Building back better’: a promise fulfilled?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/building-back-better-a-promise-fulfilled/
 - Excerpt (from the document's opening, not a curated summary): Building economic resilience – A long-term endeavour To soften the economic shock in early 2020 of the Covid-19 pandemic, governments around Europe engaged in negotiations over the design and size of stimulus packages. It was widely acknowledged that these mitigation efforts should not only aim for short-term recovery but also strive to make Europe’s economies more resilient in the long-term. Hence the name of the instrument agreed by the European Union—the Recovery and Resilience Facility (RRF), write ZOE's Policy Consultant Lydia Korinek , and Economist Lukas Bertram in this article first published by Social Europe .
 
 ## building-back-better-economic-resilience-rrf
 **Bertram, L., Schiefeling, M., Kaufmann, R., Korinek, L., Hafele, J. (2024). Building back better?**
-- Added from website: 2026-12-10 | Full text: yes (32 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (32 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/02/Building-Back-Better-economic-resilience-RRF.pdf
 - Excerpt (from the document's own summary, not a curated summary): The era-defining challenge for governments today is to deal with shocks in the short-term whilst simultaneously managing the long-term transition to sustainable societies with high levels of well-being for all. We can liken this to running a sprint and a marathon at the same time. To rise to this challenge, building economic resilience is key. A holistic understanding of economic resilience is one in which economies can absorb and recover from crises whilst also adapting in ways that make future crises less likely.
 
 ## d1-3-meta-synthesis-pdf
 **Unknown (2024). A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?**
-- Added from website: 2026-12-10 | Full text: yes (46 pages)
+- Type: project deliverable | Added from website: 2026-12-10 | Full text: yes (46 pages)
 - Link: https://mergeproject.eu/wp-content/uploads/2024/11/D1.3_Meta-synthesis-PDF-.pdf
 - Listed on: https://zoe-institut.de/en/publication/a-synthesis-of-models-metrics-and-policies-for-a-sustainable-and-inclusive-wellbeing-future/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): 1 r MEASURING WHAT MATTERS A synthesis of models, metrics, and policies for a sustainable and inclusive wellbeing future Deliverable D1.3. Summary and review of the linkages between indicators, models, sustainability goals, and policies Final version | 30.9.2024 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reﬂect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them. Synthesis of goals, metrics, models, and policies Author: Costanza et al.
 
 ## descending-from-the-un-summit-of-the-future
 **Unknown (2024). Descending from the UN Summit of the Future.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/descending-from-the-un-summit-of-the-future/
 - Excerpt (from the document's opening, not a curated summary): By Christiny Miller & Nicole Kormann Live from New York, it’s Monday night! The United Nations Summit of the Future is drawing to a close. This extraordinary gathering of world leaders was focused on updating structures of global cooperation so countries can effectively work together for the long-term good. While ZOE Institute usually works at the EU and national level, multilateralism and global governance have a crucial role in achieving our shared goals. Here we share some reflections on the past few days in New York. First to say it was an absolute whirlwind.
 
 ## draghi-competitiveness-report-not-a-blueprint-for-a-future-f
 **Unknown (2024). Draghi competitiveness report not a blueprint for a future-fit economy.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy/
 - Excerpt (from the document's opening, not a curated summary): o how to tackle 2-speed Europe The report overlooks the economic security dimension of the climate crisis Overall, this is a missed opportunity to fundamentally rethink how we do economic policy that’s fit for the future In a major report on Europe’s economic competitiveness published today, Mario Draghi the former Italian prime minister sets out far-reaching recommendations for the future of EU competitiveness. ZOE Institute for Future-Fit Economies said that Draghi’s work can go a long way to boosting competitiveness, but stressed that it should not be treated as a comprehensive blueprint and more would be needed to build lasting prosperity.
 
 ## eu-clean-transition-dialogues
 **Unknown (2024). EU clean transition dialogues.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/eu-clean-transition-dialogues/
 - Excerpt (from the document's opening, not a curated summary): EU clean transition dialogues Sectoral approach needs to harness regional strengths The European Commission today published outcomes of ‘dialogues’ it has held with key European industries integral for the transition to the clean economies of the future. As a result of the dialogues, the Commission is proposing ‘a reinforced industrial approach’ with building blocks that include simplified regulation, access to finance and a stronger Single Market. Jakob Hafele, executive director at ZOE Institute for Future-fit Economies, commented: “It’s all well and good that the European Commission has had sector-specific dialogues, but a sectoral approach must be embedded in a whole-of-Europe approach.
 
@@ -473,92 +473,92 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## geopolitics-requires-decoupling-from-natural-gas
 **Unknown (2024). Geopolitics requires decoupling from natural gas.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/geopolitics-requires-decoupling-from-natural-gas/
 - Excerpt (from the document's opening, not a curated summary): Energy security back on the agenda Europe should prioritise the reduction of energy imports and natural gas use in the interests of energy security, argues ZOE's Policy Director Jonathan Barth and spokesperson for the Energy Independence Council in this article published by Energy Monitor . It’s déjà vu. Two years into the Russian war on Ukraine, the EU again warns of a winter energy price hike after a Russia-Ukraine gas deal ends this year, reports Politico . With the termination of the five-year transit agreement for Russian gas through Ukraine on 31 December 2024 – and Ukraine saying it will not seek to renew it – the EU is set to lose 5% of its total gas imports.
 
 ## how-europe-can-fix-its-competitiveness-problem
 **Unknown (2024). How Europe can fix its competitiveness problem.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/how-europe-can-fix-its-competitiveness-problem/
 - Excerpt (from the document's opening, not a curated summary): Towards a unified European approach Europe’s untapped economic potential is staring it in the face. With China and America both pursuing aggressive policies to strengthen their productive capacity, European leaders must overcome the internal rivalries that have stood in the way of forging an EU-level industrial strategy, argues ZOE's Executive Director Jakob Hafele in this opinion article published by Project Syndicate . BERLIN – Now that the quinquennial electoral tussle for seats in the European Parliament is over, European politicians must shift quickly from competing against one another to helping Europe compete globally.
 
 ## how-future-fit-is-the-next-european-commission
 **Unknown (2024). How future-fit is the next European-Commission?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/how-future-fit-next-european-commission/
 - Excerpt (from the document's opening, not a curated summary): ZOE Institute’s Managing Director Elizabeth Dirth reflects on the composition of the next European Commission. After last-minute delays and drama the composition of the next European Commission – the von der Leyen II Commission – was announced this week These are the 27 Commissioners and their respective portfolios , collectively referred to as the college , that will steer the EU’s executive arm for the coming five years. So much about the future of Europe hangs on these individuals and their remits.
 
 ## in-government-we-trust
 **Unknown (2024). In government we trust?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/in-government-we-trust/
 - Excerpt (from the document's opening, not a curated summary): By Christiny Miller This week I attended the OECD Global Forum on Building Trust and Reinforcing Democracy to understand better where democracy stands in the world and what learnings I can bring into ZOE's work on governance in the EU. In 2024, democracy has been put in focus with this so-called ‘year of elections’—the biggest election year in human history with elections happening all around the world, including for the European Parliament back in June. However, quantity doesn’t mean quality; global trends on the health of democracy are not good.
 
 ## intergenerational-fairness-can-be-a-powerful-positive-force
 **Unknown (2024). Intergenerational fairness can be a powerful positive force.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/intergenerational-fairness-can-be-a-powerful-positive-force/
 - Excerpt (from the document's opening, not a curated summary): The potential of intergenerational thinking to extend political decision-making time horizons and shape the future for the better is not widely understood. Glenn Micallef, Malta’s nominee to the next European Commission, has the chance to change that, argues ZOE’s Managing Director, Elizabeth Dirth in this article by Times of Malta . Tomorrow, Micallef will be scrutinised by the European Parliament. He will face questions about his suitability to lead EU action in the areas of intergenerational fairness, youth, culture and sport. Youth, culture and sport are established areas with whole bodies of existing legislation and ongoing work. Intergenerational fairness, on the other hand, is new.
 
 ## is-the-eu-about-to-take-a-step-backwards-in-evidence-based-p
 **Unknown (2024). Is the EU about to take a step backwards in evidence-based policymaking?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymaking/
 - Excerpt (from the document's opening, not a curated summary): Uncertainty and ‘polycrisis’ call for more use of foresight methods, not less. Being guided by the wealth of evidence available is the best way for the EU to set an agenda for a secure, prosperous, and sustainable future, write ZOE’s Managing Director Elizabeth Dirth and Jonas Gissel Mikkelsen, Director and Futurist at the Copenhagen Institute for Futures Studies in this article by Euronews . Responsible policymakers are informed by evidence, especially in times of uncertainty. To navigate complex trade-offs, deal with unpredictability, and balance the interests of the present, the near- and the far-future, evidence-based strategic foresight is a powerful compass to guide decisions.
 
 ## marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be
 **Unknown (2024). ‘Marathon not a sprint’ – but EU’s resilience funding seems to be working.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working/
 - Excerpt (from the document's opening, not a curated summary): The European Commission today published its mid-term assessment of the Recovery and Resilience Facility (RRF), the €723 billion fund set-up to bolster EU economies after the shock of the Covid-19 pandemic. The assessment paints a positive picture of the impact of the funding and says it has “delivered on its objectives so far”. ZOE Institute warns, though, that the benefits could be lost without a continuation of funding beyond 2026. It advises the Commission to take a broader approach to economic resilience, as opposed to its current conventional macroeconomic assessment.
 
 ## merge-d4-1-survey-report
 **Unknown (2024). A Survey Report on the Perceptions on Beyond-GDP Approach.**
-- Added from website: 2026-12-10 | Full text: yes (60 pages)
+- Type: project deliverable | Added from website: 2026-12-10 | Full text: yes (60 pages)
 - Link: https://mergeproject.eu/wp-content/uploads/2024/11/MERGE-D4.1-Survey-report.pdf
 - Listed on: https://zoe-institut.de/en/publication/a-survey-report-on-the-perceptions-on-beyond-gdp-approach/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): 1 MEASURING WHAT MATTERS Policy pathways to sustainable and inclusive wellbeing Deliverable 4.1 Survey report on the perceptions on beyond GDP approach Version 1 | Date 31.10.2024 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them. Funded by the European Union in the framework of the Horizon Europe Research and Innovation Programme under grant agreement Nº 101132524. Author: Hirvilammi et al.
 
 ## new-commissioner-for-intergenerational-fairness-is-the-eus-t
 **Unknown (2024). New commissioner for intergenerational fairness is the EU’s ticket out of permacrisis.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/new-commissioner-for-intergenerational-fairness-is-the-eus-ticket-out-of-permacrisis/
 - Excerpt (from the document's opening, not a curated summary): Among the many offerings Ursula von der Leyen dished out to seal her re-appointment was one largely under-reported one that can change Europe’s future — intergenerational fairness, argues ZOE’s Managing Director, Elizabeth Dirth in this article by EUobserver . In her programme for a second stint in the European Commission’s top job, von der Leyen announced a new role to make sure that “decisions taken today do not harm future generations” . Although this is a founding principle in the EU’s treaties, long-term thinking tends to be neglected and certainly was during her first term. The last five years were dominated by crisis response.
 
 ## reaching-new-heights-at-the-un-summit-of-the-future
 **Unknown (2024). Reaching new heights at the UN Summit of the Future.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/reaching-new-heights-at-the-un-summit-of-the-future/
 - Excerpt (from the document's opening, not a curated summary): By Christiny Miller & Nicole Kormann “In our every deliberation, we must consider the impact of our decisions on the next seven generations.”— Ancient Iroquois philosophy Globally we face myriad challenges—climate breakdown, epidemics and pandemics, wars, energy and cost-of-living crises to cite a few—which can’t be tackled by one government, institution or group of people alone. We live in a globalised world, with globalised challenges which demand a global response. Beyond this, we must account for the evolving nature of these challenges over time; these are challenges faced today, but the way we approach them will have impacts for generations to come.
 
 ## security-oriented-energy-policy-energy-independence-council
 **Energy Independence Council (2024). Security-orientated energy policy.**
-- Added from website: 2026-12-10 | Full text: yes (127 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (127 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/05/Security-oriented-energy-policy-Energy-Independence-Council.pdf
 - Excerpt (from the document's introduction, not a curated summary): Natural gas in the geopolitical age Figure 1.1 Survey on attitudes to energy and climate – agreement with the statements that Germany's future as an economic power depends on natural gas and whether a reduction in natural gas as an economic powerhouse is possible. 2. Motivation: Initiating the natural gas turnaround Figure 2.1 Gas consumption in Germany (monthly average) 2023 compared to 2022 and the average consumption 2018–2021. Figure 2.2 LNG imports of the EU-27 (left) and Germany's gas import structure (right) before and after the Russian war of aggression. Figure 2.3 Survey on attitudes to energy and climate.
 
 ## thank-you-to-jonathan-barth-as-he-embarks-on-a-new-career-ch
 **Unknown (2024). Thank you to Jonathan Barth as he embarks on a new career chapter.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/thank-you-to-jonathan-barth/
 - Excerpt (from the document's opening, not a curated summary): ZoeInstitute_dinner_16May23_025 Jonathan (left), with Elizabeth Dirth and Jakob Hafele (Photo credit: Laure Geerts) by Elizabeth Dirth Jonathan Barth , one of the co-founders of ZOE Institute, recently announced he’s leaving ZOE to start a new professional chapter. As a young thinktank, this is a significant moment for us and also marks the beginning of a new chapter for ZOE. Jonathan – together with Jakob Hafele and Christoph Gran – built ZOE from a vision, an idea, a dream. Jonathan has been instrumental in realising that vision – and for that we will always be enormously grateful.
 
 ## the-case-for-an-executive-vice-president-for-future-generati
 **Unknown (2024). The case for an Executive Vice-President for Future Generations in the next European Commission.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/the-case-for-a-eu-vice-president-for-future-generations/
 - Excerpt (from the document's opening, not a curated summary): In 2024 the EU can extend its founding principle of ‘intergenerational solidarity’ to future citizens by Elizabeth Dirth The vision of a thriving, stable, future-fit Europe to pass on to future generations is something everyone can get behind. Yet, with the start of the next 5-year cycle of the EU institutions on the horizon in 2024, it’s time to ask if the needs of future generations are being met by decisions taken today. And how the respect of the rights of future generations can be better ensured. The European Parliament elections in June will be followed by the forming of a new European Commission.
 
 ## the-movement-to-care-for-future-generations
 **Unknown (2024). The movement to care for future generations.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/reflecting-on-the-history-of-the-movement-to-care-for-future-generations/
 - Excerpt (from the document's opening, not a curated summary): The movement to care for future generations Here Elizabeth Dirth , Managing Director of ZOE Institute and a member of the Network of Institutions and Leaders for Future Generations, reflects on the long history of the movement to care for future generations, and on how the movement will look back on this moment, 2024, in years to come? Read our full timeline of the history of the movement to care for future generations The bestselling novel, Ministry for the Future by Kim Stanley Robinson, makes a reference in its opening pages to the Network of Institutions and Leaders for Future Generations .
 
 ## unite-pact-proposal
 **ZOE Institute (2024). A Unified Industrial Transition for Europe (UnITE) Pact.**
-- Added from website: 2026-12-10 | Full text: yes (11 pages)
+- Type: proposal | Added from website: 2026-12-10 | Full text: yes (11 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/05/UnITE-Pact-Proposal.pdf
 - Excerpt (from the document's own summary, not a curated summary): In a new world riddled with protectionist tendencies and geopolitical tensions, the national fragmentation of industrial policy in the EU risks a two-speed Europe that puts its long-term competitiveness at stake. Addressing these risks by using the economic potential of all EU regions requires an EU-level industrial policy approach that coordinates effective and efficient funding for the development of strategic cross-EU value chains in high-potential regions. “[O]ur organisation, decision-making and financing are designed for the world of yesterday - […] pre return of great power rivalry.
 
@@ -570,13 +570,13 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-ia-report-241211-final
 **Miller, C., Danilaviciute, L., Chevallier, R. and Kormann da Silva, N. (2024). Evidence-informed policymaking.**
-- Added from website: 2026-12-10 | Full text: yes (44 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (44 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/12/ZOE_IA_Report_241211_final.pdf
 - Excerpt (from the document's own summary, not a curated summary): The new European Commission for 2024-2029 came into effect on 1 December, 2024. This new institutional cycle provides an opportunity to review the Commission’s processes and ways of working, reflecting on how to improve policymaking processes for the best possible outcomes. At the same time, this Commission includes a Commissioner- level role for implementation and simplification, responsible for ensuring that policymaking is done “in the simplest, fastest and most practical way1.” While the task to try to simplify policymaking and reporting is clear in the new Commission, we are also operating in a time of extreme complexity.
 
 ## zoe-institute-economic-resilience-era-rrf-media-brief
 **Unknown (2024). Building back better? (Read the media briefing).**
-- Added from website: 2026-12-10 | Full text: yes (5 pages)
+- Type: media brief | Added from website: 2026-12-10 | Full text: yes (5 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/02/ZOE-Institute_economic-resilience-era-RRF_media-brief.pdf
 - Excerpt (from the document's opening, not a curated summary): lience most in 2019-22  Poland and France saw the biggest falls in economic resilience  Analysis suggests the EUs’ Recovery & Resilience Facility contributed to economic resilience, especially in countries with the most comprehensive reform and investment plans and which received the most funds per capita  Social Progress and Cohesion, which is necessary for resilience, stagnated – if not addressed this may detriment economic resilience in future The Economic Resilience Index The ability of economies to handle shocks and to still prosper is critical in this era of polycrisis.
 
@@ -588,25 +588,25 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-fut
 **Unknown (2025). A new fiscal era in Germany: a chance for democracy and a future-fit economy?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-economy/
 - Excerpt (from the document's opening, not a curated summary): Much of the post-election commentary in Germany has focused on a dramatic shift in fiscal policy. This overshadowed the result of the election itself: the country’s political turn to the right with a doubling of votes for the Alternative für Deutschland (AfD) has received surprisingly little scrutiny. In Partners for a News Economy's newsletter, Henri Schneider and Zoe Elsner unpack these two developments, explain how they are intertwined, and what they could mean for Germany’s economy and democracy. For over fifteen years, Germany’s constitutional debt brake (Schuldenbremse) capped structural deficits at 0.35% of GDP – even stricter than EU fiscal rules.
 
 ## citizen-engagement-and-trust-in-building-long-term-action
 **Unknown (2025). Citizen engagement and trust in building long-term action.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/citizen-engagement-and-trust-in-building-long-term-action/
 - Excerpt (from the document's opening, not a curated summary): This is a guest article by Julia Jousilahti and Vera Djakonoff from think tank Demos Helsinki . Here they write about the session they hosted at ZOE Institute’s Intergenerational Fairness Town Hall event in Brussels. The aim of this session was to discuss the role of citizen engagement in building long-term governance and come up with concrete ideas for supporting a culture of long-term thinking within the EU during the new 5-year cycle, and as the new Commissioner for Intergenerational Fairness starts their work.
 
 ## economic-policy-is-crucial-in-the-fight-against-fascism-in-g
 **Unknown (2025). Economic policy is crucial in the fight against fascism in Germany.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/economic-policy-is-crucial-in-the-fight-against-fascism-in-germany/
 - Excerpt (from the document's opening, not a curated summary): This is a translation of an article originally published in German in Tagesspiegel . Friedrich Merz has entered office as German chancellor with the far-right AfD in first place in the polls. This is a political watershed which calls for strategic action – and economic policy responses – from the new federal government. Germany’s far-right Alternative für Deutschland (AfD) was long considered an East German protest phenomenon. But the party – which just days before Merz took office was officially classed as ‘extremist’ by the domestic intelligence agency – is currently experiencing levels of support far beyond that.
 
 ## economic-transformation-for-intergenerational-fairness
 **Unknown (2025). Economic transformation for intergenerational fairness.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/economic-transformation-for-intergenerational-fairness/
 - Excerpt (from the document's opening, not a curated summary): This is a guest article by Agata Meysner, President of Generation Climate Europe . In it she rounds-up the discussions on ‘Going Beyond GDP’ that took place at the Intergenerational Fairness Town Hall event in Brussels. The Intergenerational Town Hall session on ‘Going Beyond GDP’ brought together thought-leaders on economic transformation and future generations. Against the backdrop of the UN Summit for the Future and the creation of a new role of EU Commissioner for Intergenerational Fairness, the discussion focused on concrete opportunities and strategies to shift economic thinking beyond GDP and towards a more intergenerationally just and fair model.
 
@@ -618,25 +618,25 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## germany-s-extreme-right-profited-from-economic-decline
 **Unknown (2025). Germany's extreme right profited from economic decline.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/germanys-extreme-right-profited-from-economic-decline/
 - Excerpt (from the document's opening, not a curated summary): Germany's extreme right profited from economic decline Following the federal elections in Germany, our Managing Director Jakob Hafele wrote this article for The Big Issue reflecting on the results and lessons for other countries. Germany is the latest European country to shift to the right, following last weekend's elections. As predicted, the centre-right Christian Democrats won the most seats in the Bundestag with 28% of the vote. Friedrich Merz – who left politics after a power-struggle with Angela Merkel and reputedly made millions in the finance sector – will become Chancellor.
 
 ## helping-policymakers-mobilise-and-redirect-private-finance-f
 **Unknown (2025). Helping policymakers mobilise and redirect private finance for the green transition – new toolbox.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/policy-toolbox-green-finance-investment-barriers/
 - Excerpt (from the document's opening, not a curated summary): At ZOE Institute, we see the current geopolitical context as a crucial moment to rethink how public and private actors’ approach green finance. With the Clean Industrial Deal, the EU is laying out a business plan for energy-intensive industries and high-tech but low-carbon manufacturing. However, the challenge goes beyond just mobilizing capital. Other investment barriers like implementation bottlenecks, power imbalances, and short-termism must also be addressed.” – Jakob Hafele, Managing Director at the ZOE Institute Since ZOE Institute was founded, we have worked on the economics of the green and just transition. How can we finance the transition we need to shape future-fit economies?
 
 ## making-the-voice-of-youth-heard-on-beyond-gdp
 **Unknown (2025). Making the voice of youth heard on Beyond GDP.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/making-the-voice-of-youth-heard-on-beyond-gdp/
 - Excerpt (from the document's opening, not a curated summary): Across continents, young changemakers are joining forces to reshape how the world measures progress. Rachèle Chevallier, Research Assistant at ZOE, is one of them: she is part of the Youth Network on Beyond GDP, a global group of under-35s that is channelling youth perspectives into the UN’s High-Level Expert Group. In this interview, she looks back at promising first months and explains how she brings EU-level experience into the debate. Could you briefly introduce the Youth Network on Beyond GDP and its purpose? We’re an international group of young people who are interested in, or already working on, Beyond GDP and sustainable development.
 
 ## one-year-on-from-the-summit-of-the-future
 **Unknown (2025). One year on from the Summit of the Future.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/one-year-on-from-the-summit-of-the-future/
 - Excerpt (from the document's opening, not a curated summary): Why future generations thinking is still the answer Christiny Miller leads ZOE’s work on governance and policy design, focusing on long-term governance and intergenerational fairness. On the anniversary of the United Nations Summit of the Future, she wrote for Common Dreams about work to implement global commitments to ‘safeguard the future’ on the ground. On this day last year, I was at the United Nations Summit of the Future in New York where world leaders agreed a global Pact to “safeguard the future”. The Pact for the Future, adopted by the UN General Assembly, lists 56 actions governments have committed to.
 
@@ -654,43 +654,43 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## reimagining-models-through-co-creation-connecting-a-sustaina
 **Unknown (2025). Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/reimagining-models-through-co-creation-connecting-a-sustainable-and-inclusive-wellbeing-vision-to-reality/
 - Excerpt (from the document's opening, not a curated summary): Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality In an ever more complex world, we need tools that not only meet today’s challenges but also shape better futures. At ZOE Institute, together with our partners in the WISE Horizons project, we are exploring how co-creation can support the development of models that promote wellbeing, inclusion, and sustainability. In this blogpost, we share some of the insights and reflections that emerged from our most recent Modelling Lab . From the outset, the WISE Horizons project has aimed to imagine and support alternative scenarios for 2050 that break away from the ‘business as usual’ path.
 
 ## shaping-intergenerational-fairness
 **Unknown (2025). Shaping intergenerational fairness.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/shaping-intergenerational-fairness/
 - Excerpt (from the document's opening, not a curated summary): Who is responsible for the future? What should it look like, and who decides? How can we shape the future in a way that is fair for present and future generations? On 24 January we gathered an intergenerational, international, and interdisciplinary group of people in Brussels for a Town Hall event to delve into these questions. The event brought together some 80 participants and 20 speakers to discuss intergenerational fairness and what that means for the EU and its role in the world. This follows the appointment of the EU’s first Commissioner for Intergenerational Fairness , Glenn Micallef, as well as the UN Summit of the Future which took place this past September.
 
 ## simplification-spectacle-a-diversion-from-europe-s-complex-i
 **Unknown (2025). Simplification ‘spectacle': a diversion from Europe's complex investment challenges.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/simplification-spectacle-a-diversion-from-europes-complex-investment-challenges/
 - Excerpt (from the document's opening, not a curated summary): Simplification ‘spectacle': a diversion from Europe's complex investment challenges When it comes to the barriers the green transition faces, reporting rules and administrative friction are a fraction of the tip of the iceberg, argue Lukas Bertram and Christian van Ballegooy. This opinion piece was first published in Table.Media . The simplification push, to reduce so-called ‘regulatory burden’ and unlock private capital, is dominating – and dividing – Brussels. More than half of the European Commission’s new legislative initiatives in 2026 will be dedicated to rolling back existing regulations with the aim of saving 8.6 billion euro per year in costs for businesses.
 
 ## the-next-eu-budget-a-vehicle-for-sustainable-and-inclusive-w
 **Unknown (2025). The next EU Budget: a vehicle for sustainable and inclusive wellbeing?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/the-next-eu-budget-a-vehicle-for-wellbeing/
 - Excerpt (from the document's opening, not a curated summary): The process to agree the EU's next seven-year budget is underway. Here our colleagues Magalí Brosio and Audrey Dessoy blog about what we know so far about the proposals and their implications for sustainable and inclusive wellbeing. How the next EU Budget will be allocated is a crucial test of how policy priorities are translated into action, and ultimately into outcomes affecting the lives of people all over Europe. As a reminder, the European Union has a seven-year budget (known as the Multiannual Financial Framework or MFF, in EU-speak). The next budget will cover the years 2028 to 2034 and is being negotiated now. In July, the European Commission published its opening proposal .
 
 ## the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0
 **Unknown (2025). The Omnibus Package and why the EU needs a Policy Cycle 2.0.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/the-omnibus-package-and-why-the-eu-needs-a-policy-cycle-2-0/
 - Excerpt (from the document's opening, not a curated summary): In this article, Christiny Miller , Laura Danilaviciute and Rachèle Chevallier from our governance team examine the EU Omnibus proposals and the drive for simplification. Is the Commission moving towards faster but riskier ‘crisis-mode’ policymaking? they ask. The European Commission unveiled two new ‘Omnibus’ packages in February aimed at “ cutting red tape ” as part of its simplification priority. Omnibus I aims to simplify EU sustainability reporting rules by amending existing directives. Omnibus II proposes revisions to regulations around investment, including to simplify reporting requirements.
 
 ## unlocking-private-capital-for-germanys-heating-transition-1
 **Van Ballegooy, C., Müller, E. (2025). Country brief: Unlocking private capital for Germany’s heating transition.**
-- Added from website: 2026-12-10 | Full text: yes (25 pages)
+- Type: country brief | Added from website: 2026-12-10 | Full text: yes (25 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/07/Unlocking-private-capital-for-Germanys-heating-transition-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): Mobilising private capital for Germany’s heating transition is essential to achieving national and EU climate targets – while also strengthening energy security and economic resilience. Yet, current investment flows remain misaligned with these goals, slowing the replacement of fossil fuel-based heating systems with renewable alternatives. A range of persistent barriers continues to hinder private investment, particularly in heat pump deployment within the residential sector. These barriers go far beyond access to capital. They vary by technology and differ signiﬁcantly across stakeholder groups.
 
 ## deliverable-5-1-v1-1
 **Unknown (2026). Data harmonisation and collection for wellbeing and sustainability indicators.**
-- Added from website: 2026-12-10 | Full text: yes (55 pages)
+- Type: project deliverable | Added from website: 2026-12-10 | Full text: yes (55 pages)
 - Link: https://mergeproject.eu/wp-content/uploads/2026/04/Deliverable-5.1-v1.1.pdf
 - Listed on: https://zoe-institut.de/en/publication/data-harmonisation-and-collection-for-wellbeing-and-sustainability-indicators/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): 1 MEASURING WHAT MATTERS Policy pathways to sustainable and inclusive wellbeing Deliverable D5.1. Data harmonisation and collection for wellbeing and sustainability indicators Version 1.1 | Date 13.03.2026 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them. Funded by the European Union in the framework of the Horizon Europe Research and Innovation Programme under grant agreement Nº 101132524. Authors: Abdallah et al.
@@ -703,55 +703,55 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## future-fit-policy-watch-april-2026
 **Unknown (2026). Future-Fit Policy Watch – April 2026.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/future-fit-policy-watch-april-2026/
 - Excerpt (from the document's opening, not a curated summary): In this blog, our Senior EU Policy Advisor and in-house ‘policy-watcher’, Laura Rayner , gives her take on recent events in and around Brussels. This time she reflects on the oil and gas crisis triggered by the Iran war and the EU’s options to – albeit belatedly – improve its energy independence. What happened to the ‘Zeitenwende’? Europe is yet again paying a painful price for its fossil fuel dependence. Four years have passed since the Russian invasion of Ukraine made this strategic vulnerability abundantly clear. But it was decades in the making.
 
 ## future-fit-policy-watch-february-2026
 **Unknown (2026). Future-Fit Policy Watch – February 2026.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/future-fit-policy-watch-february-2026/
 - Excerpt (from the document's opening, not a curated summary): In this blog, our Senior EU Policy Advisor and in-house ‘policy-watcher’, Laura Rayner , gives her take on recent events in and around Brussels. This time she reflects on this month’s EU leaders’ retreat and calls from UN Secretary General António Guterres to go ‘beyond GDP’. Treading the line between open markets and protectionism European Commission President Ursula von der Leyen said in her keynote speech on the first anniversary of the Draghi report on the future of EU competitiveness: “We can move mountains when we have the ambition, the unity and the urgency .
 
 ## future-fit-policy-watch-july-2026
 **Unknown (2026). Future-Fit Policy Watch – July 2026.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/future-fit-policy-watch-july-2026/
 - Excerpt (from the document's opening, not a curated summary): In this blog, our Senior EU Policy Advisor and in-house ‘policy-watcher’, Laura Rayner , gives her take on recent events in and around Brussels. This time she looks at the EU’s deepening trade deficit with China, plus the recent World Inequality Lab ‘Plan for Equality & Prosperity Within Planetary Boundaries’. China on the agenda, implicitly at least Meetings of EU Heads of State increasing have China on the agenda, even if not explicitly mentioned. The elephant in the room is instead referred to as ‘geoeconomic imbalances’ or ‘derisking European supply chains’. June’s meeting was no exception with a discussion point on ‘global macroeconomic imbalances’.
 
 ## future-fit-policy-watch-may-2026
 **Unknown (2026). Future-Fit Policy Watch – May 2026.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/future-fit-policy-watch-may-2026/
 - Excerpt (from the document's opening, not a curated summary): In this blog, our Senior Policy Advisor and in-house ‘policy-watcher’, Laura Rayner , together with our Programme Lead: new economy goals, Magali Brosio , digest the new report by UN-appointed global experts, ‘Counting what counts’. It offers something potentially game-changing – the first global framework for moving beyond GDP requested by governments. A more holistic and forward‑looking compass for progress, Beyond GDP Highlighting the risks and inadequacies of using Gross Domestic Product (GDP) as the key measure of societal progress is core to ZOE Institute’s raison d’etre .
 
 ## global-experts-call-time-on-gdp
 **Unknown (2026). Global experts call time on GDP.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/global-experts-call-time-on-gdp/
 - Excerpt (from the document's opening, not a curated summary): UN-appointed experts have today called for new measures of societal progress and an end to the mono-focus on Gross Domestic Product. The group of 14 experts from around the globe notes that, “A narrow focus on economic output will keep delaying action on long-term risks and keep prioritizing short-term economic gains over the broader well-being of people and the planet. The cost will be borne by future generations, and by the planet itself.” The panel was appointed a year ago by the UN Secretary General.
 
 ## is-the-new-german-budget-future-fit
 **Unknown (2026). Is the new German budget future-fit?**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/is-the-new-german-budget-future-fit/
 - Excerpt (from the document's opening, not a curated summary): The German parliament is set to vote on the new 2027 federal budget. The proposal from the federal government sets out plans to spend 561 billion euros next year. But is this budget future-oriented? Our senior policy advisor, Sven-Christian Kindler , is an expert on budget policy, having spent 15 years in the German federal parliament focusing on this topic. In an interview with Saarländischer Rundfunk, he commented on the federal budget proposal: To me, this budget seems to have a very short-term focus and lacks a sound long-term economic strategy.
 
 ## made-for-each-other-how-the-industrial-decarbonisation-bank-
 **Unknown (2026). Made for each other: How the Industrial Decarbonisation Bank can complement the ETS.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/how-the-industrial-decarbonisation-bank-can-complement-the-ets/
 - Excerpt (from the document's opening, not a curated summary): Made for each other: How the Industrial Decarbonisation Bank can complement the ETS In this article, Jannis Schneider , Willem Dil and Lukas Bertram from our economics of a green and just transition team examine the proposed new EU Industrial Decarbonisation Bank. With information about its design still sketchy, they look at how making it complementary to the Emissions Trading System can give it a reliable funding base. High energy costs and global competitiveness pressures are being cited by carbon intensive industries and some EU Member States to make the case for weakening the EU’s flagship decarbonisation policy, the Emissions Trading System (ETS).
 
 ## making-made-in-eu-work-for-workers
 **Unknown (2026). Making 'Made in EU' work for workers.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/making-made-in-eu-work-for-workers/
 - Excerpt (from the document's opening, not a curated summary): Making 'Made in EU' work for workers 'Made in Europe' local-sourcing requirements on specific products could help the EU minimise future job losses and tackle regional decline. Ahead of the Industrial Accelerator Act due later this month, research by ZOE Institute has identified 84 priority products and technologies for which EU preference criteria would have most socio-economic benefits. These include batteries, semiconductors, electronic components, and heat pumps. The researchers conclude that 'Made in EU' obligations can contribute to long-term prosperity but only when used selectively. Blanket onshoring risks raising consumer prices and stifling innovation.
 
 ## measuring-the-right-things-reveals-a-stronger-europe
 **Unknown (2026). Measuring the right things reveals a stronger Europe.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/measuring-the-right-things-reveals-a-stronger-europe/
 - Excerpt (from the document's opening, not a curated summary): The common perception is that Europe is falling behind the US. However, a broader view of well-being reveals a different picture. In this opinion article for Social Europe , Magalí Brosio and Enrico Giovannini argue for Europe to use metrics that capture, and guide policies towards, the kind of competitiveness it seeks to build. Key insights GDP hides Europe’s gains: Once income is adjusted for life expectancy and inequality, the EU overtook the US by 2022, the Joint Research Centre finds.
 
@@ -777,13 +777,13 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## willkommen-to-sven-christian-kindler
 **Unknown (2026). Willkommen to Sven-Christian Kindler!**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/willkommen-to-sven-christian-kindler/
 - Excerpt (from the document's opening, not a curated summary): We are warmly welcoming Sven-Christian Kindler to our team! Sven joins us after 15 years in the German Bundestag. Sven was a member of the German Federal Parliament (Bundestag) from 2009 to 2025. As the spokesperson on budgetary policy for the German Green Party, he was responsible for federal budget expenditures and financing. He successfully implemented a ban on bonuses and dividends within the electricity and gas price cap, and negotiated the reform of the debt brake. It was his initiative to enshrine ‘climate neutrality by 2045’ in the German constitution. As Senior Policy Advisor, Sven will lead ZOE Institute’s work on German economic policy.
 
 ## wise-horizons-lead-rutger-hoekstra-awarded-national-champion
 **Unknown (2026). WISE Horizon’s lead Rutger Hoekstra awarded National Champion of the Frontiers Planet Prize.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: news post | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/news/wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-frontiers-planet-prize/
 - Excerpt (from the document's opening, not a curated summary): Rutger Hoekstra, WISE Horizons lead and one of ZOE Institute's Senior Fellows, has been named the Dutch National Champion for the Frontiers Planet Prize. The article Beyond GDP: a review and conceptual framework for measuring sustainable and inclusive wellbeing , published in The Lancet Planetary Health by Annegeke Jansen, Ranran Wang, Paul Behrens and Rutger Hoekstra was the basis for awarding the National Champion for the Netherlands. The paper builds on research conducted within WISE Horizons , a project which ZOE Institute is proudly part of.
 
@@ -808,14 +808,14 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## agreed-definition-of-prevention-fgc-slide-deck
 **Unknown (n.d.). A tool for future-oriented bugdeting.**
-- Added from website: 2026-12-10 | Full text: yes (9 pages)
+- Type: slide deck | Added from website: 2026-12-10 | Full text: yes (9 pages)
 - Link: https://futuregenerations.wales/cym/wp-content/uploads/2026/10/Agreed-Definition-of-Prevention-FGC-Slide-Deck.pdf
 - Listed on: https://zoe-institut.de/en/publication/future-generations-preventative-budget-mapping-tool/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): An agreed definition of prevention Prevention www.futuregenerations.wales Multiple definitions of prevention exist, for example: FGC/ WG WHO PHS Local Government Association US NH Library of medicine Institute for Health and Work (Canada) Primordial Primary Secondary Tertiary Acute risk factor reduction on a population through a focus on environmental and social conditions. Building resilience – creating the conditions so problems do not arise in the future. reducing the incidence of disease. aimed at a susceptible population/ individual to prevent a disease from occurring Preventing disease or injury before it occurs. Altering unhealthy behaviours.
 
 ## an-offer-you-cant-refuse-enhancing-personal-productivity-thr
 **Unknown (n.d.). An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/an-offer-you-cant-refuse-enhancing-personal-productivity-through-efficiency-consumption/
 - Excerpt (from the document's opening, not a curated summary): An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’ An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’ Worldwide, economic growth is a prominent political goal, despite its severe conflicts with ecological sustainability. Contributing to the debate on economic ‘growth imperatives’, this article explores the thesis that both firms and consumers frequently acquire goods that increase their efficiency (productivity). For firms, efficiency is accepted as a main investment motive, but for consumers it is usually framed as convenience, ease, or comfort.
 
@@ -833,32 +833,32 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## briefing-tensions-eu-funds
 **Unknown (n.d.). Briefing: A single rulebook for EU funds?**
-- Added from website: 2026-12-10 | Full text: yes (15 pages)
+- Type: briefing | Added from website: 2026-12-10 | Full text: yes (15 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/02/Briefing_Tensions-EU-funds.pdf
 - Excerpt (from the document's introduction, not a curated summary): The purpose of this briefing is to explore the tensions and trade-offs surrounding proposals for a reformed funding architecture in the 2028-34 Multiannual Financial Framework (MFF). In the context of a reformed funding architecture, we pay particular attention to the absorption challenge of EU funds, examined from multiple perspectives: the complex structure of funds and regulations, the timing associated with them, capacity constraints, and differences in fund management. Additionally, we address the issue of (cohesion) funds not being utilised effectively, posing a distributional challenge.
 
 ## by-disaster-or-by-design
 **Unknown (n.d.). By Disaster or by Design? (this policy brief).**
-- Added from website: 2026-12-10 | Full text: yes (25 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (25 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/By-disaster-or-by-design.pdf
 - Excerpt (from the document's own summary, not a curated summary): In recent years, the EU has been facing continuous and simultaneous crises that affect different policy areas in a complex and interconnected way—this can be called the polycrisis. Examples of this are the COV- ID-19 pandemic and the Russian war on Ukraine, where both events had compounding effects on supply chains, inflation, and climate policies. However, these crises have shown that emergencies requiring fast action can clash with practices of effective governance.
 
 ## consistency-and-stability-analysis-of-models-of-a-monetary-g
 **Unknown (n.d.). Consistency and stability analysis of models of a monetary growth imperative.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/
 - Excerpt (from the document's opening, not a curated summary): Consistency and stability analysis of models of a monetary growth imperative Consistency and stability analysis of models of a monetary growth imperative Is fostering economic growth ‘only’ a question of political will or ‘unavoidable’ to maintain economic stability? It is disputed whether such a ‘growth imperative’ is located within the current monetary system, creating conflicts with sustainability. To examine the claim that compound interest compels economies to grow, we present five post-Keynesian models and show how to perform a stability analysis in the parameter space.
 
 ## d2-2-legal-mapping-layout
 **Unknown (n.d.). SWINS: Legal Mapping.**
-- Added from website: 2026-12-10 | Full text: yes (138 pages)
+- Type: project deliverable | Added from website: 2026-12-10 | Full text: yes (138 pages)
 - Link: https://www.swins.eu/wp-content/uploads/2026/07/D2.2-Legal-Mapping_layout.pdf
 - Listed on: https://zoe-institut.de/en/publication/swins-legal-mapping/ (document hosted by a partner website)
 - Excerpt (from the document's own summary, not a curated summary): Deliverable 2.2 (D 2.2), in line with the objectives of SWINS and its commitment to advancing a modern social policy, seeks to map the various strands of European Union (EU) law relevant to social services within the scope of Work Package (WP) 2. WP2 focuses on developing an advanced theoretical and analytical framework on the relationship between a rights-based social investment approach to social services and the transition towards sustainable well-being. The legal mapping is grounded on desk-based legal research, and aims to assessing the extent to which EU regulatory frameworks, broadly conceived of, either facilitate or hamper the provision of social services at the national level.
 
 ## decoupling-debunked
 **Unknown (n.d.). ZOE Institute published report "Decoupling Debunked" (here.).**
-- Added from website: 2026-12-10 | Full text: yes (80 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (80 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Decoupling-Debunked.pdf
 - Excerpt (from the document's own summary, not a curated summary): Is it possible to enjoy both economic growth and environmental sustainability? This question is a matter of fierce political debate between green growth and post-growth advocates. Over the past decade, green growth clearly dominated policy-making with policy agendas at the United Nations, European Union, and in numerous countries building on the assumption that decoupling environmental pressures from gross domestic product (GDP) could allow future economic growth without end. Considering what is at stake, a careful assessment to determine whether the scientific foundations behind this “decoupling hypothesis” are robust or not is needed.
 
@@ -870,26 +870,26 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## demand-side-solutions-executive-summary
 **Unknown (n.d.). Demand-side solutions to address energy shortages (Executive Summary (Englisch)).**
-- Added from website: 2026-12-10 | Full text: yes (4 pages)
+- Type: executive summary | Added from website: 2026-12-10 | Full text: yes (4 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Executive-Summary.pdf
 - Excerpt (from the document's own summary, not a curated summary): This policy paper highlights the potential of demand-side policies to ensure energy security in the European transport and housing sectors. Our policy design framework set out here provides guidance on how these policies should be designed to be effective and socially balanced. In addition, we propose a multi-level governance approach to coordinate EU and Member State actions taken to reduce energy demand. In doing so, public policy can cushion oil and gas price increases and mitigate social impacts in light of a looming energy shortage in Europe. The uncertainty about Russian energy supply is further aggravating a dramatic rise in record-high energy prices.
 
 ## demand-side-solutions-zusammenfassung
 **Unknown (n.d.). Demand-side solutions to address energy shortages (Executive Summary (German)).**
-- Added from website: 2026-12-10 | Full text: yes (5 pages)
+- Type: executive summary | Added from website: 2026-12-10 | Full text: yes (5 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Demand_side_solutions_Zusammenfassung.pdf
 - Excerpt (from the document's own summary, not a curated summary): In diesem Papier wird das Potenzial nachfrageseitiger Politikmaßnahmen zur Gewährleistung der europäischen Energiesicherheit in den Sektoren Wohnen und Mobilität erläutert. Unser hier dargelegter Politik-Gestaltungsrahmen zeigt, wie diese Maßnahmen gestaltet werden sollten, um wirksam und sozial ausgewogen zu sein. Wir schlagen zusätzlich einen Multi-Level-Governance- Ansatz zur Koordinierung von Maßnahmen der EU und ihrer Mitgliedstaaten vor, die auf eine Verringerung der Energienachfrage abzielen. Auf diese Weise kann die Politik den Anstieg der Öl- und Gaspreise abfedern und die sozialen Auswirkungen der drohenden Energieknappheit in Europa abmildern.
 
 ## designing-the-european-competitiveness-fund-for-lasting-impa
 **Unknown (n.d.). Designing the European Competitiveness Fund for lasting impact.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://eu.boell.org/en/european-competitiveness-fund-lasting-impact
 - Listed on: https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): The EU's European Competitiveness Fund (ECF), with a combined budget of €409 billion, will be the defining framework for EU industrial policy across the 2028–2034 MFF period. It consolidates 14 existing programmes into a single structure, covering research and innovation, clean transition, digital leadership, and resilience and security. The stakes are high. But is the current design fit for purpose? A new paper from the ZOE Institute warns that the ECF risks embedding a flawed vision of competitiveness: one focused on near-term cost reduction rather than on building leadership in the sectors and technologies around which future global markets will be organised.
 
 ## discussion-paper-final-2023-eu-wellbeing-economy-coalition
 **Unknown (n.d.). Our vision for a wellbeing economy in the EU: A discussion paper by the EU Wellbeing Economy Coalition.**
-- Added from website: 2026-12-10 | Full text: yes (62 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (62 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Discussion-Paper-FINAL-2023-EU-Wellbeing-Economy-Coalition.pdf
 - Excerpt (from the document's introduction, not a curated summary): “The wellbeing economy we want is focused on meeting the fundamental needs and rights of all, providing a safe and just space in which everyone can thrive, within planetary boundaries. It delivers purpose, dignity and fairness in a participatory way. For the EU Wellbeing Economy Coalition, a wellbeing economy is an economic system that is no longer structurally dependent on economic growth.
 
@@ -901,19 +901,19 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## economic-resilience-index-briefing-final
 **Unknown (n.d.). The Economic Resilience Index (Read the media briefing).**
-- Added from website: 2026-12-10 | Full text: yes (4 pages)
+- Type: media brief | Added from website: 2026-12-10 | Full text: yes (4 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_briefing_FINAL.pdf
 - Excerpt (from the document's opening, not a curated summary): Visit us at www.zoe-institute.eu Media briefing – February 14, 2023 Economic Resilience Index: assessing the ability of EU economies to thrive in times of change Why this Index? The ability of economies to handle shocks and to still prosper is critical in this era of polycrisis. As Europe seeks to transition to a green economy within planetary boundaries, countries will need to be able to stay on course and meet environmental and social objectives regardless of crises that may come along. ‘Economic resilience’ has become an important goal, with UN, the OECD, and the EU all calling for more resilient economies.
 
 ## economic-resilience-index-final-1
 **Unknown (n.d.). The Economic Resilience Index.**
-- Added from website: 2026-12-10 | Full text: yes (41 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (41 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_Final-1.pdf
 - Excerpt (from the document's own summary, not a curated summary): The dramatic impact of compounding crises on societies and economies has magnified the importance of economic resilience. Governments across the world have channelled immense amounts of resources to mitigate the devasting consequences of present crises. At the same time, re-constructing the status-quo will not be enough to make societies and economies resilient to looming, larger crises, not least the accelerating climate and ecological crises. To build economic resilience, policymakers need to be able to measure it. The European Commission is currently using the resilience dashboards as one of their prominent compasses to build resil - i ence.
 
 ## economic-resilience-index-press-release-final
 **Unknown (n.d.). The Economic Resilience Index (Read the press release).**
-- Added from website: 2026-12-10 | Full text: yes (2 pages)
+- Type: press release | Added from website: 2026-12-10 | Full text: yes (2 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/Economic_Resilience_Index_press_release_FINAL.pdf
 - Excerpt (from the document's opening, not a curated summary): Visit us at www.zoe-institute.eu Press release – February 14, 2023 BIG DIFFERENCES IN HOW EU ECONOMIES CAN HANDLE CRISES • New ‘Economic Resilience Index’ reveals EU economies differ greatly in their capacities to absorb, recover from, and adapt to shocks • Scandinavian countries most likely to prosper despite crisis conditions • Italy among least able to overcome crises • Countries already hit hardest by crises generally least prepared for future challenges -- The full results and a summary for media are available at: https://zoe-institut.de/en/publication/economic-resilience-index/ -- Brussels, February 14 – Holistic analysis of the future-preparedness of economies to prosper when faced ...
 
@@ -931,19 +931,19 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## executive-summary-eng
 **Unknown (n.d.). Defining resilience in economic policymaking (Executive Summary (English)).**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: executive summary | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-eng.pdf
 - Excerpt (from the document's own summary, not a curated summary): In recent years, the notion of economic resilience has gained considerable momentum in both academia and policymaking. Compounding crises such as the COVID-19 pandemic and the war in Ukraine have placed economic resilience at the core of the EU’s recovery strategy, making resilience a central landmark for economic policy. However, the concept of resilience originated outside of economics. Initially, the term emerged in ecological sciences and has since spread to other fields such as engineering, psychology, and economics. During this transition, the definition of resilience underwent several alterations.
 
 ## executive-summary-ger
 **Unknown (n.d.). Defining resilience in economic policymaking (Executive Summary (German)).**
-- Added from website: 2026-12-10 | Full text: yes (2 pages)
+- Type: executive summary | Added from website: 2026-12-10 | Full text: yes (2 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Executive-Summary-ger.pdf
 - Excerpt (from the document's own summary, not a curated summary): In den vergangenen Jahren hat der Begriff der ökonomischen Resilienz sowohl in der Wissenschaft als auch in der Politik erheblich an Bedeutung gewonnen. Krisen wie die COVID-19-Pandemie, die anhaltende ökologische Krise und der Krieg in der Ukraine haben die wirtschaftliche Resilienz in den Mittelpunkt der EU-Strategie gerückt und Resilienz zu einem zentralen Wegweiser der Wirtschaftspolitik gemacht. Jedoch hat das Konzept der Resilienz hat seinen Ursprung außerhalb der Wirtschaftswissenschaften.
 
 ## factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energi
 **Unknown (n.d.). Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende.**
-- Added from website: 2026-12-10 | Full text: yes (10 pages)
+- Type: factsheet | Added from website: 2026-12-10 | Full text: yes (10 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/05/Factsheet-Fachkraftemangel-fur-die-Warmewende-Fachrat-Energieunabhangigkeit.pdf
 - Excerpt (from the document's opening, not a curated summary): Der aktuelle Einbruch der Baubranche und das neue Fachkräfteeinwanderungsgesetz bieten genau jetzt Ansatzpunkte, um Fachkräfte zu mobilisieren. Wir empfehlen, dass die Bundesregierung Maßnahmen für die folgenden Hebel vorlegt, um die Fachkräftelücke bis 2026 zu schließen. MAßNAHMEN ZUR SCHLIEßUNG DER FACHKRÄFTELÜCKE Anwerbung von Fachkräften aus dem Ausland + 23.500 Fachkräfte Verdopplung des Frauenanteils + 7.700 Fachkräfte Halbierung der Abwanderung in die Industrie + 27.000 Fachkräfte Mobilisierung von freiwerdenden Fachkräften aus der einbrechenden Bauwirtschaft + 37.200 Fachkräfte „2026 werden uns 95 Tausend Fachkräfte für die Wärmewende fehlen.
 
@@ -961,20 +961,20 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## industrie-mit-zukunft-policy-brief
 **Unknown (n.d.). Industry with a future (Policy Brief (German)).**
-- Added from website: 2026-12-10 | Full text: yes (3 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (3 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2026/10/Industrie-mit-Zukunft-Policy-Brief.pdf
 - Excerpt (from the document's opening, not a curated summary): Nachlassende Wettbewerbsfähigkeit, geopolitische und wirtschaftliche Spannungen, demografische Veränderungen und schwaches Produktivitätswachstum setzen etablierte Geschäfts modelle unter Druck. Produktions kapazitäten und Arbeitsplätze gehen bereits verloren. Zugleich verändern Künstliche Intelligenz, Automatisierung und klimaneutrale Technologien Märkte, Produktionsprozesse und industrielle Wert schöpfungsketten . Warum es einen Kompass für die gesamte Industrielandschaft braucht Industrien unterscheiden sich deutlich in ihren Potenzialen und Herausforderungen. Gleichzeitig sind sie über Lieferketten, Infrastruktur, Arbeitskräfte und technologische Fähigkeiten miteinander verbunden.
 
 ## industriepolitik-neu-denken-warum-gute-arbeitsplatze-im-zent
 **Unknown (n.d.). Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://www.boell.de/de/2024/12/10/industriepolitik-neu-denken
 - Listed on: https://zoe-institut.de/publication/industriepolitik-neu-denken-warum-gute-arbeitsplaetze-im-zentrum-stehen-sollten/ (document hosted by a partner website)
 - No summary yet. Opening text: # Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten Source: https://www.boell.de/de/2024/12/10/industriepolitik-neu-denken Stellenabbau und Fachkräftemangel zugleich führen zu der Frage: Wie schaffen wir zukunftssichere Jobs? Das Policy Paper zeigt, dass dies unter anderem mit einem neuen Fokus und klaren Kriterien in der Industriepolitik funktionieren kann. Produktdetails Veröffentlichungsdatum Dezember 2024 Herausgegeben von Heinrich-Böll-Stiftung Seitenzahl 40 Li...
 
 ## inequality-dynamics-unmet-aspirations-and-social-protest
 **Unknown (n.d.). Inequality dynamics, (unmet) aspirations and social protest.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/inequality-dynamics-unmet-aspirations-and-social-protest-2/
 - Excerpt (from the document's opening, not a curated summary): Inequality dynamics, (unmet) aspirations and social protest Inequality dynamics, (unmet) aspirations and social protest A long-standing literature in the social sciences has discussed the occurrence and absence of social protest for decades and centuries. While it is understood that major social protest and revolutions will most often take us by surprise (Kuran 1993), even in the aftermath of events, explanations are not always straightforward. Most often, protest is supposed to be linked to economic and/or social inequalities.
 
@@ -992,13 +992,13 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## intergenerational-fairness-in-lithuania-policy-brief
 **Unknown (n.d.). Intergenerational Fairness in Lithuania.**
-- Added from website: 2026-12-10 | Full text: yes (16 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (16 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2026/09/Intergenerational-Fairness-in-Lithuania-policy-brief.pdf
 - Excerpt (from the document's own summary, not a curated summary): Europe is in a period of profound economic, demographic and geopolitical change. Decisions taken today on public spending, housing, climate transition, economic policy, and social policy will shape opportunities and wellbeing for decades to come. Policymaking for the long term can ensure that the costs and beneﬁts of these decisions are shared fairly between generations. With its Presidency of the Council of the European Union (EU) in the ﬁrst half of 2027, Lithuania has a unique opportunity to embed long-term governance into its own and European decision-making.
 
 ## intergenerational-fairness-strategy-briefing
 **Unknown (n.d.). Intergenerational Fairness in the EU: a path forward.**
-- Added from website: 2026-12-10 | Full text: yes (13 pages)
+- Type: briefing | Added from website: 2026-12-10 | Full text: yes (13 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/03/Intergenerational-Fairness-Strategy_briefing.pdf
 - Excerpt (from the document's introduction, not a curated summary): A new college of European Commissioners took up office in December 2024 under the stewardship of President Ursula von der Leyen in her second term as Commission President. For the first time, the college includes a commissioner with the role of ensuring intergenerational fairness. Malta’s Glenn Micallef was appointed European Commissioner for Intergenerational Fairness, Youth, Culture and Sport. The creation of this role is a positive first step – now it is time to ensure it can deliver its full potential.
 
@@ -1028,26 +1028,26 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## perspektiven-einer-wirtschaft-ohne-wachstum
 **Unknown (n.d.). Perspektiven einer Wirtschaft ohne Wachstum.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/publication/perspektiven-einer-wirtschaft-ohne-wachstum/
 - Excerpt (from the document's opening, not a curated summary): Perspektiven einer Wirtschaft ohne Wachstum Perspektiven einer Wirtschaft ohne Wachstum Adaption des kanadischen Modells LowGrow an die deutsche Volkswirtschaft Der zentrale Stellenwert, den Wirtschaftswachstum in den Wirtschaftswissenschaften, aber auch in Medien, Politik und der Öffentlichkeit einnimmt, wird angesichts der massiven Überschreitung ökologischer Grenzen sowie des schwindenden Zusammenhangs von Wirtschaftswachstum und Lebensqualität zunehmend infrage gestellt. Hinzu kommt, dass in vielen frühindustrialisierten Ländern, so auch in Deutschland, die Wachstumsraten des Bruttoinlandsproduktes seit Jahrzehnten rückläufig sind.
 
 ## policy-brief-rethinking-public-policy-through-an-intersectio
 **Unknown (n.d.). Rethinking public policy through an intersectional lens.**
-- Added from website: 2026-12-10 | Full text: yes (7 pages)
+- Type: policy brief | Added from website: 2026-12-10 | Full text: yes (7 pages)
 - Link: https://mapsresearch.eu/cms/wp-content/uploads/2026/03/Policy_Brief_Rethinking_Public_Policy_Through_an_Intersectional_Lens_MAPS-1.pdf
 - Listed on: https://zoe-institut.de/en/publication/rethinking-public-policy-through-an-intersectional-lens/ (document hosted by a partner website)
 - Excerpt (from the document's introduction, not a curated summary): Intersectional justice is a framework to guide EU policymaking toward fairness and equity. The European Commission’s inclusion of intersectionality as a “crosscutting principle” in its 2020-2025 Gender Equality Strategy was an important step forward, continued in new initiatives. For example, the Anti-Racism Strategy 2026- 2030 mentions developing guidelines for intersectional approaches in research and innovation. Still, EU policies sometimes lack deep engagement with intersectionality (Debusscher and Maes 2025).
 
 ## policy-toolbox-helping-policymakers-mobilise-and-redirect-pr
 **Unknown (n.d.). Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: toolkit | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/policy-toolbox-mobilise-private-finance-green-transition/
 - Excerpt (from the document's opening, not a curated summary): Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition The EU requires a systemic approach to overcome green investment barriers How can we mobilise and redirect green finance at the scale necessary to drive meaningful change? And how should policy help overcome non-financial investment barriers? Private finance plays a crucial role in achieving Europe's climate targets and clean manufacturing goals. Yet, mobilising and redirecting investment for the green transition is not just a question of access to capital and financial regulation.
 
 ## recovery-watch-systemic-transformation-pp
 **Unknown (n.d.). Systemic transformation or status quo? (In this policy study).**
-- Added from website: 2026-12-10 | Full text: yes (56 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (56 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/RECOVERY-WATCH-Systemic-Transformation-PP.pdf
 - Excerpt (from the document's own summary, not a curated summary): 8 SYSTEMIC TRANSFORMATION OR STATUS QUO? Europe, and the world, is facing ever-increasing crises with impacts across multiple areas of society at the same time. To recover from one and prepare to avoid or absorb the effects of the next, it is necessary to create policies that address not only the short-term consequences, but also the structural issues that make us vulnerable to shocks. Europe must create policies to address these root causes to enact a systemic transformation. Substantial investment — trillions of US dollars per year globally1 — is needed to make this happen.
 
@@ -1065,7 +1065,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## sicherheitsorientierte-energiepolitik-bericht-fachrat
 **Unknown (n.d.). Sicherheitsorientierte Energiepolitik.**
-- Added from website: 2026-12-10 | Full text: yes (127 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (127 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2024/01/Sicherheitsorientierte-Energiepolitik-Bericht-Fachrat.pdf
 - Excerpt (from the document's own summary, not a curated summary): für Entscheidungsträger:innen 8 Zusammenfassung für Entscheidungsträger:innen Ermöglichungsbedingungen schaffen, … → Die R eduktion der Abhängigkeit von Erdgas um bis zu 78 % wird erreicht, indem strukturelle und ökonomische Rahmenbedingungen verändert und Feedbackmechanismen zwischen Politik, Wirtschaft und Gesellschaft gestärkt werden. Wir präsentieren zehn Politikempfehlungen, die eine ökonomisch effiziente als auch sozial effektive Investitionsdynamik im Spannungsfeld zwischen kurzfristiger Bezahlbarkeit, langfristiger Wettbewerbsfähigkeit und sozialer Akzeptanz ermöglichen.
 
@@ -1083,19 +1083,19 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## the-competitiveness-coordination-tool
 **Unknown (n.d.). The Competitiveness Coordination Tool (This paper outlines what the Competitiveness Coordination Tool could look).**
-- Added from website: 2026-12-10 | Full text: yes (22 pages)
+- Type: toolkit | Added from website: 2026-12-10 | Full text: yes (22 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/12/The-competitiveness-coordination-tool.pdf
 - Excerpt (from the document's introduction, not a curated summary): Across the European Union (EU), an increasing number of countries are adopting national industrial policies to respond to the dual challenges of competitiveness and the green transition. Germany’s subsidy spree to attract chip manufacturing, France’s green innovation plans and Sweden’s low-carbon manufacturing hubs are just a few examples. However, the lack of EU-level coordination of these national initiatives can lead to inefficiencies and have negative cross-border effects, creating growing challenges at EU level from the fragmentation and duplication of industrial policies.
 
 ## the-contested-concept-of-growth-imperatives-technology-and-t
 **Unknown (n.d.). The contested concept of growth imperatives: Technology and the fear of stagnation.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/the-contested-concept-of-growth-imperatives-technology-and-the-fear-of-stagnation/
 - Excerpt (from the document's opening, not a curated summary): The contested concept of growth imperatives: Technology and the fear of stagnation The contested concept of growth imperatives: Technology and the fear of stagnation Economic growth has become a prominent political goal worldwide, despite its severe conflicts with ecological sustainability. Are ‘growth policies’ only a question of political or individual will, or do ‘growth imperatives’ exist that make them ‘inescapable’? We structure the debate along two dimensions: (a) degree of coerciveness between free will and coercion, and (b) types of agents affected.
 
 ## the-history-of-caring-for-future-generations
 **Unknown (n.d.). The history of caring for Future Generations.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://zoe-institut.de/en/publication/history-caring-future-generations/
 - Excerpt (from the document's opening, not a curated summary): The history of caring for Future Generations – a timeline The history of caring for Future Generations This timeline plots the history of the movement to care for future generations, since ancient times to the present day. Based on research on the key events, milestones and developments of the movement to protect future generations, we identify how this historic movement has unfolded in distinct ‘waves’. We also project into the future the next steps to take the protection of future generations to the next level.
 
@@ -1113,7 +1113,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## tilting-the-scale
 **Unknown (n.d.). Tilting the Scale.**
-- Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: web page | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://wisehorizons.world/tilting-the-scale/
 - Listed on: https://zoe-institut.de/en/publication/tilting-the-scale/ (document hosted by a partner website)
 - Excerpt (from the document's opening, not a curated summary): Back to list Tilting the Scale A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing 29 February 2024 Theoretical Framework This theoretical framework develops a theory of institutional change conceptualising how narratives influence the policies, governance, and technical infrastructure (i.e. the metrics, accounts, and macroeconomic models) that shape our societies. Our authors apply this theory of institutional change to examine both the enduring dominance of the economic growth narrative in public policy and the reasons behind the limited success of new narratives.
@@ -1132,13 +1132,13 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## voeoe-dp4-richters-siemoneit-joneses-social-imperative
 **Unknown (n.d.). How imperative are the Joneses?**
-- Added from website: 2026-12-10 | Full text: yes (13 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (13 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/voeoe-dp4-richters-siemoneit-joneses-social-imperative.pdf
 - Excerpt (from the document's own summary, not a curated summary): Worldwide, economic growth is a prominent goal, despite its severe conﬂicts with ecological sustainability. Are ‘growth policies’ only a question of political or individual will, or do ‘growth imperatives’ exist that make them ‘inescapable’? And why do people consume ever more, even in ‘rich’ countries? These questions are of political relevance, discussed since long – and essentially contested, especially along the dimensions free will vs. social coercion, and ‘socio-cultural’ inﬂuences vs. ‘economic’ reasons. We carefully derive deﬁnitions of the key terms ‘social coercion’ and ‘growth imperative’, referring to the concept of methodological individualism.
 
 ## workshop-slides-website
 **Unknown (n.d.). Fiscal Policy for a Thriving Europe.**
-- Added from website: 2026-12-10 | Full text: yes (15 pages)
+- Type: slide deck | Added from website: 2026-12-10 | Full text: yes (15 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/Workshop_slides_website.pdf
 - Excerpt (from the document's opening, not a curated summary): sal Support or resistance from highlevel politicians or influential groups Decision-making process that is needed to implement changes Reflects if proposal needs additional structures for surveillance, ect and if responsibilities or even competencies are shifted How impactful the proposal is Is public funding tied to green and/or social purposes Is public funding tied to investments Scores 1 –5 1 = barely mentioned in media and public debate 5 = heavily discussed Scores 1 –5 1 = low support 5 = big support Scores 1 –5 1 = treaty change 5 = no consensus needed at EU level Scores 1 –5 1 = shift in competencies 5 = structures already in place Scores 1 –5 1 = No additional fiscal capacity 5 = ...
 
@@ -1150,60 +1150,60 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## zoe-dp-barth-wider-wachstumszwang
 **Unknown (n.d.). Wider den Wachstumszwang.**
-- Added from website: 2026-12-10 | Full text: yes (7 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (7 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-barth-wider-wachstumszwang.pdf
 - Excerpt (from the document's own summary, not a curated summary): Die Bewertung von wirtschaftlichem Wachstum im Rahmen einer nachhaltigen Wirtschaft ist im Netzwerk Nachhaltige Ökonomie umstritten. Die Autoren des vorliegenden Beitrages gehen davon aus, dass ein ökonomischer Wachstumszwang existiert, der vor allem durch die Substitution von Arbeit durch Maschinen und Ressourcenverbrauch entsteht („technologische Arbeitslosigkeit“). Die höheren Einkommen jener, die von dieser Substitution proﬁtieren, können als ökonomische Renten interpretiert werden. Renten als leistungslose Einkommen untergraben die der Marktwirtschaft zugrundeliegende Gerechtigkeitsnorm, die als Leistungsprinzip bezeichnet wird.
 
 ## zoe-dp-richters-siemoneit-wachstumszwang
 **Unknown (n.d.). Wachstumszwang – eine Übersicht.**
-- Added from website: 2026-12-10 | Full text: yes (7 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (7 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp-richters-siemoneit-wachstumszwang.pdf
 - Excerpt (from the document's own summary, not a curated summary): Wachstumszwang (englisch growth imperative) ist ein Begriﬀ aus der Wirtschaftstheorie. Damit werden Mechanismen bezeichnet, die es für Privathaushalte, Unternehmen oder einen Staat zwingend notwendig machen, ökonomisch zu wachsen, um unerwünschte Wirkungen zu vermeiden. Ein Wachstumszwang würde erklären, warum Wirtschaftswachstum derart essentiell ist, dass ihm ökologische, aber auch gewisse soziale Ziele politisch untergeordnet und Grenzen des Wachstums bzw. planetare Grenzen überschritten werden. Dies führt zu politischen Forderungen nach der Überwindung dieser Sachzwänge.
 
 ## zoe-dp-siemoneit-efficiency-consumption
 **Unknown (n.d.). An offer you can’t refuse.**
-- Added from website: 2026-12-10 | Full text: yes (14 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (14 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp-siemoneit-efficiency-consumption.pdf
 - Excerpt (from the document's own summary, not a curated summary): Worldwide, economic growth is a prominent political goal, despite its severe conﬂicts with ecological sustainability. Contributing to the debate on economic ‘growth imperatives’, this article explores the thesis that ﬁrms and consumers both frequently acquire goods that increase their eﬃciency (productivity). For ﬁrms, eﬃciency is accepted as a main investment motive, but for consumers it is usually framed as convenience, ease, or comfort. Via social diﬀusion processes consumption goods that can save time and costs are transformed from a welcome expansion of possibilities into a social imperative whose noncompliance over time also has economic drawbacks.
 
 ## zoe-dp10-hafele-le-lannou-rochowicz-kuhls-grabner-radkowitsc
 **Unknown (n.d.). Securing future-fit jobs in the green transformation.**
-- Added from website: 2026-12-10 | Full text: yes (37 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (37 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp10-Hafele-Le-Lannou-Rochowicz-Kuhls-Grabner-Radkowitsch-industrial-policy.pdf
 - Excerpt (from the document's own summary, not a curated summary): Achieving compatibility between economies and planetary boundaries poses a momentous challenge. It requires a fundamental restructuring of current industrial systems, with a dual focus on the creation and protection of green technologies and firms, as well as the redirection of workers and technologies from ecologically harmful activities to support sustainable production patterns. This paper acknowledges that during the process of green industrial restructuring, certain non-future fit sectors will inevitably decline due to regulatory requirements or reduced competitiveness.
 
 ## zoe-dp6-graebner-hafele-core-periphery
 **Unknown (n.d.). The Emergence of Core-Periphery Structures in the European Union: a Complexity Perspective (Discussion Paper).**
-- Added from website: 2026-12-10 | Full text: yes (19 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (19 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/zoe-dp6-graebner-hafele-core-periphery.pdf
 - Excerpt (from the document's own summary, not a curated summary): This paper investigates the emergence of polarisation patterns in the EU during the last 60 years from a structuralist and complexity economics perspective. Based on the results, feasible opportunities for EU policy-making, which aim to counteract a tendency of polarization, are delineated. The study comprises of a historical analysis of the politico-economic events during this time and a complementary quantitative analysis of the European trade network. The results suggest that trade in the Eurozone is unequal at the expense of the peripheries and follows a pattern of “unequal technological exchange”.
 
 ## zoe-dp9-hafele-kuhls-carbon-pricing
 **Unknown (n.d.). Trade-off or tension: Can carbon be priced without risking economic competitiveness?**
-- Added from website: 2026-12-10 | Full text: yes (22 pages)
+- Type: discussion paper | Added from website: 2026-12-10 | Full text: yes (22 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/zoe-dp9-hafele-kuhls-carbon-pricing.pdf
 - Excerpt (from the document's own summary, not a curated summary): While reducing industrial greenhouse gas (GHG) emissions is undoubtedly necessary to avoid an ecological disaster, political support for environmental regulation depends largely on its eﬀectiveness and expected side-eﬀects. A potential fallout often associated with environmental policies is a decline in economic competitiveness. Therefore, it is vital to understand whether there is a trade-oﬀ, implying that climate mitigation policies necessarily lead to competitiveness losses, or if a suitable policy design can achieve climate change mitigation without risking signiﬁcant losses in competitiveness.
 
 ## zoe-executive-summary-towards-europe
 **Unknown (n.d.). Executive summary: A compass towards 2030.**
-- Added from website: 2026-12-10 | Full text: yes (18 pages)
+- Type: executive summary | Added from website: 2026-12-10 | Full text: yes (18 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Executive_Summary_Towards-Europe.pdf
 - Excerpt (from the document's introduction, not a curated summary): The time is ripe in Europe to progress towards a wellbeing economy and bring forth a selected list of indicators to shift Europe’s priorities beyond GDP. With the COVID-19 crisis, the political focus in Europe is on the need to build back better for a resilient economy and on securing the health of citizens. In the State of the Union speech 2021 “Strengthening the soul of the Union”1, the focus is on delivering and showing to EU citizens the positive impact of the EU on their daily life.
 
 ## zoe-fiscal-reform-webinar-ppt-221103
 **Unknown (n.d.). New Fiscal Rules for the EU.**
-- Added from website: 2026-12-10 | Full text: yes (26 pages)
+- Type: slide deck | Added from website: 2026-12-10 | Full text: yes (26 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Fiscal_Reform_Webinar_ppt_221103.pdf
 - Excerpt (from the document's opening, not a curated summary): gh? Rethinking EU economic governance Integrate climate risks in debt sustainability analysis Binding requirements and targets for the quality of public finances at national level (Brachet and Suttor-Sorrel 2022) Centralised fiscal capacity at EU level Conclusion • debt target and debt adjustment speed determine the impact of an expenditure rule • deductible investments and cap determine the impact of a golden rule • reform of the EU economic governance framework that goes beyond the revision of existing fiscal rules A consensus about reform of fiscal rules is a necessary but not sufficient condition for achieving the green and just transition References 1 European Commission (2022).
 
 ## zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-202
 **Unknown (n.d.). A compass towards 2030 (presentation slides).**
-- Added from website: 2026-12-10 | Full text: yes (28 pages)
+- Type: slide deck | Added from website: 2026-12-10 | Full text: yes (28 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/10/ZOE_Towards-a-beyond-GDP-dashboard_EESC_hearing_November_2021-FINAL.pdf
 - Excerpt (from the document's introduction, not a curated summary): to a beyond GDP dashboard, inspired by the Doughnut Economics Framework EESC Hearing, 3 November 2021 Jonathan Barth Managing director at ZOE-Institute for Future-fit Economies , institute for 4 e future-fit / economies Climate change is happening now 44 © Christoph Hardt/Future Ima imago images institute for future-fit economies The beyond GDP mission: shaping a regenerative, resilient wellbeing economy N e Z wy ¥ Resilience Wellbeing A compass towards a regenerative, _ resilient wellbeing economy? State of play: Current dashboards not suited to address these needs Seen ee nen | gl ale [2] ||: -|%|.
 
 ## zoe-wwf-report-210121
 **Unknown (n.d.). Building a Resilient Economy.**
-- Added from website: 2026-12-10 | Full text: yes (120 pages)
+- Type: report | Added from website: 2026-12-10 | Full text: yes (120 pages)
 - Link: https://zoe-institut.de/wp-content/uploads/2023/09/ZOE_WWF-Report_210121.pdf
 - Excerpt (from the document's own summary, not a curated summary): Building a resilient economy Content ↑ Executive Summary In 2020, the world’s governments acted at an impressive scale and speed to mobilise resources in response to COVID-19. By April, they had collectively assigned US $ 9 trillion to buffer against the economic impacts of the pandemic. In the UK alone, € 176.7 billion were made available as an immediate fiscal response. As these eye-watering sums illustrate (and those associated with the banking crash in 2008 reinforce), dealing with a crisis is very costly, in economic terms as well as regarding social impacts.
