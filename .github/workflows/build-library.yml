@@ -10,9 +10,10 @@ on:
     paths:
       - "documents/**"
       - "catalog.yaml"
-      - "summaries.yaml"
+      - "summaries*.yaml"
       - "library.yaml"
       - "skill-template/**"
+      - "use-cases/**"
       - "build/**"
   # "Run workflow" button in the Actions tab
   workflow_dispatch: {}
@@ -61,7 +62,7 @@ jobs:
           git config user.name "library-bot"
           git config user.email "library-bot@users.noreply.github.com"
           git add library; git add documents || true
-          for f in sources-state.json summaries.yaml MANUAL_UPLOADS_NEEDED.md; do
+          for f in sources-state.json summaries.yaml MANUAL_UPLOADS_NEEDED.md CATALOG_GAPS.md; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then
