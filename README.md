@@ -22,7 +22,7 @@ This repository is a library of documents that Claude can consult. When the skil
 
 **Tip:** to write catalog entries quickly, give Claude the PDF and ask: "Draft a catalog.yaml entry for this document, following this format:" and paste an existing entry.
 
-**Scanned PDFs** contain images of text, not text. Run them through OCR first (for example in Adobe Acrobat: "Recognize text"), or add a catalog entry with a good summary.
+**Scanned PDFs** contain images of text, not text. The build runs text recognition (OCR, in the languages set by `ocr_languages`) on them automatically. If a document still comes out empty, add a catalog entry with a good summary.
 
 **Removing or changing a document:** delete or replace the file in `documents/` and update `catalog.yaml`. The library is rebuilt from scratch each time.
 
@@ -39,7 +39,8 @@ Tuning (see the comments in `library.yaml`):
 - `follow`: only open links whose address contains this, so it doesn't wander into menus and team pages.
 - `include`: only keep PDFs whose address contains this (for example `"/wp-content/uploads/"`).
 - `pages`: save matching web pages as text (news posts, blog entries).
-- `partner_documents: true`: when a publication page links its document on another website ("Download here" → a partner's page or PDF), fetch it from there too. A PDF is taken directly; from a partner's web page, the PDF it offers is taken, or otherwise the page's text.
+- `partner_documents: true`: when a publication page has no PDF of its own but links its document on another website ("Download here" → a partner's page or PDF), fetch it from there. A PDF is taken directly; from a partner's web page, the PDF it offers is taken, or otherwise the page's text. (`always`: also for pages that do have their own PDF.)
+- `partner_skip` (applies to all sources): partner links never to fetch, such as `doi.org` (journal publishers block automated downloads, and their articles may not be republished). The publication page is kept instead, and these links never appear on the manual-upload list.
 - `pages_if_no_pdf`: save a matching page as text only when no document could be found for it, so the publication is still in the library with its summary.
 - `exclude`: never follow addresses containing this.
 

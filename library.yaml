@@ -30,7 +30,7 @@ sources:
     max_depth: 1                          # look one click beyond the list
     follow: ["/en/publication/"]          # ...but only into publication pages
     include: ["/wp-content/uploads/"]     # keep PDFs hosted on the ZOE site
-    partner_documents: true               # also fetch documents these pages link on partner websites
+    partner_documents: true               # fetch the document from a partner website when the page has no PDF of its own
     pages_if_no_pdf: ["/en/publication/"] # if no document can be fetched at all, keep the summary page
   # German publications
   - url: https://zoe-institut.de/publikationen/
@@ -46,7 +46,12 @@ sources:
     pages: ["/en/news/"]
     include: ["/wp-content/uploads/"]
 
-# Other options per source: exclude: ["..."] never follows matching addresses;
+# Partner links never to fetch. doi.org leads to journal publishers, which block automated
+# downloads and whose articles may not be republished; the publication page is kept instead.
+partner_skip: ["doi.org", "hdr.undp.org"]
+
+# Other options per source: partner_documents: always also fetches partner documents for pages
+# that have their own PDF. exclude: ["..."] never follows matching addresses;
 # max_pages (default 300) caps pages visited per run; recheck_known_pages: true
 # revisits pages already checked in earlier runs (normally only new ones are opened).
 
@@ -54,6 +59,9 @@ sources:
 #        original on the website. Smaller repository, and the PDF files aren't re-hosted.
 # true:  also store the PDF files themselves in the repository.
 keep_website_pdfs: false
+
+# Languages for text recognition of scanned PDFs (Tesseract codes, joined with +).
+ocr_languages: "eng+deu"
 
 # Seconds to wait between requests to the website, to be polite.
 request_delay_seconds: 1.5
