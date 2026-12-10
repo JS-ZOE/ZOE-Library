@@ -35,7 +35,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install
-        run: pip install -r build/requirements.txt
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-deu poppler-utils >/dev/null
+          pip install -r build/requirements.txt
 
       - name: Check websites for new documents
         if: github.event_name != 'push'
