@@ -71,6 +71,23 @@ Authors and year are also picked up automatically from "Please cite as ..." line
 
 GitHub pauses scheduled runs in public repositories after 60 days without any activity. If that happens, you'll get an email; re-enable the workflow in the **Actions** tab.
 
+## Pre-scripted use cases
+
+Besides answering "what does the library say about X?", the skill follows the scripted tasks in the `use-cases` folder whenever a request matches one:
+
+| Use case | Ask for example | You get |
+|---|---|---|
+| Position check | "What is ZOE's position on the EU fiscal rules?" | where ZOE stands now, a dated timeline of how the position developed, core arguments, tensions |
+| Draft check | "Check my draft against the ZOE library" + the text | a claim-by-claim table (supported / partly / contradicted / not covered), fixes, citations to add |
+| Briefing note | "Write a one-page briefing on industrial policy for a meeting with the ministry" | key messages, findings, recommendations and gaps, all with references |
+| Reading list | "What should I read on beyond-GDP indicators?" | about ten documents in reading order, why each, which pages; the two to read in an hour |
+| What's new | "What has been added since 1 November?" / "What did ZOE publish in 2025?" | additions grouped by theme, with highlights |
+| Source finder | "Where does ZOE say that ...?" + a claim or figure | the document and page, or a clear "not found" / "found, but different" |
+
+Each case is a short text file you can edit in the browser. To add your own, follow `use-cases/_HOW-TO.md`. The skill picks up new and changed cases on its next run, so nobody needs to download it again. People can ask "what can the ZOE library skill do?" to see the list.
+
+The build also fills in a document **type** (news post, policy brief, report, ...) where it can tell from the title, file name or address, so that "what's new" and other filters can group documents.
+
 ## Sharing the skill
 
 After the first build, go to **Releases** (right-hand side of the repository page) → **Latest version of the skill**, and download the `.zip` file (the `.skill` file next to it is identical). Share that release link with others. Each person downloads it and uploads it in Claude under **Customize → Skills** (the + button, then "Upload a skill"). Code execution must be turned on in their Claude settings, as for any skill.
@@ -94,6 +111,8 @@ Everything in a public repository can be downloaded by anyone. This applies to d
 | `library.yaml` | Name, topics, settings | You (once) |
 | `library/` | Extracted texts and catalog that Claude reads | Built automatically, don't edit |
 | `skill-template/` | The skill's instructions and search scripts | Only to change how Claude reports |
+| `use-cases/` | Pre-scripted tasks (briefing note, draft check, ...) | You, whenever you like |
+| `CATALOG_GAPS.md` | Documents whose catalogue entry is missing or weak | Built automatically |
 | `build/` | The build script | Rarely |
 | `.github/workflows/` | Runs the build on every change | Rarely |
 
