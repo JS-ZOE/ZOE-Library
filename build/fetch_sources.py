@@ -132,7 +132,8 @@ def doc_title(link_text, parent_title, depth):
     link_text = (link_text or "").strip()
     if depth == 0 or not parent_title:
         return link_text or None
-    if link_text.lower() in GENERIC_LINK or link_text == parent_title:
+    if link_text.lower() in GENERIC_LINK or link_text == parent_title or \
+            re.search(r"download|herunterladen|read the full|full report|click here", link_text, re.I):
         return parent_title
     return f"{parent_title} ({link_text})"
 

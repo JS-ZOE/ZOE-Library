@@ -49,12 +49,15 @@ def main():
         if (ROOT / "catalog.yaml").exists() else []
     described = {d.get("file") for d in catalog if d and d.get("summary")}
     done = yaml.safe_load(OUT.read_text(encoding="utf-8")) or {} if OUT.exists() else {}
+    covered = set(done)
+    for f in ROOT.glob("summaries-*.yaml"):          # batch files written in chat
+        covered |= set((yaml.safe_load(f.read_text(encoding="utf-8")) or {}).keys())
     state = json.loads((ROOT / "sources-state.json").read_text(encoding="utf-8")) \
         if (ROOT / "sources-state.json").exists() else {}
     links = {v.get("file"): u for u, v in state.items() if v.get("file")}
 
     todo = [p for p in sorted(DOCS.rglob("*")) if p.is_file() and p.suffix.lower() in SUPPORTED
-            and p.name not in described and p.name not in done]
+            and p.name not in described and p.name not in covered]
     print(f"{len(todo)} documents need a summary; drafting up to {MAX_PER_RUN} with {model}.")
     for path in todo[:MAX_PER_RUN]:
         text = "\n".join(extract(path))[:MAX_CHARS]

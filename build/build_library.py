@@ -117,6 +117,87 @@ def extract(path):
     return [clean(text)]
 
 
+# ---------- automatic excerpts and citation details (no API needed) ----------
+
+SUMMARY_HEADINGS = (r"executive summary|summary|abstract|key messages|key findings|key takeaways|in brief|"
+                    r"zusammenfassung|kurzfassung|das wichtigste in k(?:ü|ue)rze|kernaussagen|auf einen blick|"
+                    r"management summary|introduction|einleitung")
+HEADING_RE = re.compile(r"(?:^|\n)\s*(?:\d+\.?\s*)?(" + SUMMARY_HEADINGS + r")\s*:?\s*(?:\n|(?=[A-ZÄÖÜ]))", re.I)
+MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|januar|februar|märz|mai|juni|juli|okt|dez)[a-zä]*\.?"
+
+
+def sentence_cut(text, n=700):
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    end = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    return (cut[:end + 1] if end > n * 0.5 else cut.rsplit(" ", 1)[0] + " ...").strip()
+
+
+def proseish(chunk):
+    words = re.findall(r"[A-Za-zÄÖÜäöüß]+", chunk)
+    if len(words) < 40:
+        return False
+    lower = sum(1 for w in words if w[0].islower())
+    return lower / len(words) > 0.55 and chunk.count(".") >= 2 and "....." not in chunk
+
+
+def auto_excerpt(pages, is_web):
+    """(label, excerpt) from the document's own summary section, or its first real paragraph."""
+    text = "\n".join(pages)
+    if is_web:   # drop our '# title' and 'Source:' lines and the repeated title/date at the top
+        text = re.sub(r"\A#[^\n]*\n+Source:[^\n]*\n+", "", text)
+        flat = re.sub(r"\s+", " ", text).strip()
+        d = re.search(r"\b\d{1,2}\.\d{1,2}\.(?:19|20)\d\d\b", flat[:400])
+        if d:
+            before, after = flat[:d.start()].strip(), flat[d.end():].strip()
+            if before and after.startswith(before):
+                after = after[len(before):].strip()
+            text = after
+    head = "\n".join(pages[:15]) if not is_web else text
+    for m in HEADING_RE.finditer(head):
+        follow = head[m.end():m.end() + 1500]
+        if re.search(r"\.{4,}|…{2,}", follow[:300]) or len(re.findall(r"\s\d{1,3}\s*\n", follow[:400])) >= 3:
+            continue     # a table of contents, not the section itself
+        if proseish(follow[:900]):
+            kind = m.group(1).lower()
+            label = "introduction" if kind in ("introduction", "einleitung") else "summary"
+            return label, sentence_cut(follow)
+    # no summary heading: first stretch that reads like running prose
+    flat = re.sub(r"\s+", " ", text)
+    for start in range(0, min(len(flat), 20000), 300):
+        if proseish(flat[start:start + 900]):
+            dot = flat.find(". ", start)
+            begin = dot + 2 if 0 <= dot - start < 250 and start else start
+            return "text", sentence_cut(flat[begin:])
+    return None, None
+
+
+def auto_citation(pages, is_web):
+    """Authors and year from 'Please cite as ...' lines, publication dates, or a web page's date."""
+    first = re.sub(r"\s+", " ", " ".join(pages[:4]))[:12000]
+    out = {}
+    m = re.search(r"(?:please cite (?:this (?:paper|report|publication|study) )?as|suggested citation|"
+                  r"bitte zitieren (?:als|wie folgt)|zitiervorschlag)\s*:?\s*(.{3,250}?)\(((?:19|20)\d\d)\)",
+                  first, re.I)
+    if m:
+        authors = m.group(1).strip(" ,;:")
+        if 2 < len(authors) < 200 and not re.search(r"https?://", authors):
+            out["authors"] = [authors]      # one string, kept as written in the document
+        out["year"] = int(m.group(2))
+    if "year" not in out:
+        m = re.search(r"(?:published|veröffentlicht|publication date|erschienen)\s*:?\s*(?:\d{1,2}\.?\s*)?(?:"
+                      + MONTHS + r"\s*)?((?:19|20)\d\d)", first, re.I)
+        if not m and is_web:
+            m = re.search(r"\b\d{1,2}\.\d{1,2}\.((?:19|20)\d\d)\b", first[:1500])
+        if m:
+            out["year"] = int(m.group(1))
+    if out.get("year") and not (1990 <= out["year"] <= dt.date.today().year + 1):
+        out.pop("year")
+    return out
+
+
 def pdf_title(path):
     if path.suffix.lower() in (".md", ".txt"):
         for line in path.read_text(encoding="utf-8", errors="replace").splitlines()[:20]:
@@ -131,6 +212,18 @@ def pdf_title(path):
         return str(t).strip() if t and len(str(t).strip()) > 3 else None
     except Exception:
         return None
+
+
+LINK_WORDS = re.compile(r"download|herunterladen|read the full|full report|click here|zum bericht|pdf", re.I)
+
+
+def clean_title(title):
+    """Drop link text like '(Download the publication (German))' that came from a 'Download' button."""
+    t = one_line(title)
+    m = re.search(r"\s*\(((?:[^()]|\([^()]*\))*)\)\s*$", t)
+    if m and LINK_WORDS.search(m.group(1)) and m.start() > 0:
+        t = t[:m.start()].strip()
+    return t
 
 
 def as_list(v):
@@ -190,7 +283,13 @@ def main():
         entries.append(item)
 
     # metadata from the website fetcher and from automatic summaries fills the gaps
-    drafted = load_yaml("summaries.yaml", {})
+    drafted = {}
+    for f in sorted(ROOT.glob("summaries*.yaml")):     # summaries.yaml plus batch files written in chat
+        data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        if isinstance(data, dict):
+            for k, v in data.items():
+                if isinstance(v, dict):
+                    drafted.setdefault(k, {}).update({kk: vv for kk, vv in v.items() if vv not in (None, "", [])})
     state_path = ROOT / "sources-state.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     web = {v["file"]: dict(v, link=u) for u, v in state.items() if v.get("file")}
@@ -245,14 +344,25 @@ def main():
         pages = extract(path)
         chars = sum(len(p) for p in pages)
         e["_pages"] = len(pages)
+        e["_webpage"] = path.suffix.lower() == ".md" and "web" in path.relative_to(DOCS).parts \
+            and not re.search(r"^=== page \d+ ===$", path.read_text(encoding="utf-8", errors="replace"), re.M)
         if chars < 100 * max(1, len(pages)):
+            e["_low_text"] = True
             warnings.append(f"'{path.name}': almost no text (a scanned PDF?). Text recognition is tried on the "
                             "next website check; if it stays empty, add a summary in catalog.yaml.")
         if chars == 0:
             continue
         e["_opening"] = one_line(" ".join(pages))[:500]
+        is_web = path.suffix.lower() == ".md" and "web" in path.relative_to(DOCS).parts
+        if not e.get("summary"):
+            label, excerpt = auto_excerpt(pages, is_web)
+            if excerpt:
+                e["_excerpt"], e["_excerpt_label"] = excerpt, label
+        if not e.get("authors") or not e.get("year"):
+            for k, v in auto_citation(pages, is_web).items():
+                e.setdefault(k, v) if e.get(k) else e.__setitem__(k, v)
         header = {
-            "id": e["id"], "title": one_line(e.get("title")),
+            "id": e["id"], "title": clean_title(e.get("title")),
             "authors": "; ".join(as_list(e.get("authors"))), "year": one_line(e.get("year")),
             "source_file": path.name, "pages": len(pages),
         }
@@ -262,13 +372,19 @@ def main():
         e["_has_text"] = True
         full_texts += 1
 
-    missing = sum(1 for e in entries if not e.get("summary"))
+    missing = sum(1 for e in entries if not e.get("summary") and not e.get("_excerpt"))
+    excerpted = sum(1 for e in entries if not e.get("summary") and e.get("_excerpt"))
+    if excerpted:
+        print(f"{excerpted} documents without a summary are described by an excerpt from their own text.")
     if missing:
-        warnings.append(f"{missing} documents have no summary yet. They are fully searchable; a summary "
-                        "(in catalog.yaml, or drafted automatically with an API key) helps Claude judge relevance.")
+        warnings.append(f"{missing} documents have neither a summary nor a usable excerpt. They are still "
+                        "fully searchable; a summary in catalog.yaml helps Claude judge relevance.")
 
     built = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     write_index(config, entries, built)
+    gaps = write_gaps(config, entries, built, repo)
+    if gaps:
+        print(f"{gaps} documents have missing or weak catalogue information: see CATALOG_GAPS.md")
     (LIB / "BUILD_INFO.json").write_text(json.dumps(
         {"built": built, "documents": len(entries), "full_texts": full_texts}, indent=2), encoding="utf-8")
 
@@ -277,6 +393,73 @@ def main():
     print(f"Built {len(entries)} documents ({full_texts} with full text) -> library/ and dist/{skill_name}.skill")
     for w in warnings:
         print(f"WARNING: {w}")
+
+
+def catalogue_gaps(e):
+    """What is missing or weak in a document's catalogue entry, and how urgent it is (0 = most)."""
+    if not e.get("_path"):
+        return [], 9                       # catalog-only entries are written by hand
+    missing, prio = [], 5
+    if not e.get("_has_text") or e.get("_low_text"):
+        missing.append("readable text (scanned or empty; describe it from its web page)")
+        prio = 0
+    if not e.get("summary"):
+        kind = e.get("_excerpt_label")
+        if kind == "summary":
+            missing.append("summary (an excerpt from its own summary is shown meanwhile)")
+            prio = min(prio, 3)
+        elif kind == "introduction":
+            missing.append("summary (only an excerpt from its introduction is shown)")
+            prio = min(prio, 2)
+        else:
+            missing.append("summary (only its opening text is shown)")
+            prio = min(prio, 1)
+    if not e.get("year"):
+        missing.append("year")
+        prio = min(prio, 4)
+    if not as_list(e.get("authors")) and not e.get("_webpage"):
+        missing.append("authors (or issuing organisation)")
+        prio = min(prio, 4)
+    if not e.get("type"):
+        missing.append("type")
+    return missing, prio
+
+
+def write_gaps(config, entries, built, repo):
+    rows = []
+    for e in entries:
+        missing, prio = catalogue_gaps(e)
+        if missing and prio < 5:
+            rows.append({"id": e["id"], "file": e.get("file"), "priority": prio, "missing": missing,
+                         "title": clean_title(e.get("title")), "authors": as_list(e.get("authors")),
+                         "year": e.get("year"), "type": e.get("type"), "language": e.get("language"),
+                         "link": e.get("link"), "listed_on": e.get("listed_on"),
+                         "has_text": bool(e.get("_has_text"))})
+    rows.sort(key=lambda r: (r["priority"], r["id"]))
+    (LIB / "CATALOG_GAPS.json").write_text(json.dumps({"built": built, "documents": rows}, indent=1,
+                                                      ensure_ascii=False), encoding="utf-8")
+    name = config.get("library_name") or "the library"
+    labels = {0: "No readable text", 1: "No summary; only opening text shown",
+              2: "No summary; introduction excerpt shown", 3: "No summary; own-summary excerpt shown",
+              4: "Summary fine; author or year missing"}
+    out = [f"# Catalogue gaps in {name}", "",
+           f"Updated {built}. {len(rows)} documents have missing or weak catalogue information.", "",
+           "## Filling the next batch", "",
+           "In a Claude chat where the library skill is added (code execution on), say:", "",
+           f"> Fill the next catalogue batch for the {name}.", "",
+           "Claude reads the next documents on this list and gives you a file named "
+           "`summaries-batch-....yaml`. Upload it to the top level of this repository "
+           "(**Add file → Upload files**). The library rebuilds, and those documents drop off this list.",
+           "Entries you write yourself in `catalog.yaml` always take precedence.", "",
+           f"Without the skill, say instead: *Clone {repo or 'this repository'} and follow the catalogue-batch "
+           "instructions in skill-template/SKILL.md.tmpl.*", ""]
+    for p in sorted({r["priority"] for r in rows}):
+        group = [r for r in rows if r["priority"] == p]
+        out += [f"## {labels[p]} ({len(group)})", "", "| Document | Missing |", "|---|---|"]
+        out += [f"| {r['title'] or r['id']} (`{r['file']}`) | {'; '.join(r['missing'])} |" for r in group]
+        out.append("")
+    (ROOT / "CATALOG_GAPS.md").write_text("\n".join(out), encoding="utf-8")
+    return len(rows)
 
 
 def write_index(config, entries, built):
@@ -288,7 +471,7 @@ def write_index(config, entries, built):
         authors = "; ".join(as_list(e.get("authors"))) or "Unknown"
         year = one_line(e.get("year")) or "n.d."
         out.append(f"## {e['id']}")
-        title = one_line(e.get("title")) or e["id"]
+        title = clean_title(e.get("title")) or e["id"]
         out.append(f"**{authors} ({year}). {title}{'' if title[-1:] in '.?!' else '.'}**")
         meta = []
         for key, label in (("type", "Type"), ("language", "Language"), ("publication", "Published in"),
@@ -307,8 +490,12 @@ def write_index(config, entries, built):
         if as_list(e.get("keywords")):
             out.append(f"- Keywords: {', '.join(as_list(e.get('keywords')))}")
         if e.get("summary"):
-            label = "Summary (drafted automatically)" if e.get("_auto_summary") else "Summary"
+            label = "Summary (written by Claude from the document)" if e.get("_auto_summary") else "Summary"
             out.append(f"- {label}: {one_line(e['summary'])}")
+        elif e.get("_excerpt"):
+            where = {"summary": "the document's own summary", "introduction": "the document's introduction",
+                     "text": "the document's opening"}[e["_excerpt_label"]]
+            out.append(f"- Excerpt (from {where}, not a curated summary): {e['_excerpt']}")
         elif e.get("_opening"):
             out.append(f"- No summary yet. Opening text: {e['_opening']}...")
         if e.get("notes"):
@@ -325,10 +512,10 @@ def build_skill(config, skill_name, repo, branch, n_docs):
 
     description = (
         f"Checks the library \"{library_name}\" ({n_docs} documents on {topics}) for documents relevant to the "
-        "current conversation, and reports which ones speak to it, with key passages and page references, a synthesis, "
-        "and gaps. Use whenever the conversation touches these topics, the user asks what the library, our documents or "
-        "the sources say about something, wants evidence or literature from the library, or is drafting or arguing "
-        "something the library might support or contradict, even without naming the library."
+        "current conversation: which ones speak to it, key passages with page references, a synthesis, and gaps. "
+        "Use whenever the conversation touches these topics, the user asks what the library, our documents or the "
+        "sources say, wants evidence from the library, or drafts or argues something it might support or contradict, "
+        "even without naming the library. Also use it to fill the library's catalogue (\"catalogue batch\")."
     )
     description = description.replace("<", "(").replace(">", ")")
     if len(description) > 1024:
@@ -352,6 +539,8 @@ def build_skill(config, skill_name, repo, branch, n_docs):
     snap.mkdir()
     shutil.copy(LIB / "INDEX.md", snap / "INDEX.md")
     shutil.copy(LIB / "BUILD_INFO.json", snap / "BUILD_INFO.json")
+    if (LIB / "CATALOG_GAPS.json").exists():
+        shutil.copy(LIB / "CATALOG_GAPS.json", snap / "CATALOG_GAPS.json")
     if config.get("bundle_fulltext", True):
         shutil.copytree(LIB / "texts", snap / "texts")
     else:
