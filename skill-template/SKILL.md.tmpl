@@ -19,6 +19,14 @@ python3 scripts/get_library.py
 
 This prints `LIBRARY_DIR=...`; use that path for everything below. It fetches the latest version from the library's GitHub repository (only the extracted texts, not the original files) and falls back to the snapshot bundled with the skill if GitHub can't be reached. If it reports `LIVE_FETCH_FAILED`, carry on with the snapshot and add one line at the end of your answer saying the check used the snapshot from the build date, since newer documents may exist. Use `--refresh` only if the user says the library was just updated.
 
+## 1b. Check for a pre-scripted use case
+
+Read `LIBRARY_DIR/use-cases/INDEX.md` if it exists. It lists tasks the library's curator has scripted, such as a briefing note, a draft check or a reading list, with the requests each one is meant for. If the user's request matches one, or they name one, read that file and follow its steps and output format instead of the default report in step 5. The general rules in this skill still apply inside a use case: read before claiming, never invent, keep quotations short, and mark anything from outside the library. If the request fits no use case, carry on below.
+
+When someone asks what the skill can do, list the use cases from the index in a line each, alongside the general library check and catalogue batches.
+
+Besides `search_library.py`, use cases can use `scripts/list_documents.py LIBRARY_DIR` to list and filter documents by date added (`--added-since`), publication year (`--year-from`, `--year-to`), `--type`, `--language` or `--keyword`, sorted by `--sort added|year|title`.
+
 ## 2. Work out what the topic actually is
 
 Read the conversation, not just the last message. The topic is the underlying question or claim the user is working on, and may be broader or narrower than their literal words. Write yourself a short search brief:
