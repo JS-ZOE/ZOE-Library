@@ -1,7 +1,7 @@
 ---
 id: "economic-policy-is-crucial-in-the-fight-against-fascism-in-g"
 title: "Economic policy is crucial in the fight against fascism in Germany"
-authors: ""
+authors: "Schneider, Henri; Hafele, Jakob"
 year: "2025"
 source_file: "economic-policy-is-crucial-in-the-fight-against-fascism-in-germany.md"
 pages: "1"

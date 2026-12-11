@@ -1,7 +1,7 @@
 ---
 id: "dr-christoph-gran-at-directorate-general-for-research-and-in"
 title: "Dr Christoph Gran at Directorate-General for Research and Innovation"
-authors: ""
+authors: "Gran, Christoph"
 year: "2019"
 source_file: "dr-christoph-gran-at-directorate-general-for-research-and-innovation.md"
 pages: "1"

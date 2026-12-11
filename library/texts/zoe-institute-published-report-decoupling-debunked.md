@@ -1,7 +1,7 @@
 ---
 id: "zoe-institute-published-report-decoupling-debunked"
 title: "ZOE Institute published report 'Decoupling Debunked'"
-authors: ""
+authors: "Barth, Jonathan"
 year: "2019"
 source_file: "zoe-institute-published-report-decoupling-debunked.md"
 pages: "1"

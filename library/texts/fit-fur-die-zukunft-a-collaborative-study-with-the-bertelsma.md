@@ -1,7 +1,7 @@
 ---
 id: "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsma"
 title: "'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation"
-authors: ""
+authors: "Hafele, Jakob"
 year: "2022"
 source_file: "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundat.md"
 pages: "1"

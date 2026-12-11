@@ -1,7 +1,7 @@
 ---
 id: "understandable-monthly-heating-information-as-a-key-to-reduc"
 title: "Understandable monthly heating information as a key to reducing consumption"
-authors: ""
+authors: "Parnow, Hanna"
 year: "2021"
 source_file: "understandable-monthly-heating-information-as-a-key-to-reducing-consum.md"
 pages: "1"

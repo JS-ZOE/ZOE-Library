@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 13:57 UTC",
+ "built": "2026-12-11 14:02 UTC",
  "documents": [
   {
    "id": "the-contested-concept-of-growth-imperatives",
@@ -41,7 +41,10 @@
    "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
    "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
    "title": "Consistency and stability analysis of models of a monetary growth imperative",
-   "authors": [],
+   "authors": [
+    "Richters, Oliver",
+    "Siemoneit, Andreas"
+   ],
    "year": 2017,
    "type": "journal article",
    "language": "en",
@@ -69,7 +72,9 @@
    "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
    "title": "Designing the European Competitiveness Fund for lasting impact",
    "authors": [
-    "ZOE Institute for Future-fit Economies"
+    "Bertram, Lukas",
+    "Schneider, Jannis",
+    "Dil, Willem"
    ],
    "year": 2026,
    "type": "policy paper",
@@ -1052,7 +1057,9 @@
    "id": "dr-christoph-gran-at-directorate-general-for-research-and-in",
    "file": "dr-christoph-gran-at-directorate-general-for-research-and-innovation.md",
    "title": "Dr Christoph Gran at Directorate-General for Research and Innovation",
-   "authors": [],
+   "authors": [
+    "Gran, Christoph"
+   ],
    "year": 2019,
    "type": "news post",
    "language": "en",
@@ -1139,7 +1146,10 @@
    "id": "economic-policy-is-crucial-in-the-fight-against-fascism-in-g",
    "file": "economic-policy-is-crucial-in-the-fight-against-fascism-in-germany.md",
    "title": "Economic policy is crucial in the fight against fascism in Germany",
-   "authors": [],
+   "authors": [
+    "Schneider, Henri",
+    "Hafele, Jakob"
+   ],
    "year": 2025,
    "type": "news post",
    "language": "en",
@@ -1622,7 +1632,10 @@
    "id": "first-meeting-of-the-energy-independence-council-for-a-long-",
    "file": "first-meeting-of-the-energy-independence-council-for-a-long-term-strat.md",
    "title": "First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out",
-   "authors": [],
+   "authors": [
+    "Korinek, Lydia",
+    "Bermejo, Anabel"
+   ],
    "year": 2023,
    "type": "news post",
    "language": "en",
@@ -1648,7 +1661,9 @@
    "id": "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsma",
    "file": "fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundat.md",
    "title": "'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation",
-   "authors": [],
+   "authors": [
+    "Hafele, Jakob"
+   ],
    "year": 2022,
    "type": "news post",
    "language": "en",
@@ -2024,7 +2039,10 @@
    "id": "helping-policymakers-mobilise-and-redirect-private-finance-f",
    "file": "helping-policymakers-mobilise-and-redirect-private-finance-for-the-gre.md",
    "title": "Helping policymakers mobilise and redirect private finance for the green transition – new toolbox",
-   "authors": [],
+   "authors": [
+    "Müller, Elena",
+    "van Ballegooy, Christian"
+   ],
    "year": 2025,
    "type": "news post",
    "language": "en",
@@ -2480,7 +2498,10 @@
    "id": "is-the-new-german-budget-future-fit",
    "file": "is-the-new-german-budget-future-fit.md",
    "title": "Is the new German budget future-fit?",
-   "authors": [],
+   "authors": [
+    "Kindler, Sven-Christian",
+    "Kiefer, Hannah"
+   ],
    "year": 2026,
    "type": "news post",
    "language": "en",
@@ -2596,7 +2617,9 @@
    "id": "making-the-voice-of-youth-heard-on-beyond-gdp",
    "file": "making-the-voice-of-youth-heard-on-beyond-gdp.md",
    "title": "Making the voice of youth heard on Beyond GDP",
-   "authors": [],
+   "authors": [
+    "Chevallier, Rachèle"
+   ],
    "year": 2025,
    "type": "news post",
    "language": "en",
@@ -2924,7 +2947,9 @@
    "id": "moving-europe-towards-1-5-degree-lifestyles",
    "file": "moving-europe-towards-1-5-degree-lifestyles.md",
    "title": "Moving Europe towards 1.5-Degree Lifestyles",
-   "authors": [],
+   "authors": [
+    "Gran, Christoph"
+   ],
    "year": 2021,
    "type": "news post",
    "language": "en",
@@ -3338,7 +3363,9 @@
    "id": "recommendations-on-the-skills-gap-in-the-german-heating-tran",
    "file": "recommendations-on-the-skills-gap-in-the-german-heating-transition.md",
    "title": "Recommendations on the skills gap in the German heating transition",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2023,
    "type": "news post",
    "language": "en",
@@ -3395,7 +3422,10 @@
    "id": "reimagining-models-through-co-creation-connecting-a-sustaina",
    "file": "reimagining-models-through-co-creation-connecting-a-sustainable-and-in.md",
    "title": "Reimagining models through co-creation: connecting a sustainable and inclusive wellbeing vision to reality",
-   "authors": [],
+   "authors": [
+    "Quigley, Erin",
+    "Brosio, Magalí"
+   ],
    "year": 2025,
    "type": "news post",
    "language": "en",
@@ -3570,7 +3600,9 @@
    "id": "shaping-intergenerational-fairness",
    "file": "shaping-intergenerational-fairness.md",
    "title": "Shaping intergenerational fairness",
-   "authors": [],
+   "authors": [
+    "Miller, Christiny"
+   ],
    "year": 2025,
    "type": "news post",
    "language": "en",
@@ -3789,7 +3821,9 @@
    "id": "sustainable-prosperity-made-in-europe",
    "file": "sustainable-prosperity-made-in-europe.md",
    "title": "Sustainable prosperity - made in Europe",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2019,
    "type": "news post",
    "language": "en",
@@ -3904,7 +3938,10 @@
    "id": "the-contested-concept-of-growth-imperatives-technology-and-t",
    "file": "the-contested-concept-of-growth-imperatives-technology-and-the-fear-of.md",
    "title": "The contested concept of growth imperatives: Technology and the fear of stagnation",
-   "authors": [],
+   "authors": [
+    "Richters, Oliver",
+    "Siemoneit, Andreas"
+   ],
    "year": 2018,
    "type": "discussion paper",
    "language": "en",
@@ -4162,7 +4199,9 @@
    "id": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a",
    "file": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-poli.md",
    "title": "Towards a sustainable Europe: ZOE Institute launches one of a kind policy-website “Sustainable Prosperity made in Europe”",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2020,
    "type": "news post",
    "language": "en",
@@ -4186,7 +4225,9 @@
    "id": "understandable-monthly-heating-information-as-a-key-to-reduc",
    "file": "understandable-monthly-heating-information-as-a-key-to-reducing-consum.md",
    "title": "Understandable monthly heating information as a key to reducing consumption",
-   "authors": [],
+   "authors": [
+    "Parnow, Hanna"
+   ],
    "year": 2021,
    "type": "news post",
    "language": "en",
@@ -4357,7 +4398,9 @@
    "id": "willkommen-to-sven-christian-kindler",
    "file": "willkommen-to-sven-christian-kindler.md",
    "title": "Willkommen to Sven-Christian Kindler!",
-   "authors": [],
+   "authors": [
+    "Kindler, Sven-Christian"
+   ],
    "year": 2026,
    "type": "news post",
    "language": "en",
@@ -4382,7 +4425,9 @@
    "id": "wise-horizons-lead-rutger-hoekstra-awarded-national-champion",
    "file": "wise-horizons-lead-rutger-hoekstra-awarded-national-champion-of-the-fr.md",
    "title": "WISE Horizon’s lead Rutger Hoekstra awarded National Champion of the Frontiers Planet Prize",
-   "authors": [],
+   "authors": [
+    "Brosio, Magalí"
+   ],
    "year": 2026,
    "type": "news post",
    "language": "en",
@@ -4576,7 +4621,9 @@
    "id": "zoe-at-the-german-bundestag-and-eu-parliament",
    "file": "zoe-at-the-german-bundestag-and-eu-parliament.md",
    "title": "ZOE at the German Bundestag and EU Parliament",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2019,
    "type": "news post",
    "language": "en",
@@ -4603,7 +4650,9 @@
    "id": "zoe-comments-on-german-national-strategy-for-sustainable-dev",
    "file": "zoe-comments-on-german-national-strategy-for-sustainable-development.md",
    "title": "ZOE comments on German National Strategy for Sustainable Development",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2020,
    "type": "news post",
    "language": "en",
@@ -4962,7 +5011,9 @@
    "id": "zoe-identifies-leverage-points-for-sustainable-prosperity",
    "file": "zoe-identifies-leverage-points-for-sustainable-prosperity.md",
    "title": "ZOE identifies leverage points for sustainable prosperity",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2020,
    "type": "news post",
    "language": "en",
@@ -5053,7 +5104,9 @@
    "id": "zoe-institute-published-report-decoupling-debunked",
    "file": "zoe-institute-published-report-decoupling-debunked.md",
    "title": "ZOE Institute published report \"Decoupling Debunked\"",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2019,
    "type": "news post",
    "language": "en",
@@ -5190,7 +5243,9 @@
    "id": "zoe-organized-policy-lab-with-the-european-commission",
    "file": "zoe-organized-policy-lab-with-the-european-commission.md",
    "title": "ZOE organized policy lab with the European Commission",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2019,
    "type": "news post",
    "language": "en",
@@ -5217,7 +5272,9 @@
    "id": "zoe-participated-in-the-workshop-about-doughnut4eu",
    "file": "zoe-participated-in-the-workshop-about-doughnut4eu.md",
    "title": "ZOE participated in the workshop about \"Doughnut4EU\"",
-   "authors": [],
+   "authors": [
+    "Barth, Jonathan"
+   ],
    "year": 2020,
    "type": "news post",
    "language": "en",

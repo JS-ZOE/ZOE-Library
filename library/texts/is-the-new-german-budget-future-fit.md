@@ -1,7 +1,7 @@
 ---
 id: "is-the-new-german-budget-future-fit"
 title: "Is the new German budget future-fit?"
-authors: ""
+authors: "Kindler, Sven-Christian; Kiefer, Hannah"
 year: "2026"
 source_file: "is-the-new-german-budget-future-fit.md"
 pages: "1"

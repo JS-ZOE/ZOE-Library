@@ -1,7 +1,7 @@
 ---
 id: "helping-policymakers-mobilise-and-redirect-private-finance-f"
 title: "Helping policymakers mobilise and redirect private finance for the green transition – new toolbox"
-authors: ""
+authors: "Müller, Elena; van Ballegooy, Christian"
 year: "2025"
 source_file: "helping-policymakers-mobilise-and-redirect-private-finance-for-the-gre.md"
 pages: "1"

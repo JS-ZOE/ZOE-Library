@@ -1,7 +1,7 @@
 ---
 id: "zoe-organized-policy-lab-with-the-european-commission"
 title: "ZOE organized policy lab with the European Commission"
-authors: ""
+authors: "Barth, Jonathan"
 year: "2019"
 source_file: "zoe-organized-policy-lab-with-the-european-commission.md"
 pages: "1"

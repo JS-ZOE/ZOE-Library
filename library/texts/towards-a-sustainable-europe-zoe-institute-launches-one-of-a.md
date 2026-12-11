@@ -1,7 +1,7 @@
 ---
 id: "towards-a-sustainable-europe-zoe-institute-launches-one-of-a"
 title: "Towards a sustainable Europe: ZOE Institute launches one of a kind policy-website “Sustainable Prosperity made in Europe”"
-authors: ""
+authors: "Barth, Jonathan"
 year: "2020"
 source_file: "towards-a-sustainable-europe-zoe-institute-launches-one-of-a-kind-poli.md"
 pages: "1"

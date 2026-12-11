@@ -1,7 +1,7 @@
 ---
 id: "recommendations-on-the-skills-gap-in-the-german-heating-tran"
 title: "Recommendations on the skills gap in the German heating transition"
-authors: ""
+authors: "Barth, Jonathan"
 year: "2023"
 source_file: "recommendations-on-the-skills-gap-in-the-german-heating-transition.md"
 pages: "1"

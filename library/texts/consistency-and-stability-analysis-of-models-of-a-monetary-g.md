@@ -1,7 +1,7 @@
 ---
 id: "consistency-and-stability-analysis-of-models-of-a-monetary-g"
 title: "Consistency and stability analysis of models of a monetary growth imperative"
-authors: ""
+authors: "Richters, Oliver; Siemoneit, Andreas"
 year: "2017"
 source_file: "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md"
 pages: "1"

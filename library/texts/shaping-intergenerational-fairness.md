@@ -1,7 +1,7 @@
 ---
 id: "shaping-intergenerational-fairness"
 title: "Shaping intergenerational fairness"
-authors: ""
+authors: "Miller, Christiny"
 year: "2025"
 source_file: "shaping-intergenerational-fairness.md"
 pages: "1"
