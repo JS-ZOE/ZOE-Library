@@ -117,7 +117,7 @@ For each document, write an entry with the fields that are missing or weak:
 
 Never guess an author, year or finding. When the text doesn't settle something, leave the field out. When a document has no readable text and you can't see its content, leave it out of the file and tell the user.
 
-Put all entries in one YAML file, keyed by the FILE KEY the script printed. Name it `summaries-batch-YYYY-MM-DD.yaml` with today's date, adding `-2`, `-3` for further batches on the same day:
+Write this batch's entries to a working file, e.g. `new-entries.yaml`, keyed by the FILE KEY the script printed:
 
 ```yaml
 industrie-mit-zukunft.md:
@@ -131,4 +131,12 @@ industrie-mit-zukunft.md:
     Three to five sentences ...
 ```
 
-Check that the file parses (`python3 -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]))" FILE`), then give it to the user as a downloadable file. Tell them in one or two lines to upload it to the top level of the library's repository (**Add file → Upload files**). The library then rebuilds, and these documents drop off the gaps list (`CATALOG_GAPS.md` in the repository). Entries the user writes in `catalog.yaml` always take precedence over these.
+The library keeps all of these entries in one file, `summaries-all.yaml`. Don't hand the user a separate batch file. Append the new entries to that file:
+
+```bash
+python3 scripts/merge_summaries.py LIBRARY_DIR new-entries.yaml summaries-all.yaml
+```
+
+This starts from the published `summaries-all.yaml`, also folding in any older separate batch files, keeps every existing entry unchanged, and adds the new ones at the end. For a further batch in the same chat before the user has uploaded the last file, add `--base summaries-all.yaml` so it builds on the file you just made, not the published one.
+
+Give `summaries-all.yaml` to the user as a downloadable file. Tell them in one or two lines to upload it to the top level of the library's repository (**Add file → Upload files**), where it replaces the previous version. The library then rebuilds, and these documents drop off the gaps list (`CATALOG_GAPS.md`). If the script reports older batch files it folded in, tell the user they can delete those from the repository once the new file is uploaded. Entries the user writes in `catalog.yaml` always take precedence over these.
