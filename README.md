@@ -83,7 +83,7 @@ It also rebuilds within a few minutes whenever you change a file. You can start 
 |---|---|
 | **Add a document myself** | Upload it to the [`documents`](documents) folder (PDF, Word, Markdown or text). It's in the library a few minutes later. |
 | **Deal with a red ✗ or an email from GitHub** | Usually a partner website blocked a download. The library was still updated. Open [`MANUAL_UPLOADS_NEEDED.md`](MANUAL_UPLOADS_NEEDED.md) and follow it: download the document in your browser, rename it as shown, and upload it to `documents`. |
-| **Improve summaries, authors or years** | In a Claude chat with the skill, say *"Fill the next catalogue batch for the ZOE Institute library."* Upload the file Claude gives you to the top level of the repository. [`CATALOG_GAPS.md`](CATALOG_GAPS.md) shows what's still missing. |
+| **Improve summaries, authors or years** | In a Claude chat with the skill, say *"Fill the next catalogue batch for the ZOE Institute library."* Claude gives you an updated `summaries-all.yaml` with the new entries added at the end. Upload it to the top level of the repository, where it replaces the old one. [`CATALOG_GAPS.md`](CATALOG_GAPS.md) shows what's still missing. |
 | **Correct one document's details by hand** | Add an entry to [`catalog.yaml`](catalog.yaml); the file explains the format. Your entries always win over automatic ones. |
 | **Change or add a ready-made task** | Edit a file in [`use-cases`](use-cases), or add one following [`use-cases/_HOW-TO.md`](use-cases/_HOW-TO.md). The skill picks up changes on its next run. |
 | **Check other websites, or fewer** | Edit the `sources` section in [`library.yaml`](library.yaml); the comments explain each option. |
@@ -94,7 +94,7 @@ It also rebuilds within a few minutes whenever you change a file. You can start 
 Claude first reads a catalogue of all documents to choose which ones to open, so good descriptions help. For each document it uses the first of these that exists:
 
 1. your entry in `catalog.yaml`
-2. a summary from a catalogue batch written in chat (files named `summaries-batch-….yaml`)
+2. a summary written by Claude in a catalogue batch (all kept in one file, `summaries-all.yaml`)
 3. an automatic excerpt from the document's own summary, introduction or opening
 
 Authors, years and document types (report, policy brief, news post, …) are also filled in automatically where the document makes them clear.
@@ -154,7 +154,7 @@ This repository is public, so anyone can download its contents. From website PDF
 |---|---|---|
 | `documents/` | Documents you add; `documents/web/` holds the text of documents collected from websites | You, and the weekly update (leave `web/` alone) |
 | `catalog.yaml` | Your own descriptions of documents | You |
-| `summaries-batch-*.yaml` | Summaries written by Claude in catalogue batches | You upload them; you can edit them |
+| `summaries-all.yaml` | Summaries written by Claude in catalogue batches, one file that grows with each batch. Don't delete it: the summaries live only here. | You upload the updated version; you can edit it |
 | `library.yaml` | Name, topics, websites to check, settings | You, occasionally |
 | `use-cases/` | Ready-made tasks (briefing note, draft check, …) | You, whenever you like |
 | `library/` | The searchable library the skill reads | Built automatically, don't edit |
