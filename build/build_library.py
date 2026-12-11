@@ -427,6 +427,11 @@ def main():
     built = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     write_index(config, entries, built)
     write_catalog_json(entries, built, previous_added)
+    summary_files = sorted(ROOT.glob("summaries*.yaml"))
+    if summary_files:      # published so the skill can append new catalogue batches to them
+        (LIB / "summaries").mkdir(exist_ok=True)
+        for f in summary_files:
+            shutil.copy(f, LIB / "summaries" / f.name)
     n_cases = copy_use_cases()
     if n_cases:
         print(f"{n_cases} use cases published.")
@@ -556,9 +561,10 @@ def write_gaps(config, entries, built, repo):
            "## Filling the next batch", "",
            "In a Claude chat where the library skill is added (code execution on), say:", "",
            f"> Fill the next catalogue batch for the {name}.", "",
-           "Claude reads the next documents on this list and gives you a file named "
-           "`summaries-batch-....yaml`. Upload it to the top level of this repository "
-           "(**Add file → Upload files**). The library rebuilds, and those documents drop off this list.",
+           "Claude reads the next documents on this list and gives you an updated `summaries-all.yaml` "
+           "with the new entries added at the end. Upload it to the top level of this repository "
+           "(**Add file → Upload files**), where it replaces the previous version. The library rebuilds, "
+           "and those documents drop off this list.",
            "Entries you write yourself in `catalog.yaml` always take precedence.", "",
            f"Without the skill, say instead: *Clone {repo or 'this repository'} and follow the catalogue-batch "
            "instructions in skill-template/SKILL.md.tmpl.*", ""]
