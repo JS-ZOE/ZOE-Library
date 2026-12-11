@@ -106,7 +106,7 @@ Authors, years and document types (report, policy brief, news post, …) are als
 <details>
 <summary><b>Claude doesn't use the skill when I expect it to</b></summary>
 
-Ask directly: "check the ZOE library for…". Also make sure the skill is switched on under **Customize → Skills** and code execution is on. If it regularly misses a topic, add that topic to the `topics` line in `library.yaml`.
+Ask directly: "check the ZOE library for…". Also make sure the skill is switched on under **Customize → Skills** and code execution is on. If it regularly misses a topic, mention that topic in `skill_description` in `library.yaml`. It's limited to 200 characters, so swap out a less important word.
 </details>
 
 <details>
@@ -172,7 +172,8 @@ This repository is public, so anyone can download its contents. From website PDF
 | Setting | What it does |
 |---|---|
 | `skill_name`, `library_name`, `about` | The skill's identifier, the name people see, and a short description |
-| `topics` | The subjects the library covers. Claude uses these to decide when to consult it, so be generous. |
+| `skill_description` | What Claude reads when deciding whether to use the skill: at most 200 characters (a claude.ai limit), so name the main topics and typical requests |
+| `topics` | The full list of subjects the library covers. Claude reads it once the skill is in use. |
 | `languages`, `ocr_languages` | Languages of the documents, for search terms and text recognition |
 | `sources` | Websites to check weekly. Per website: `url` (the list page), `max_depth` (how many clicks deep), `follow` (which links to open), `include` (which PDFs to keep), `pages` (pages to save as text, like news posts), `partner_documents` (also fetch documents linked on partner sites), `pages_if_no_pdf` (keep a summary page when no document is found), `exclude`, `max_pages` |
 | `partner_skip` | Partner links never to fetch, e.g. `doi.org` |

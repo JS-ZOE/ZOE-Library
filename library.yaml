@@ -11,8 +11,12 @@ about: >
   Publications and news posts of the ZOE Institute for Future-fit Economies, in English and
   German, collected automatically from zoe-institut.de. Edit this description as you like.
 
-# The subjects the library covers, as a comma-separated list. This is what Claude
-# uses to decide when to consult the library, so be generous with related terms.
+# The description Claude sees when deciding whether to use the skill. claude.ai accepts at most
+# 200 characters, so name the main topics and typical requests. (Leave empty for an automatic one.)
+skill_description: "Searches ZOE Institute publications on EU fiscal, industrial, climate and wellbeing policy for what ZOE says on a topic, with page refs. Also briefings, draft checks, reading lists."
+
+# The subjects the library covers, as a comma-separated list. Claude reads this once the
+# skill is in use, to know what the library holds, so be generous with related terms.
 topics: "future-fit and wellbeing economies, beyond GDP and wellbeing indicators, EU fiscal rules and the EU budget, industrial policy and competitiveness, the green transition and climate policy, green finance, energy policy, intergenerational fairness and future generations, economic resilience, sufficiency and 1.5-degree lifestyles, growth imperatives and degrowth, policymaking and governance in the EU and Germany"
 
 # Languages the documents are written in (Claude translates search terms into these).
