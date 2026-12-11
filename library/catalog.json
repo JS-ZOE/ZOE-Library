@@ -1,6 +1,23 @@
 {
- "built": "2026-12-11 10:37 UTC",
+ "built": "2026-12-11 13:35 UTC",
  "documents": [
+  {
+   "id": "the-contested-concept-of-growth-imperatives",
+   "file": "The contested concept of growth imperatives.pdf",
+   "title": "The contested concept of growth imperatives",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "keywords": [],
+   "link": null,
+   "listed_on": null,
+   "added": "2026-12-11",
+   "full_text": true,
+   "pages": 18,
+   "description": "Economic growth has become a prominent political goal worldwide, despite its severe conﬂicts with ecological sustainability. Are ‘growth policies’ only a question of political or individual will, or do ‘growth imperatives’ exist that make them ‘inescapable’? We structure the debate along two dimensions: (a) degree of coerciveness between free will and coercion, and (b) types of agents aﬀected. Carefully derived micro level deﬁnitions of ‘social coercion’ and ‘growth imperative’ are used to discuss several mechanisms which are suspected to make economic growth necessary for ﬁrms, households, an",
+   "description_kind": "excerpt (summary)"
+  },
   {
    "id": "a-review-of-macroeconomic-approaches-to-modelling",
    "file": "a-review-of-macroeconomic-approaches-to-modelling.pdf",
@@ -29,6 +46,59 @@
    "full_text": true,
    "pages": 84,
    "description": "In response to the urgent global challenges of climate change and rising inequality, the need to re-evaluate our traditional economic models and adopt new approaches focused on sustainability, wellbeing, and inclusion has become evident. The current economic paradigms, based on equilibrium thinking and GDP-centric measurements, have proven inadequate in addressing the intricate interplay between economic, social, and environmental dimensions. As we embark on a transformative journey towards a sustainable and equitable future, it is crucial to adopt diverse modelling approaches to provide polic",
+   "description_kind": "excerpt (summary)"
+  },
+  {
+   "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
+   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.pdf",
+   "title": "Consistency and stability analysis of models of a monetary growth imperative",
+   "authors": [
+    "Richters, Oliver; Siemoneit, Andreas"
+   ],
+   "year": 2016,
+   "type": null,
+   "language": null,
+   "keywords": [],
+   "link": "https://doi.org/10.1016/j.ecolecon.2017.01.017",
+   "listed_on": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 16,
+   "description": "Is fostering economic growth a question of political will or ‘unavoidable’ to maintain economic stability? It is disputed whether such ‘growth imperatives’ are located within the current monetary system, creating a conﬂict with sustainability. To examine the claim that compound interest causes the growth imperative, we present ﬁve post-Keynesian models and perform a stability analysis in the parameter space. A stationary state with zero net saving and investment can be reached with positive interest rates, if the parameter ‘consumption out of wealth’ is above a threshold that rises with the in",
+   "description_kind": "excerpt (summary)"
+  },
+  {
+   "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
+   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.pdf",
+   "title": "Designing the European Competitiveness Fund for lasting impact",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "keywords": [],
+   "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
+   "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 6,
+   "description": "Competitiveness has risen to the top of the EU’s policy agenda in recent years, with the Draghi report providing the most systematic diagnosis of Europe’s structural economic weaknesses and investment shortfalls vis-à-vis its major global competitors.1 The European Competitiveness Fund (ECF), proposed by the European Commission in July 2025 as the centrepiece of the 2028–2034 Multiannual Financial Framework (MFF), is one of the EU’s main industrial policy responses. The proposal is currently tabled in the European Parliament, in which the Committee on Industry, Research and Energy (ITRE) is re",
+   "description_kind": "excerpt (introduction)"
+  },
+  {
+   "id": "tilting-the-scale",
+   "file": "tilting-the-scale.pdf",
+   "title": "Tilting the Scale",
+   "authors": [],
+   "year": null,
+   "type": null,
+   "language": null,
+   "keywords": [],
+   "link": "https://wisehorizons.world/tilting-the-scale/",
+   "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 105,
+   "description": "The Need for a New Narrative Societies around the world are facing serious ecological and social crises. The repercussions of climate change and biodiversity loss are starting to be felt, inequalities in income and wealth are growing, while global disparities between highincome and low-income countries persist and are sometimes intensifying. Demographic pressures of aging societies are starting to materialise and for the first time, life expectancy is declining in some high-income nations. Additionally, polarisation is causing deep social fissures, urban-rural divides and geo-political tension",
    "description_kind": "excerpt (summary)"
   },
   {
@@ -617,33 +687,6 @@
    "description_kind": "claude summary"
   },
   {
-   "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
-   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
-   "title": "Consistency and stability analysis of models of a monetary growth imperative",
-   "authors": [],
-   "year": 2017,
-   "type": "journal article",
-   "language": "en",
-   "keywords": [
-    "growth imperative",
-    "monetary system",
-    "interest",
-    "post-Keynesian models",
-    "stationary state",
-    "circuitist models",
-    "debt money",
-    "degrowth",
-    "stability analysis"
-   ],
-   "link": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
-   "listed_on": null,
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent gr",
-   "description_kind": "claude summary"
-  },
-  {
    "id": "d1-3-meta-synthesis-pdf",
    "file": "d1-3-meta-synthesis-pdf.md",
    "title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?",
@@ -925,7 +968,7 @@
    "description_kind": "claude summary"
   },
   {
-   "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
+   "id": "designing-the-european-competitiveness-fund-for-lasting-impa-2",
    "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
    "title": "Designing the European Competitiveness Fund for lasting impact",
    "authors": [
@@ -4124,7 +4167,7 @@
    "description_kind": "excerpt (summary)"
   },
   {
-   "id": "tilting-the-scale",
+   "id": "tilting-the-scale-2",
    "file": "tilting-the-scale.md",
    "title": "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing",
    "authors": [

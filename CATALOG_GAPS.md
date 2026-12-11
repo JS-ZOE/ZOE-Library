@@ -1,6 +1,6 @@
 # Catalogue gaps in ZOE Institute library
 
-Updated 2026-12-11 10:37 UTC. 78 documents have missing or weak catalogue information.
+Updated 2026-12-11 13:35 UTC. 82 documents have missing or weak catalogue information.
 
 ## Filling the next batch
 
@@ -13,7 +13,13 @@ Entries you write yourself in `catalog.yaml` always take precedence.
 
 Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and follow the catalogue-batch instructions in skill-template/SKILL.md.tmpl.*
 
-## No summary; own-summary excerpt shown (67)
+## No summary; introduction excerpt shown (1)
+
+| Document | Missing |
+|---|---|
+| Designing the European Competitiveness Fund for lasting impact (`designing-the-european-competitiveness-fund-for-lasting-impact.pdf`) | summary (only an excerpt from its introduction is shown); year; authors (or issuing organisation); type |
+
+## No summary; own-summary excerpt shown (70)
 
 | Document | Missing |
 |---|---|
@@ -23,6 +29,7 @@ Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and
 | Building back better? (`building-back-better-economic-resilience-rrf.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Building Our Common Future (`building-our-common-future-zoe-report-2022.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | By Disaster or by Design? (this policy brief) (`by-disaster-or-by-design.md`) | summary (an excerpt from its own summary is shown meanwhile) |
+| Consistency and stability analysis of models of a monetary growth imperative (`consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.pdf`) | summary (an excerpt from its own summary is shown meanwhile); type |
 | SWINS: Legal Mapping (`d2-2-legal-mapping-layout.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Decoupling Debunked: Evidence and arguments against green growth as a sole strategy for sustainability (`decoupling-debunked.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Decoupling Debunked: Evidence and arguments against green growth as a sole strategy for sustainability (`decoupling-debunked-full-for-online-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
@@ -53,8 +60,10 @@ Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and
 | Standing Citizen Panels: A proposal for a new citizen participation method for evidence-informed policymaking in the EU (`standing-citizen-panels.md`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation) |
 | Strategic use of European Preference Criteria (Strategic Use of European Preference Criteria) (`strategic-use-european-preference-criteria-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.) (`sustainability-linked-fiscal-leeway-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
+| The contested concept of growth imperatives (`The contested concept of growth imperatives.pdf`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation); type |
 | Sustainable Prosperity made in Europe: Ten leverage points to focus European economic policymaking on well-being and sustainability (`thesispaper-policylab-191129.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Sustainable Prosperity made in Europe: Ten leverage points to focus European economic policymaking on well-being and sustainability (`thesispaper-policylab-final.md`) | summary (an excerpt from its own summary is shown meanwhile) |
+| Tilting the Scale (`tilting-the-scale.pdf`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation); type |
 | A Unified Industrial Strategy for the EU: Industrial policy recommendations to promote decarbonisation, competitiveness and cohesion (`unified-industrial-strategy-for-the-eu.md`) | summary (an excerpt from its own summary is shown meanwhile); authors (or issuing organisation) |
 | A Unified Industrial Transition for Europe (UnITE) Pact (`unite-pact-proposal.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Country brief: Unlocking private capital for Germany’s heating transition (`unlocking-private-capital-for-germanys-heating-transition-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
