@@ -291,7 +291,16 @@ def main():
         f"https://github.com/{os.environ['GITHUB_REPOSITORY']}" if os.environ.get("GITHUB_REPOSITORY") else "")
     branch = config.get("branch") or os.environ.get("GITHUB_REF_NAME") or "main"
 
-    files = {p.name: p for p in sorted(DOCS.rglob("*")) if p.is_file() and p.suffix.lower() in SUPPORTED}
+    paths = [p for p in sorted(DOCS.rglob("*")) if p.is_file() and p.suffix.lower() in SUPPORTED]
+    files = {p.name: p for p in paths if "web" in p.relative_to(DOCS).parts}
+    # documents uploaded by hand: one with the same name as a stored web page (a publication's summary page
+    # or a partner page) is the real document behind that page, so it takes the page's place
+    replaced = set()
+    for p in paths:
+        if "web" not in p.relative_to(DOCS).parts:
+            if p.name in files and "web" in files[p.name].relative_to(DOCS).parts:
+                replaced.add(p.name)
+            files[p.name] = p
     entries, used_ids, matched = [], set(), set()
 
     def new_id(preferred):
@@ -326,6 +335,11 @@ def main():
     state_path = ROOT / "sources-state.json"
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     web = {v["file"]: dict(v, link=u) for u, v in state.items() if v.get("file")}
+    for name in replaced:
+        if name in web:
+            web[name] = dict(web[name], kind="manual", manual=True)
+    # entries written for a hand-uploaded PDF still apply after it has been turned into a .md text file
+    drafted_by_stem = {Path(k).stem: v for k, v in drafted.items()}
     # documents uploaded by hand to documents/manual/ under the name MANUAL_UPLOADS_NEEDED.md gave
     for u, v in state.items():
         if v.get("manual_stem"):
@@ -341,7 +355,9 @@ def main():
             files.pop(fname)
 
     def fill(item, fname):
-        for source, extra in (("auto", drafted.get(fname) or {}), ("web", web.get(fname) or {})):
+        own = drafted.get(fname) or (drafted_by_stem.get(Path(fname).stem) if "web" not in files[fname].relative_to(DOCS).parts else None) \
+            if fname in files else drafted.get(fname)
+        for source, extra in (("auto", own or {}), ("web", web.get(fname) or {})):
             for k in ("title", "authors", "year", "type", "language", "keywords", "summary", "link"):
                 if extra.get(k) and not item.get(k):
                     item[k] = extra[k]
