@@ -1,7 +1,7 @@
 ---
 id: "geopolitics-requires-decoupling-from-natural-gas"
 title: "Geopolitics requires decoupling from natural gas"
-authors: ""
+authors: "Barth, Jonathan"
 year: "2024"
 source_file: "geopolitics-requires-decoupling-from-natural-gas.md"
 pages: "1"

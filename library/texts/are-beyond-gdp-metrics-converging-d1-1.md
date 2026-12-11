@@ -1,7 +1,7 @@
 ---
 id: "are-beyond-gdp-metrics-converging-d1-1"
 title: "Are Beyond-GDP metrics converging?"
-authors: ""
+authors: "Rum, Irlan; Hoekstra, Rutger; Jansen, Annegeke; Eastoe, Joseph; Kubiszewski, Ida; Costanza, Robert; Kaufmann, Raphael; Biggeri, Mario"
 year: "2024"
 source_file: "are-beyond-gdp-metrics-converging-d1-1.md"
 pages: "55"

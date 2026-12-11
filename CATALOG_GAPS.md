@@ -1,6 +1,6 @@
 # Catalogue gaps in ZOE Institute library
 
-Updated 2026-12-11 09:50 UTC. 195 documents have missing or weak catalogue information.
+Updated 2026-12-11 10:05 UTC. 162 documents have missing or weak catalogue information.
 
 ## Filling the next batch
 
@@ -13,46 +13,10 @@ Entries you write yourself in `catalog.yaml` always take precedence.
 
 Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and follow the catalogue-batch instructions in skill-template/SKILL.md.tmpl.*
 
-## No summary; only opening text shown (108)
+## No summary; only opening text shown (72)
 
 | Document | Missing |
 |---|---|
-| A new fiscal era in Germany: a chance for democracy and a future-fit economy? (`a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-ec.md`) | summary (only its opening text is shown) |
-| A new social contract – a way to wellbeing for all? (`a-new-social-contract-a-way-to-wellbeing-for-all.md`) | summary (only its opening text is shown) |
-| A tool for future-oriented bugdeting (`agreed-definition-of-prevention-fgc-slide-deck.md`) | summary (only its opening text is shown); year; authors (or issuing organisation) |
-| An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’ (`an-offer-you-cant-refuse-enhancing-personal-productivity-through-effic.md`) | summary (only its opening text is shown); year |
-| Are Beyond-GDP metrics converging? (`are-beyond-gdp-metrics-converging-d1-1.md`) | summary (only its opening text is shown); authors (or issuing organisation) |
-| A better response to energy price spikes (`better-response-energy-price-spikes.md`) | summary (only its opening text is shown); year; authors (or issuing organisation); type |
-| Beyond Growth 2023 Conference – a journal (`beyond-growth-2023-conference-a-journal.md`) | summary (only its opening text is shown) |
-| ‘Building back better’: a promise fulfilled? (`building-back-better-a-promise-fulfilled.md`) | summary (only its opening text is shown) |
-| Citizen engagement and trust in building long-term action (`citizen-engagement-and-trust-in-building-long-term-action.md`) | summary (only its opening text is shown) |
-| Consistency and stability analysis of models of a monetary growth imperative (`consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md`) | summary (only its opening text is shown); year |
-| A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future? (`d1-3-meta-synthesis-pdf.md`) | summary (only its opening text is shown); authors (or issuing organisation) |
-| Data harmonisation and collection for wellbeing and sustainability indicators (`deliverable-5-1-v1-1.md`) | summary (only its opening text is shown); authors (or issuing organisation) |
-| Descending from the UN Summit of the Future (`descending-from-the-un-summit-of-the-future.md`) | summary (only its opening text is shown) |
-| Designing the European Competitiveness Fund for lasting impact (`designing-the-european-competitiveness-fund-for-lasting-impact.md`) | summary (only its opening text is shown); year |
-| Dr Christoph Gran at Directorate-General for Research and Innovation (`dr-christoph-gran-at-directorate-general-for-research-and-innovation.md`) | summary (only its opening text is shown) |
-| Draghi competitiveness report not a blueprint for a future-fit economy (`draghi-competitiveness-report-not-a-blueprint-for-a-future-fit-economy.md`) | summary (only its opening text is shown) |
-| Economic policy is crucial in the fight against fascism in Germany (`economic-policy-is-crucial-in-the-fight-against-fascism-in-germany.md`) | summary (only its opening text is shown) |
-| The Economic Resilience Index (Read the media briefing) (`economic-resilience-index-briefing-final.md`) | summary (only its opening text is shown); year; authors (or issuing organisation) |
-| The Economic Resilience Index (Read the press release) (`economic-resilience-index-press-release-final.md`) | summary (only its opening text is shown); year; authors (or issuing organisation) |
-| Economic transformation for intergenerational fairness (`economic-transformation-for-intergenerational-fairness.md`) | summary (only its opening text is shown) |
-| Applying Economic Resilience to Fiscal Policy (`eri-fiscal-space-1.md`) | summary (only its opening text is shown); type |
-| An EU Blueprint for Basic Services (`eu-blueprint-basic-services.md`) | summary (only its opening text is shown); year; authors (or issuing organisation); type |
-| EU clean transition dialogues (`eu-clean-transition-dialogues.md`) | summary (only its opening text is shown) |
-| EU Wellbeing Economy Coalition: Vision statement (Read the Vision Statement.) (`eu-wellbeing-coalition-vision-paper.md`) | summary (only its opening text is shown); year; authors (or issuing organisation); type |
-| A proposal for an Executive Vice-President for Future Generations (`evp-future-generations-proposal.md`) | summary (only its opening text is shown) |
-| An Executive Vice President for Future Generations – role portfolio (`executive-vice-president-future-generations-portfolio-w-sh-foreword.md`) | summary (only its opening text is shown); type |
-| 10 Hebel für fiskalischen Spielraum (`fachrat-energieunabhangigkeit-10-hebel-fur-fiskalischen-spielraum.md`) | summary (only its opening text is shown); type |
-| Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende (`factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energieunabhangi.md`) | summary (only its opening text is shown); year; authors (or issuing organisation) |
-| First meeting of the Energy Independence Council - For a long-term strategy for Germany's gas phase-out (`first-meeting-of-the-energy-independence-council-for-a-long-term-strat.md`) | summary (only its opening text is shown) |
-| 'Fit für die Zukunft?' - A collaborative study with the Bertelsmann Foundation (`fit-fur-die-zukunft-a-collaborative-study-with-the-bertelsmann-foundat.md`) | summary (only its opening text is shown) |
-| Future-Fit Policy Watch – April 2026 (`future-fit-policy-watch-april-2026.md`) | summary (only its opening text is shown) |
-| Future-Fit Policy Watch – February 2026 (`future-fit-policy-watch-february-2026.md`) | summary (only its opening text is shown) |
-| Future-Fit Policy Watch – July 2026 (`future-fit-policy-watch-july-2026.md`) | summary (only its opening text is shown) |
-| Future-Fit Policy Watch – May 2026 (`future-fit-policy-watch-may-2026.md`) | summary (only its opening text is shown) |
-| Future generations must be given a seat at the table (`future-generations-must-be-given-a-seat-at-the-table.md`) | summary (only its opening text is shown) |
-| Geopolitics requires decoupling from natural gas (`geopolitics-requires-decoupling-from-natural-gas.md`) | summary (only its opening text is shown) |
 | Germany's extreme right profited from economic decline (`germany-s-extreme-right-profited-from-economic-decline.md`) | summary (only its opening text is shown) |
 | Global experts call time on GDP (`global-experts-call-time-on-gdp.md`) | summary (only its opening text is shown) |
 | Growth imperatives: Substantiating a contested concept (`growth-imperatives-substantiating-a-contested-concept.md`) | summary (only its opening text is shown) |
@@ -222,3 +186,11 @@ Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and
 | Updating the EU’s fiscal rules (Part 1) (`zoe-study-fiscal-part1-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Updating the EU’s fiscal rules (Part 2) (`zoe-study-fiscal-part2.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Building a Resilient Economy (`zoe-wwf-report-210121.md`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation) |
+
+## Summary fine; author or year missing (3)
+
+| Document | Missing |
+|---|---|
+| An agreed definition of prevention (`agreed-definition-of-prevention-fgc-slide-deck.md`) | year |
+| A better response to energy price spikes (`better-response-energy-price-spikes.md`) | year; authors (or issuing organisation) |
+| An EU Blueprint for Basic Services (`eu-blueprint-basic-services.md`) | year; authors (or issuing organisation) |

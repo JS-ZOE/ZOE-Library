@@ -1,7 +1,7 @@
 ---
 id: "deliverable-5-1-v1-1"
 title: "Data harmonisation and collection for wellbeing and sustainability indicators"
-authors: ""
+authors: "Abdallah, Saamah; Chevallier, Rachèle; Meo, Beatrice; Brosio, Magalí"
 year: "2026"
 source_file: "deliverable-5-1-v1-1.md"
 pages: "55"

@@ -1,7 +1,7 @@
 ---
 id: "d1-3-meta-synthesis-pdf"
 title: "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?"
-authors: ""
+authors: "Costanza, Robert; Hoekstra, Rutger; Eastoe, Joseph; Rum, Irlan; Kubiszewski, Ida; O'Neill, Dan; Biggeri, Mario; Hirvilammi, Tuuli; Pollio, Chiara; Kormann da Silva, Nicole; Zinutti, Maria"
 year: "2024"
 source_file: "d1-3-meta-synthesis-pdf.md"
 pages: "46"

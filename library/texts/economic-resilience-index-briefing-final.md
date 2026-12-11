@@ -1,8 +1,8 @@
 ---
 id: "economic-resilience-index-briefing-final"
-title: "The Economic Resilience Index (Read the media briefing)"
-authors: ""
-year: ""
+title: "Economic Resilience Index: assessing the ability of EU economies to thrive in times of change (media briefing)"
+authors: "ZOE Institute for Future-fit Economies"
+year: "2023"
 source_file: "economic-resilience-index-briefing-final.md"
 pages: "4"
 ---

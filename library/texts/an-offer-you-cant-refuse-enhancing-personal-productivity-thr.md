@@ -2,7 +2,7 @@
 id: "an-offer-you-cant-refuse-enhancing-personal-productivity-thr"
 title: "An offer you can’t refuse – Enhancing personal productivity through ‘efficiency consumption’"
 authors: ""
-year: ""
+year: "2019"
 source_file: "an-offer-you-cant-refuse-enhancing-personal-productivity-through-effic.md"
 pages: "1"
 ---

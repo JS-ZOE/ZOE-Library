@@ -1,7 +1,7 @@
 ---
 id: "building-back-better-a-promise-fulfilled"
 title: "‘Building back better’: a promise fulfilled?"
-authors: ""
+authors: "Korinek, Lydia; Bertram, Lukas"
 year: "2024"
 source_file: "building-back-better-a-promise-fulfilled.md"
 pages: "1"

@@ -1,8 +1,8 @@
 ---
 id: "economic-resilience-index-press-release-final"
-title: "The Economic Resilience Index (Read the press release)"
-authors: ""
-year: ""
+title: "Big differences in how EU economies can handle crises: Economic Resilience Index (press release)"
+authors: "ZOE Institute for Future-fit Economies"
+year: "2023"
 source_file: "economic-resilience-index-press-release-final.md"
 pages: "2"
 ---

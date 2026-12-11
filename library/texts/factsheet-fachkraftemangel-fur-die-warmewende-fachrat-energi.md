@@ -1,8 +1,8 @@
 ---
 id: "factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energi"
 title: "Fachkräftelücke im Gebäudesektor – Engpass für die Wärmewende"
-authors: ""
-year: ""
+authors: "Fachrat Energieunabhängigkeit"
+year: "2023"
 source_file: "factsheet-fachkraftemangel-fur-die-warmewende-fachrat-energieunabhangi.md"
 pages: "10"
 ---

@@ -1,7 +1,7 @@
 ---
 id: "future-generations-must-be-given-a-seat-at-the-table"
 title: "Future generations must be given a seat at the table"
-authors: ""
+authors: "Dirth, Elizabeth; Alemanno, Alberto"
 year: "2023"
 source_file: "future-generations-must-be-given-a-seat-at-the-table.md"
 pages: "1"

@@ -1,8 +1,8 @@
 ---
 id: "designing-the-european-competitiveness-fund-for-lasting-impa"
 title: "Designing the European Competitiveness Fund for lasting impact"
-authors: ""
-year: ""
+authors: "ZOE Institute for Future-fit Economies"
+year: "2026"
 source_file: "designing-the-european-competitiveness-fund-for-lasting-impact.md"
 pages: "1"
 ---

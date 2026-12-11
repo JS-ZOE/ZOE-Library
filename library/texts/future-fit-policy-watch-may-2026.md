@@ -1,7 +1,7 @@
 ---
 id: "future-fit-policy-watch-may-2026"
 title: "Future-Fit Policy Watch – May 2026"
-authors: ""
+authors: "Rayner, Laura; Brosio, Magalí"
 year: "2026"
 source_file: "future-fit-policy-watch-may-2026.md"
 pages: "1"

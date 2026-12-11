@@ -1,7 +1,7 @@
 ---
 id: "agreed-definition-of-prevention-fgc-slide-deck"
-title: "A tool for future-oriented bugdeting"
-authors: ""
+title: "An agreed definition of prevention"
+authors: "Future Generations Commissioner for Wales"
 year: ""
 source_file: "agreed-definition-of-prevention-fgc-slide-deck.md"
 pages: "9"

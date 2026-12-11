@@ -1,6 +1,6 @@
 ---
 id: "fachrat-energieunabhangigkeit-10-hebel-fur-fiskalischen-spie"
-title: "10 Hebel für fiskalischen Spielraum"
+title: "Zehn Hebel für fiskalischen Spielraum"
 authors: "Fachrat Energieunabhängigkeit"
 year: "2023"
 source_file: "fachrat-energieunabhangigkeit-10-hebel-fur-fiskalischen-spielraum.md"

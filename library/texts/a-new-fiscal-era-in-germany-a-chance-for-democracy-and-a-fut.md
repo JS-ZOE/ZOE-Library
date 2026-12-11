@@ -1,7 +1,7 @@
 ---
 id: "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-fut"
 title: "A new fiscal era in Germany: a chance for democracy and a future-fit economy?"
-authors: ""
+authors: "Schneider, Henri; Elsner, Zoe"
 year: "2025"
 source_file: "a-new-fiscal-era-in-germany-a-chance-for-democracy-and-a-future-fit-ec.md"
 pages: "1"

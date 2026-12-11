@@ -1,7 +1,7 @@
 ---
 id: "eu-clean-transition-dialogues"
 title: "EU clean transition dialogues"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: "2024"
 source_file: "eu-clean-transition-dialogues.md"
 pages: "1"

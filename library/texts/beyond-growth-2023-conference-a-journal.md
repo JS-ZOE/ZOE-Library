@@ -1,7 +1,7 @@
 ---
 id: "beyond-growth-2023-conference-a-journal"
 title: "Beyond Growth 2023 Conference – a journal"
-authors: ""
+authors: "Kreft, Nils"
 year: "2023"
 source_file: "beyond-growth-2023-conference-a-journal.md"
 pages: "1"

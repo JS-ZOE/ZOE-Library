@@ -1,7 +1,7 @@
 ---
 id: "descending-from-the-un-summit-of-the-future"
 title: "Descending from the UN Summit of the Future"
-authors: ""
+authors: "Miller, Christiny; Kormann da Silva, Nicole"
 year: "2024"
 source_file: "descending-from-the-un-summit-of-the-future.md"
 pages: "1"

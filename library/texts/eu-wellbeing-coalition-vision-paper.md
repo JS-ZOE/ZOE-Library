@@ -1,8 +1,8 @@
 ---
 id: "eu-wellbeing-coalition-vision-paper"
-title: "EU Wellbeing Economy Coalition: Vision statement (Read the Vision Statement.)"
-authors: ""
-year: ""
+title: "EU Wellbeing Economy Coalition: Our Vision"
+authors: "EU Wellbeing Economy Coalition"
+year: "2023"
 source_file: "eu-wellbeing-coalition-vision-paper.md"
 pages: "6"
 ---
