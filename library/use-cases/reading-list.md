@@ -29,7 +29,7 @@ needs:
 
 **Reading list: [topic]** · N documents, ordered for reading
 
-1. **Title** (Author, Year) · type, about N pages · [link]
+1. **‘Title’** (Author, Year) · type, about N pages · [link]
    Why read it: one line. Start with: the section or pages that matter most (PDF p. ...).
 2. ...
 

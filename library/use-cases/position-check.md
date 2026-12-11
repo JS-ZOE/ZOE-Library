@@ -31,8 +31,8 @@ needs:
 **In short**: three to four sentences on where the library's authors stand now and how firmly.
 
 **How the position developed**: a dated timeline, oldest first, one line per step:
-- **2021** · *Title* (PDF p. 4): what it argued
-- **2023** · *Title* (PDF p. 12): what changed or was added
+- **2021** · ‘Title’ (PDF p. 4): what it argued
+- **2023** · ‘Title’ (PDF p. 12): what changed or was added
 
 **Core arguments**: the two to four arguments that recur across documents, each with references.
 
