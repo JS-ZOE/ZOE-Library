@@ -92,6 +92,7 @@ It also rebuilds within a few minutes whenever you change a file. You can start 
 | **Improve summaries, authors or years** | In a Claude chat with the skill, say *"Fill the next catalogue batch for the ZOE Institute library."* Claude gives you an updated `summaries-all.yaml` with the new entries added at the end. Upload it to the top level of the repository, where it replaces the old one. [`CATALOG_GAPS.md`](CATALOG_GAPS.md) shows what's still missing. |
 | **Correct one document's details by hand** | Add an entry to [`catalog.yaml`](catalog.yaml); the file explains the format. Your entries always win over automatic ones. |
 | **Change or add a ready-made task** | Edit a file in [`use-cases`](use-cases), or add one following [`use-cases/_HOW-TO.md`](use-cases/_HOW-TO.md). The skill picks up changes on its next run. |
+| **Change the house style** | Edit [`skill-template/style-guide.md`](skill-template/style-guide.md): the language, citation, colour, font and layout rules the skill applies to every answer, document and presentation. It's condensed from ZOE's writing guide and visual styleguide. Like the use cases, changes apply without re-uploading the skill. |
 | **Check other websites, or fewer** | Edit the `sources` section in [`library.yaml`](library.yaml); the comments explain each option. |
 | **Share the skill** | Send people the link to the [latest release](../../releases/latest) and point them to [Use the skill](#use-the-skill). |
 
