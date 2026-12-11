@@ -3,7 +3,7 @@ id: "the-contested-concept-of-growth-imperatives"
 title: "The contested concept of growth imperatives"
 authors: ""
 year: ""
-source_file: "The contested concept of growth imperatives.pdf"
+source_file: "The contested concept of growth imperatives.md"
 pages: "18"
 ---
 

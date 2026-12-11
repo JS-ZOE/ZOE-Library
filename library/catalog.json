@@ -1,9 +1,9 @@
 {
- "built": "2026-12-11 13:35 UTC",
+ "built": "2026-12-11 13:37 UTC",
  "documents": [
   {
    "id": "the-contested-concept-of-growth-imperatives",
-   "file": "The contested concept of growth imperatives.pdf",
+   "file": "The contested concept of growth imperatives.md",
    "title": "The contested concept of growth imperatives",
    "authors": [],
    "year": null,
@@ -20,26 +20,15 @@
   },
   {
    "id": "a-review-of-macroeconomic-approaches-to-modelling",
-   "file": "a-review-of-macroeconomic-approaches-to-modelling.pdf",
+   "file": "a-review-of-macroeconomic-approaches-to-modelling.md",
    "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
    "authors": [
     "Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D."
    ],
    "year": 2023,
-   "type": "project deliverable",
-   "language": "en",
-   "keywords": [
-    "macroeconomic modelling",
-    "wellbeing",
-    "inclusion",
-    "sustainability",
-    "WISE Horizons",
-    "model review",
-    "GDP-centric models",
-    "equilibrium models",
-    "inequality",
-    "environment"
-   ],
+   "type": null,
+   "language": null,
+   "keywords": [],
    "link": "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/",
    "listed_on": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
    "added": "2026-12-10",
@@ -50,56 +39,88 @@
   },
   {
    "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
-   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.pdf",
+   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
    "title": "Consistency and stability analysis of models of a monetary growth imperative",
-   "authors": [
-    "Richters, Oliver; Siemoneit, Andreas"
+   "authors": [],
+   "year": 2017,
+   "type": "journal article",
+   "language": "en",
+   "keywords": [
+    "growth imperative",
+    "monetary system",
+    "interest",
+    "post-Keynesian models",
+    "stationary state",
+    "circuitist models",
+    "debt money",
+    "degrowth",
+    "stability analysis"
    ],
-   "year": 2016,
-   "type": null,
-   "language": null,
-   "keywords": [],
-   "link": "https://doi.org/10.1016/j.ecolecon.2017.01.017",
-   "listed_on": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
+   "link": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
+   "listed_on": null,
    "added": "2026-12-10",
    "full_text": true,
-   "pages": 16,
-   "description": "Is fostering economic growth a question of political will or ‘unavoidable’ to maintain economic stability? It is disputed whether such ‘growth imperatives’ are located within the current monetary system, creating a conﬂict with sustainability. To examine the claim that compound interest causes the growth imperative, we present ﬁve post-Keynesian models and perform a stability analysis in the parameter space. A stationary state with zero net saving and investment can be reached with positive interest rates, if the parameter ‘consumption out of wealth’ is above a threshold that rises with the in",
-   "description_kind": "excerpt (summary)"
+   "pages": 1,
+   "description": "Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent gr",
+   "description_kind": "claude summary"
   },
   {
    "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
-   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.pdf",
+   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
    "title": "Designing the European Competitiveness Fund for lasting impact",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "keywords": [],
+   "authors": [
+    "ZOE Institute for Future-fit Economies"
+   ],
+   "year": 2026,
+   "type": "policy paper",
+   "language": "en",
+   "keywords": [
+    "European Competitiveness Fund",
+    "ECF",
+    "MFF 2028-2034",
+    "EU budget",
+    "industrial policy",
+    "clean transition",
+    "conditionalities",
+    "competitiveness",
+    "cleantech"
+   ],
    "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
    "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
    "added": "2026-12-10",
    "full_text": true,
-   "pages": 6,
-   "description": "Competitiveness has risen to the top of the EU’s policy agenda in recent years, with the Draghi report providing the most systematic diagnosis of Europe’s structural economic weaknesses and investment shortfalls vis-à-vis its major global competitors.1 The European Competitiveness Fund (ECF), proposed by the European Commission in July 2025 as the centrepiece of the 2028–2034 Multiannual Financial Framework (MFF), is one of the EU’s main industrial policy responses. The proposal is currently tabled in the European Parliament, in which the Committee on Industry, Research and Energy (ITRE) is re",
-   "description_kind": "excerpt (introduction)"
+   "pages": 1,
+   "description": "Publisher's page for a six-page paper by ZOE, published with the Heinrich-Böll-Stiftung in July 2026, on the proposed €409 billion European Competitiveness Fund for the 2028-2034 EU budget. The paper warns that the fund risks embedding a short-term, cost-focused idea of competitiveness and sidelining the clean transition, leaving European industry exposed as global cleantech markets grow. It proposes concrete levers at strategic, technical and financial levels: a long-term definition of competitiveness, governance tied to a credible industrial strategy, robust horizontal and project-level cond",
+   "description_kind": "claude summary"
   },
   {
    "id": "tilting-the-scale",
-   "file": "tilting-the-scale.pdf",
-   "title": "Tilting the Scale",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "keywords": [],
+   "file": "tilting-the-scale.md",
+   "title": "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing",
+   "authors": [
+    "WISE Horizons project"
+   ],
+   "year": 2024,
+   "type": "theoretical framework",
+   "language": "en",
+   "keywords": [
+    "WISE Horizons",
+    "growth narrative",
+    "institutional change",
+    "narratives",
+    "sustainable and inclusive wellbeing",
+    "metrics",
+    "national accounts",
+    "macroeconomic models",
+    "Beyond GDP"
+   ],
    "link": "https://wisehorizons.world/tilting-the-scale/",
    "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
    "added": "2026-12-10",
    "full_text": true,
-   "pages": 105,
-   "description": "The Need for a New Narrative Societies around the world are facing serious ecological and social crises. The repercussions of climate change and biodiversity loss are starting to be felt, inequalities in income and wealth are growing, while global disparities between highincome and low-income countries persist and are sometimes intensifying. Demographic pressures of aging societies are starting to materialise and for the first time, life expectancy is declining in some high-income nations. Additionally, polarisation is causing deep social fissures, urban-rural divides and geo-political tension",
-   "description_kind": "excerpt (summary)"
+   "pages": 1,
+   "description": "WISE Horizons project page, from February 2024, for a report developing a theory of institutional change. The theory explains how narratives shape policies, governance and technical infrastructure (metrics, accounts and macroeconomic models). It uses this to examine why the economic growth narrative remains dominant in public policy and why new narratives have had limited success, and it synthesises guidance for choosing and developing metrics, accounts and models that fit a sustainable and inclusive wellbeing narrative. It ends with eight practical recommendations. The authors come from ZOE, ",
+   "description_kind": "claude summary"
   },
   {
    "id": "20-innovative-and-inpatient-care-facilities-for-the-elderly-",
@@ -965,35 +986,6 @@
    "full_text": true,
    "pages": 1,
    "description": "First-hand account from two ZOE staff of the UN Summit of the Future in New York in September 2024. It describes the Action Days and side events, where ZOE spoke about future generations in the EU, the new European Commissioner for Intergenerational Fairness and Beyond-GDP measurement. It welcomes the adoption of the Pact for the Future, with its 56 actions, and the Declaration on Future Generations, highlighting Action 53, the commitment to develop measures of progress that complement and go beyond GDP. It explains why multilateral governance matters for ZOE's EU-level work.",
-   "description_kind": "claude summary"
-  },
-  {
-   "id": "designing-the-european-competitiveness-fund-for-lasting-impa-2",
-   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
-   "title": "Designing the European Competitiveness Fund for lasting impact",
-   "authors": [
-    "ZOE Institute for Future-fit Economies"
-   ],
-   "year": 2026,
-   "type": "policy paper",
-   "language": "en",
-   "keywords": [
-    "European Competitiveness Fund",
-    "ECF",
-    "MFF 2028-2034",
-    "EU budget",
-    "industrial policy",
-    "clean transition",
-    "conditionalities",
-    "competitiveness",
-    "cleantech"
-   ],
-   "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
-   "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "Publisher's page for a six-page paper by ZOE, published with the Heinrich-Böll-Stiftung in July 2026, on the proposed €409 billion European Competitiveness Fund for the 2028-2034 EU budget. The paper warns that the fund risks embedding a short-term, cost-focused idea of competitiveness and sidelining the clean transition, leaving European industry exposed as global cleantech markets grow. It proposes concrete levers at strategic, technical and financial levels: a long-term definition of competitiveness, governance tied to a credible industrial strategy, robust horizontal and project-level cond",
    "description_kind": "claude summary"
   },
   {
@@ -4165,35 +4157,6 @@
    "pages": 6,
    "description": "The agenda of the new Commission displays the intention to adjust the concept of prosperity by focusing political action on sustainability and well-being. We have defined ten leverage points that can assist the pursuit of sustainable prosperity, through ensuring that ecological and social objectives hold the same weight as economic policy objectives. In doing so, the EU can lead the way in reducing the dependency of policymaking on economic growth. a . we Sustainable institute for Prosperity future-fit qn made in Europe economies The.window.of.opportunity.is now: Redefining prosperity to tackl",
    "description_kind": "excerpt (summary)"
-  },
-  {
-   "id": "tilting-the-scale-2",
-   "file": "tilting-the-scale.md",
-   "title": "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing",
-   "authors": [
-    "WISE Horizons project"
-   ],
-   "year": 2024,
-   "type": "theoretical framework",
-   "language": "en",
-   "keywords": [
-    "WISE Horizons",
-    "growth narrative",
-    "institutional change",
-    "narratives",
-    "sustainable and inclusive wellbeing",
-    "metrics",
-    "national accounts",
-    "macroeconomic models",
-    "Beyond GDP"
-   ],
-   "link": "https://wisehorizons.world/tilting-the-scale/",
-   "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "WISE Horizons project page, from February 2024, for a report developing a theory of institutional change. The theory explains how narratives shape policies, governance and technical infrastructure (metrics, accounts and macroeconomic models). It uses this to examine why the economic growth narrative remains dominant in public policy and why new narratives have had limited success, and it synthesises guidance for choosing and developing metrics, accounts and models that fit a sustainable and inclusive wellbeing narrative. It ends with eight practical recommendations. The authors come from ZOE, ",
-   "description_kind": "claude summary"
   },
   {
    "id": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a",

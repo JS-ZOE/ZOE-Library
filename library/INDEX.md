@@ -1,14 +1,14 @@
 # ZOE Institute library: catalog
 
-201 documents. Built 2026-12-11 13:35 UTC.
+199 documents. Built 2026-12-11 13:37 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## consistency-and-stability-analysis-of-models-of-a-monetary-g
-**Richters, Oliver; Siemoneit, Andreas (2016). Consistency and stability analysis of models of a monetary growth imperative.**
-- Added from website: 2026-12-10 | Full text: yes (16 pages)
-- Link: https://doi.org/10.1016/j.ecolecon.2017.01.017
-- Listed on: https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/ (document hosted by a partner website)
-- Excerpt (from the document's own summary, not a curated summary): Is fostering economic growth a question of political will or ‘unavoidable’ to maintain economic stability? It is disputed whether such ‘growth imperatives’ are located within the current monetary system, creating a conﬂict with sustainability. To examine the claim that compound interest causes the growth imperative, we present ﬁve post-Keynesian models and perform a stability analysis in the parameter space. A stationary state with zero net saving and investment can be reached with positive interest rates, if the parameter ‘consumption out of wealth’ is above a threshold that rises with the interest rate.
+**Unknown (2017). Consistency and stability analysis of models of a monetary growth imperative.**
+- Type: journal article | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
+- Link: https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/
+- Keywords: growth imperative, monetary system, interest, post-Keynesian models, stationary state, circuitist models, debt money, degrowth, stability analysis
+- Summary (written by Claude from the document): Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent growth imperative, and that any instability stems from agents' decisions.
 
 ## growth-miracle-or-endangered-development
 **Flechtner, Svenja (2017). Growth Miracle or Endangered Development? Vested Interests, Policy-Making, and Economic Development in the Dominican Republic.**
@@ -509,10 +509,9 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## a-review-of-macroeconomic-approaches-to-modelling
 **Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D. (2023). A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability.**
-- Type: project deliverable | Language: en | Added from website: 2026-12-10 | Full text: yes (84 pages)
+- Added from website: 2026-12-10 | Full text: yes (84 pages)
 - Link: https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/
 - Listed on: https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/ (document hosted by a partner website)
-- Keywords: macroeconomic modelling, wellbeing, inclusion, sustainability, WISE Horizons, model review, GDP-centric models, equilibrium models, inequality, environment
 - Excerpt (from the document's own summary, not a curated summary): In response to the urgent global challenges of climate change and rising inequality, the need to re-evaluate our traditional economic models and adopt new approaches focused on sustainability, wellbeing, and inclusion has become evident. The current economic paradigms, based on equilibrium thinking and GDP-centric measurements, have proven inadequate in addressing the intricate interplay between economic, social, and environmental dimensions. As we embark on a transformative journey towards a sustainable and equitable future, it is crucial to adopt diverse modelling approaches to provide policymakers and stakeholders with informed decision-making tools.
 
 ## beyond-growth-2023-conference-a-journal
@@ -904,7 +903,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Keywords: future generations, Network of Institutions and Leaders for Future Generations, NIFG, history of the movement, Ministry for the Future, Kim Stanley Robinson, intergenerational fairness
 - Summary (written by Claude from the document): Reflection from March 2024 by ZOE's Managing Director on the long history of the movement to care for future generations, accompanying ZOE's timeline of that history. She draws on her experience supporting the Network of Institutions and Leaders for Future Generations, a knowledge-sharing network of pioneering leaders and government bodies for which ZOE became the secretariat in 2023, and which Kim Stanley Robinson's novel "The Ministry for the Future" references. She asks how the movement will look back on 2024 in years to come.
 
-## tilting-the-scale-2
+## tilting-the-scale
 **WISE Horizons project (2024). Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing.**
 - Type: theoretical framework | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://wisehorizons.world/tilting-the-scale/
@@ -1096,7 +1095,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Keywords: Beyond GDP, wellbeing indicators, National Statistical Institutes, data harmonisation, data gaps, MERGE project, UN Pact for the Future, sustainable and inclusive wellbeing
 - Summary (written by Claude from the document): MERGE project deliverable (D5.1), led by ZOE, on data gaps and the lack of harmonisation in developing indicators for sustainable and inclusive wellbeing in the EU. Noting that no framework has displaced GDP and that efforts remain fragmented, it reports on interviews with experts from national statistical institutes in the EU and beyond, and on a stakeholder roundtable that validated the findings. It considers both top-down routes, such as the expert group requested by the UN Pact for the Future, and bottom-up routes building on national good practice, and explores pathways to greater coordination across Member States.
 
-## designing-the-european-competitiveness-fund-for-lasting-impa-2
+## designing-the-european-competitiveness-fund-for-lasting-impa
 **ZOE Institute for Future-fit Economies (2026). Designing the European Competitiveness Fund for lasting impact.**
 - Type: policy paper | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
 - Link: https://eu.boell.org/en/european-competitiveness-fund-lasting-impact
@@ -1277,13 +1276,6 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Keywords: Energieeinsparung, energy demand reduction, Energiesicherheit, Wohnen, Mobilität, sozial ausgewogene Politik, multi-level governance, Russian energy
 - Excerpt (from the document's own summary, not a curated summary): In diesem Papier wird das Potenzial nachfrageseitiger Politikmaßnahmen zur Gewährleistung der europäischen Energiesicherheit in den Sektoren Wohnen und Mobilität erläutert. Unser hier dargelegter Politik-Gestaltungsrahmen zeigt, wie diese Maßnahmen gestaltet werden sollten, um wirksam und sozial ausgewogen zu sein. Wir schlagen zusätzlich einen Multi-Level-Governance- Ansatz zur Koordinierung von Maßnahmen der EU und ihrer Mitgliedstaaten vor, die auf eine Verringerung der Energienachfrage abzielen. Auf diese Weise kann die Politik den Anstieg der Öl- und Gaspreise abfedern und die sozialen Auswirkungen der drohenden Energieknappheit in Europa abmildern.
 
-## designing-the-european-competitiveness-fund-for-lasting-impa
-**Unknown (n.d.). Designing the European Competitiveness Fund for lasting impact.**
-- Added from website: 2026-12-10 | Full text: yes (6 pages)
-- Link: https://eu.boell.org/en/european-competitiveness-fund-lasting-impact
-- Listed on: https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/ (document hosted by a partner website)
-- Excerpt (from the document's introduction, not a curated summary): Competitiveness has risen to the top of the EU’s policy agenda in recent years, with the Draghi report providing the most systematic diagnosis of Europe’s structural economic weaknesses and investment shortfalls vis-à-vis its major global competitors.1 The European Competitiveness Fund (ECF), proposed by the European Commission in July 2025 as the centrepiece of the 2028–2034 Multiannual Financial Framework (MFF), is one of the EU’s main industrial policy responses. The proposal is currently tabled in the European Parliament, in which the Committee on Industry, Research and Energy (ITRE) is responsible for producing a final parliament position.
-
 ## eu-blueprint-basic-services
 **Unknown (n.d.). An EU Blueprint for Basic Services.**
 - Type: policy brief | Language: en | Added from website: 2026-12-10 | Full text: yes (2 pages)
@@ -1386,13 +1378,6 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Link: https://zoe-institut.de/en/publication/history-caring-future-generations/
 - Keywords: future generations, history, intergenerational solidarity, indigenous traditions, sustainable development, Stockholm Conference 1972, SDGs, youth climate activism, governance for future generations
 - Summary (written by Claude from the document): Publication page for ZOE's timeline of the movement to care for future generations, from ancient and indigenous traditions to the present. It identifies distinct waves: the mainstreaming of sustainable development from the 1972 Stockholm Conference to 2000; institutional recognition of future generations from 2000 to 2017, including the SDGs and dedicated roles; a youth-led surge in climate activism from 2018 to 2020; and, since 2020, the operationalising of governance structures for future generations in law and policy. It also looks ahead to the movement's next wave.
-
-## tilting-the-scale
-**Unknown (n.d.). Tilting the Scale.**
-- Added from website: 2026-12-10 | Full text: yes (105 pages)
-- Link: https://wisehorizons.world/tilting-the-scale/
-- Listed on: https://zoe-institut.de/en/publication/tilting-the-scale/ (document hosted by a partner website)
-- Excerpt (from the document's own summary, not a curated summary): The Need for a New Narrative Societies around the world are facing serious ecological and social crises. The repercussions of climate change and biodiversity loss are starting to be felt, inequalities in income and wealth are growing, while global disparities between highincome and low-income countries persist and are sometimes intensifying. Demographic pressures of aging societies are starting to materialise and for the first time, life expectancy is declining in some high-income nations. Additionally, polarisation is causing deep social fissures, urban-rural divides and geo-political tensions are mounting. Some characterise this period as an era of “polycrisis”.
 
 ## untapping-regional-potential-zoe-institute
 **Unknown (n.d.). Untapping regional potential: the key to a Europe-wide industrial modernisation.**

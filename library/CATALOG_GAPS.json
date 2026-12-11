@@ -1,25 +1,6 @@
 {
- "built": "2026-12-11 13:35 UTC",
+ "built": "2026-12-11 13:37 UTC",
  "documents": [
-  {
-   "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
-   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.pdf",
-   "priority": 2,
-   "missing": [
-    "summary (only an excerpt from its introduction is shown)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "Designing the European Competitiveness Fund for lasting impact",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
-   "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
-   "has_text": true
-  },
   {
    "id": "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0",
    "file": "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0.md",
@@ -59,18 +40,19 @@
   },
   {
    "id": "a-review-of-macroeconomic-approaches-to-modelling",
-   "file": "a-review-of-macroeconomic-approaches-to-modelling.pdf",
+   "file": "a-review-of-macroeconomic-approaches-to-modelling.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)"
+    "summary (an excerpt from its own summary is shown meanwhile)",
+    "type"
    ],
    "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
    "authors": [
     "Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D."
    ],
    "year": 2023,
-   "type": "project deliverable",
-   "language": "en",
+   "type": null,
+   "language": null,
    "link": "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/",
    "listed_on": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
    "has_text": true
@@ -133,25 +115,6 @@
    "language": "en",
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/By-disaster-or-by-design.pdf",
    "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
-   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.pdf",
-   "priority": 3,
-   "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
-   ],
-   "title": "Consistency and stability analysis of models of a monetary growth imperative",
-   "authors": [
-    "Richters, Oliver; Siemoneit, Andreas"
-   ],
-   "year": 2016,
-   "type": null,
-   "language": null,
-   "link": "https://doi.org/10.1016/j.ecolecon.2017.01.017",
-   "listed_on": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
    "has_text": true
   },
   {
@@ -734,7 +697,7 @@
   },
   {
    "id": "the-contested-concept-of-growth-imperatives",
-   "file": "The contested concept of growth imperatives.pdf",
+   "file": "The contested concept of growth imperatives.md",
    "priority": 3,
    "missing": [
     "summary (an excerpt from its own summary is shown meanwhile)",
@@ -789,25 +752,6 @@
    "language": "en",
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/ThesisPaper_PolicyLab_final.pdf",
    "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "tilting-the-scale",
-   "file": "tilting-the-scale.pdf",
-   "priority": 3,
-   "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "Tilting the Scale",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": "https://wisehorizons.world/tilting-the-scale/",
-   "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
    "has_text": true
   },
   {
