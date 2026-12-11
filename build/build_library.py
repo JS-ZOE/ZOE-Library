@@ -448,6 +448,10 @@ def main():
         (LIB / "summaries").mkdir(exist_ok=True)
         for f in summary_files:
             shutil.copy(f, LIB / "summaries" / f.name)
+    style = ROOT / "skill-template" / "style-guide.md"
+    if style.exists():     # read live by the skill, so edits apply without re-uploading it
+        shutil.copy(style, LIB / "STYLE.md")
+        print("House style guide published.")
     n_cases = copy_use_cases()
     if n_cases:
         print(f"{n_cases} use cases published.")
