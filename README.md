@@ -18,6 +18,12 @@ You need a Claude account. It takes about two minutes.
 2. **Turn on code execution in Claude.** Go to **Settings → Capabilities** and switch on **Code execution and file creation** (in newer versions it's called **Create and edit files**). Skills need it.
 3. **Add the skill.** Go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the file you downloaded.
 
+**Or let Claude fetch it for you.** In a Claude chat, paste:
+
+> Download `zoe-library.zip` from the latest release of https://github.com/JS-ZOE/ZOE-Library and give it to me as a skill file I can save.
+
+Claude hands you the file. Depending on your app, its card may have a button to save it as a skill straight away; otherwise download it and do step 3. This needs code execution (step 2) and a network setting that lets Claude reach GitHub. If Claude can't reach GitHub, use steps 1 to 3. Make sure it uses the release file: a skill Claude builds from the repository's folders won't work.
+
 That's it. Ask a question about a topic ZOE works on, or say "check the ZOE library for…". To check it's working, ask: *"What can the ZOE library skill do?"*
 
 **Do I need to download it again when new documents arrive?** No. The skill fetches the latest library each time it runs. You only need a new download when the skill's own instructions change, which the release notes say.
