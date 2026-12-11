@@ -1,132 +1,6 @@
 {
- "built": "2026-12-11 14:02 UTC",
+ "built": "2026-12-11 14:04 UTC",
  "documents": [
-  {
-   "id": "the-contested-concept-of-growth-imperatives",
-   "file": "The contested concept of growth imperatives.md",
-   "title": "The contested concept of growth imperatives",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "keywords": [],
-   "link": null,
-   "listed_on": null,
-   "added": "2026-12-11",
-   "full_text": true,
-   "pages": 18,
-   "description": "Economic growth has become a prominent political goal worldwide, despite its severe conﬂicts with ecological sustainability. Are ‘growth policies’ only a question of political or individual will, or do ‘growth imperatives’ exist that make them ‘inescapable’? We structure the debate along two dimensions: (a) degree of coerciveness between free will and coercion, and (b) types of agents aﬀected. Carefully derived micro level deﬁnitions of ‘social coercion’ and ‘growth imperative’ are used to discuss several mechanisms which are suspected to make economic growth necessary for ﬁrms, households, an",
-   "description_kind": "excerpt (summary)"
-  },
-  {
-   "id": "a-review-of-macroeconomic-approaches-to-modelling",
-   "file": "a-review-of-macroeconomic-approaches-to-modelling.md",
-   "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
-   "authors": [
-    "Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D."
-   ],
-   "year": 2023,
-   "type": null,
-   "language": null,
-   "keywords": [],
-   "link": "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/",
-   "listed_on": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 84,
-   "description": "In response to the urgent global challenges of climate change and rising inequality, the need to re-evaluate our traditional economic models and adopt new approaches focused on sustainability, wellbeing, and inclusion has become evident. The current economic paradigms, based on equilibrium thinking and GDP-centric measurements, have proven inadequate in addressing the intricate interplay between economic, social, and environmental dimensions. As we embark on a transformative journey towards a sustainable and equitable future, it is crucial to adopt diverse modelling approaches to provide polic",
-   "description_kind": "excerpt (summary)"
-  },
-  {
-   "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
-   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
-   "title": "Consistency and stability analysis of models of a monetary growth imperative",
-   "authors": [
-    "Richters, Oliver",
-    "Siemoneit, Andreas"
-   ],
-   "year": 2017,
-   "type": "journal article",
-   "language": "en",
-   "keywords": [
-    "growth imperative",
-    "monetary system",
-    "interest",
-    "post-Keynesian models",
-    "stationary state",
-    "circuitist models",
-    "debt money",
-    "degrowth",
-    "stability analysis"
-   ],
-   "link": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
-   "listed_on": null,
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent gr",
-   "description_kind": "claude summary"
-  },
-  {
-   "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
-   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
-   "title": "Designing the European Competitiveness Fund for lasting impact",
-   "authors": [
-    "Bertram, Lukas",
-    "Schneider, Jannis",
-    "Dil, Willem"
-   ],
-   "year": 2026,
-   "type": "policy paper",
-   "language": "en",
-   "keywords": [
-    "European Competitiveness Fund",
-    "ECF",
-    "MFF 2028-2034",
-    "EU budget",
-    "industrial policy",
-    "clean transition",
-    "conditionalities",
-    "competitiveness",
-    "cleantech"
-   ],
-   "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
-   "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "Publisher's page for a six-page paper by ZOE, published with the Heinrich-Böll-Stiftung in July 2026, on the proposed €409 billion European Competitiveness Fund for the 2028-2034 EU budget. The paper warns that the fund risks embedding a short-term, cost-focused idea of competitiveness and sidelining the clean transition, leaving European industry exposed as global cleantech markets grow. It proposes concrete levers at strategic, technical and financial levels: a long-term definition of competitiveness, governance tied to a credible industrial strategy, robust horizontal and project-level cond",
-   "description_kind": "claude summary"
-  },
-  {
-   "id": "tilting-the-scale",
-   "file": "tilting-the-scale.md",
-   "title": "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing",
-   "authors": [
-    "WISE Horizons project"
-   ],
-   "year": 2024,
-   "type": "theoretical framework",
-   "language": "en",
-   "keywords": [
-    "WISE Horizons",
-    "growth narrative",
-    "institutional change",
-    "narratives",
-    "sustainable and inclusive wellbeing",
-    "metrics",
-    "national accounts",
-    "macroeconomic models",
-    "Beyond GDP"
-   ],
-   "link": "https://wisehorizons.world/tilting-the-scale/",
-   "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
-   "added": "2026-12-10",
-   "full_text": true,
-   "pages": 1,
-   "description": "WISE Horizons project page, from February 2024, for a report developing a theory of institutional change. The theory explains how narratives shape policies, governance and technical infrastructure (metrics, accounts and macroeconomic models). It uses this to examine why the economic growth narrative remains dominant in public policy and why new narratives have had limited success, and it synthesises guidance for choosing and developing metrics, accounts and models that fit a sustainable and inclusive wellbeing narrative. It ends with eight practical recommendations. The authors come from ZOE, ",
-   "description_kind": "claude summary"
-  },
   {
    "id": "20-innovative-and-inpatient-care-facilities-for-the-elderly-",
    "file": "20-innovative-and-inpatient-care-facilities-for-the-elderly-are-projec.md",
@@ -713,6 +587,36 @@
    "description_kind": "claude summary"
   },
   {
+   "id": "consistency-and-stability-analysis-of-models-of-a-monetary-g",
+   "file": "consistency-and-stability-analysis-of-models-of-a-monetary-growth-impe.md",
+   "title": "Consistency and stability analysis of models of a monetary growth imperative",
+   "authors": [
+    "Richters, Oliver",
+    "Siemoneit, Andreas"
+   ],
+   "year": 2017,
+   "type": "journal article",
+   "language": "en",
+   "keywords": [
+    "growth imperative",
+    "monetary system",
+    "interest",
+    "post-Keynesian models",
+    "stationary state",
+    "circuitist models",
+    "debt money",
+    "degrowth",
+    "stability analysis"
+   ],
+   "link": "https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/",
+   "listed_on": null,
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 16,
+   "description": "Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent gr",
+   "description_kind": "claude summary"
+  },
+  {
    "id": "d1-3-meta-synthesis-pdf",
    "file": "d1-3-meta-synthesis-pdf.md",
    "title": "A Synthesis of Models, Metrics, and Policies for a Sustainable and Inclusive Wellbeing Future?",
@@ -991,6 +895,37 @@
    "full_text": true,
    "pages": 1,
    "description": "First-hand account from two ZOE staff of the UN Summit of the Future in New York in September 2024. It describes the Action Days and side events, where ZOE spoke about future generations in the EU, the new European Commissioner for Intergenerational Fairness and Beyond-GDP measurement. It welcomes the adoption of the Pact for the Future, with its 56 actions, and the Declaration on Future Generations, highlighting Action 53, the commitment to develop measures of progress that complement and go beyond GDP. It explains why multilateral governance matters for ZOE's EU-level work.",
+   "description_kind": "claude summary"
+  },
+  {
+   "id": "designing-the-european-competitiveness-fund-for-lasting-impa",
+   "file": "designing-the-european-competitiveness-fund-for-lasting-impact.md",
+   "title": "Designing the European Competitiveness Fund for lasting impact",
+   "authors": [
+    "Bertram, Lukas",
+    "Schneider, Jannis",
+    "Dil, Willem"
+   ],
+   "year": 2026,
+   "type": "policy paper",
+   "language": "en",
+   "keywords": [
+    "European Competitiveness Fund",
+    "ECF",
+    "MFF 2028-2034",
+    "EU budget",
+    "industrial policy",
+    "clean transition",
+    "conditionalities",
+    "competitiveness",
+    "cleantech"
+   ],
+   "link": "https://eu.boell.org/en/european-competitiveness-fund-lasting-impact",
+   "listed_on": "https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 6,
+   "description": "Publisher's page for a six-page paper by ZOE, published with the Heinrich-Böll-Stiftung in July 2026, on the proposed €409 billion European Competitiveness Fund for the 2028-2034 EU budget. The paper warns that the fund risks embedding a short-term, cost-focused idea of competitiveness and sidelining the clean transition, leaving European industry exposed as global cleantech markets grow. It proposes concrete levers at strategic, technical and financial levels: a long-term definition of competitiveness, governance tied to a credible industrial strategy, robust horizontal and project-level cond",
    "description_kind": "claude summary"
   },
   {
@@ -3959,7 +3894,7 @@
    "listed_on": null,
    "added": "2026-12-10",
    "full_text": true,
-   "pages": 1,
+   "pages": 18,
    "description": "Discussion paper from November 2018 (abstract page), an earlier version of the later journal article \"Growth imperatives: Substantiating a contested concept\". It asks whether growth policies reflect political will or real \"growth imperatives\", and structures the debate by degree of coercion and type of agent. It identifies technological innovation as forcing net investment and a self-reinforcing push for efficiency, argues that new technologies' competitive advantage often rests on resource use that violates the meritocratic principle, and explains states' pursuit of growth through the dilemma",
    "description_kind": "claude summary"
   },
@@ -4194,6 +4129,35 @@
    "pages": 6,
    "description": "The agenda of the new Commission displays the intention to adjust the concept of prosperity by focusing political action on sustainability and well-being. We have defined ten leverage points that can assist the pursuit of sustainable prosperity, through ensuring that ecological and social objectives hold the same weight as economic policy objectives. In doing so, the EU can lead the way in reducing the dependency of policymaking on economic growth. a . we Sustainable institute for Prosperity future-fit qn made in Europe economies The.window.of.opportunity.is now: Redefining prosperity to tackl",
    "description_kind": "excerpt (summary)"
+  },
+  {
+   "id": "tilting-the-scale",
+   "file": "tilting-the-scale.md",
+   "title": "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing",
+   "authors": [
+    "WISE Horizons project"
+   ],
+   "year": 2024,
+   "type": "theoretical framework",
+   "language": "en",
+   "keywords": [
+    "WISE Horizons",
+    "growth narrative",
+    "institutional change",
+    "narratives",
+    "sustainable and inclusive wellbeing",
+    "metrics",
+    "national accounts",
+    "macroeconomic models",
+    "Beyond GDP"
+   ],
+   "link": "https://wisehorizons.world/tilting-the-scale/",
+   "listed_on": "https://zoe-institut.de/en/publication/tilting-the-scale/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 105,
+   "description": "WISE Horizons project page, from February 2024, for a report developing a theory of institutional change. The theory explains how narratives shape policies, governance and technical infrastructure (metrics, accounts and macroeconomic models). It uses this to examine why the economic growth narrative remains dominant in public policy and why new narratives have had limited success, and it synthesises guidance for choosing and developing metrics, accounts and models that fit a sustainable and inclusive wellbeing narrative. It ends with eight practical recommendations. The authors come from ZOE, ",
+   "description_kind": "claude summary"
   },
   {
    "id": "towards-a-sustainable-europe-zoe-institute-launches-one-of-a",
@@ -5767,6 +5731,39 @@
    "full_text": true,
    "pages": 120,
    "description": "Building a resilient economy Content ↑ Executive Summary In 2020, the world’s governments acted at an impressive scale and speed to mobilise resources in response to COVID-19. By April, they had collectively assigned US $ 9 trillion to buffer against the economic impacts of the pandemic. In the UK alone, € 176.7 billion were made available as an immediate fiscal response. As these eye-watering sums illustrate (and those associated with the banking crash in 2008 reinforce), dealing with a crisis is very costly, in economic terms as well as regarding social impacts.",
+   "description_kind": "excerpt (summary)"
+  },
+  {
+   "id": "a-review-of-macroeconomic-approaches-to-modelling",
+   "file": "a-review-of-macroeconomic-approaches-to-modelling.md",
+   "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
+   "authors": [
+    "Wiebe, K.S.",
+    "Aponte, F.R.",
+    "Kaufmann, R.",
+    "Lampropoulos, D."
+   ],
+   "year": 2023,
+   "type": "project deliverable",
+   "language": "en",
+   "keywords": [
+    "macroeconomic modelling",
+    "wellbeing",
+    "inclusion",
+    "sustainability",
+    "WISE Horizons",
+    "model review",
+    "GDP-centric models",
+    "equilibrium models",
+    "inequality",
+    "environment"
+   ],
+   "link": "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/",
+   "listed_on": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
+   "added": "2026-12-10",
+   "full_text": true,
+   "pages": 84,
+   "description": "In response to the urgent global challenges of climate change and rising inequality, the need to re-evaluate our traditional economic models and adopt new approaches focused on sustainability, wellbeing, and inclusion has become evident. The current economic paradigms, based on equilibrium thinking and GDP-centric measurements, have proven inadequate in addressing the intricate interplay between economic, social, and environmental dimensions. As we embark on a transformative journey towards a sustainable and equitable future, it is crucial to adopt diverse modelling approaches to provide polic",
    "description_kind": "excerpt (summary)"
   }
  ]

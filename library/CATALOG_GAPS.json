@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 14:02 UTC",
+ "built": "2026-12-11 14:04 UTC",
  "documents": [
   {
    "id": "2021-06-17-texte-96-2021-internationale-verteilungseffekte-0",
@@ -43,16 +43,18 @@
    "file": "a-review-of-macroeconomic-approaches-to-modelling.md",
    "priority": 3,
    "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "type"
+    "summary (an excerpt from its own summary is shown meanwhile)"
    ],
    "title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability",
    "authors": [
-    "Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D."
+    "Wiebe, K.S.",
+    "Aponte, F.R.",
+    "Kaufmann, R.",
+    "Lampropoulos, D."
    ],
    "year": 2023,
-   "type": null,
-   "language": null,
+   "type": "project deliverable",
+   "language": "en",
    "link": "https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/",
    "listed_on": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
    "has_text": true
@@ -692,25 +694,6 @@
    "type": "proposal",
    "language": "en",
    "link": "https://zoe-institut.de/wp-content/uploads/2023/09/Sustainability-linked-Fiscal-Leeway-1.pdf",
-   "listed_on": null,
-   "has_text": true
-  },
-  {
-   "id": "the-contested-concept-of-growth-imperatives",
-   "file": "The contested concept of growth imperatives.md",
-   "priority": 3,
-   "missing": [
-    "summary (an excerpt from its own summary is shown meanwhile)",
-    "year",
-    "authors (or issuing organisation)",
-    "type"
-   ],
-   "title": "The contested concept of growth imperatives",
-   "authors": [],
-   "year": null,
-   "type": null,
-   "language": null,
-   "link": null,
    "listed_on": null,
    "has_text": true
   },

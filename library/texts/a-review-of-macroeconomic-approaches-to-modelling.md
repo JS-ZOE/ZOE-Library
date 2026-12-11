@@ -1,7 +1,7 @@
 ---
 id: "a-review-of-macroeconomic-approaches-to-modelling"
 title: "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability"
-authors: "Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D."
+authors: "Wiebe, K.S.; Aponte, F.R.; Kaufmann, R.; Lampropoulos, D."
 year: "2023"
 source_file: "a-review-of-macroeconomic-approaches-to-modelling.md"
 pages: "84"

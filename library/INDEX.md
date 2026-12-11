@@ -1,11 +1,11 @@
 # ZOE Institute library: catalog
 
-199 documents. Built 2026-12-11 14:02 UTC.
+198 documents. Built 2026-12-11 14:04 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## consistency-and-stability-analysis-of-models-of-a-monetary-g
 **Richters, Oliver; Siemoneit, Andreas (2017). Consistency and stability analysis of models of a monetary growth imperative.**
-- Type: journal article | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: journal article | Language: en | Added from website: 2026-12-10 | Full text: yes (16 pages)
 - Link: https://zoe-institut.de/en/publication/consistency-and-stability-analysis-of-models-of-a-monetary-growth-imperative/
 - Keywords: growth imperative, monetary system, interest, post-Keynesian models, stationary state, circuitist models, debt money, degrowth, stability analysis
 - Summary (written by Claude from the document): Journal article (abstract page) testing the claim that an interest-bearing, debt-based monetary system forces economies to grow. Using five post-Keynesian models and a stability analysis in the parameter space, it shows that a stationary state with zero net saving and investment is possible with positive interest rates, provided consumption out of wealth is above a threshold that rises with the interest rate. It argues that circuitist models claiming banks' retained profits create a growth imperative are inconsistent in their accounting. It concludes that the monetary system has no inherent growth imperative, and that any instability stems from agents' decisions.
@@ -61,7 +61,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## the-contested-concept-of-growth-imperatives-technology-and-t
 **Richters, Oliver; Siemoneit, Andreas (2018). The contested concept of growth imperatives: Technology and the fear of stagnation.**
-- Type: discussion paper | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: discussion paper | Language: en | Added from website: 2026-12-10 | Full text: yes (18 pages)
 - Link: https://zoe-institut.de/en/publication/the-contested-concept-of-growth-imperatives-technology-and-the-fear-of-stagnation/
 - Keywords: growth imperatives, social coercion, technological innovation, efficiency, technological unemployment, meritocratic principle, resource consumption, economic rents
 - Summary (written by Claude from the document): Discussion paper from November 2018 (abstract page), an earlier version of the later journal article "Growth imperatives: Substantiating a contested concept". It asks whether growth policies reflect political will or real "growth imperatives", and structures the debate by degree of coercion and type of agent. It identifies technological innovation as forcing net investment and a self-reinforcing push for efficiency, argues that new technologies' competitive advantage often rests on resource use that violates the meritocratic principle, and explains states' pursuit of growth through the dilemma between technological unemployment and the need for high employment. It proposes market-compliant institutions to limit resource use and redistribute economic rents.
@@ -508,10 +508,11 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Summary (written by Claude from the document): Policy brief from March 2023 responding to the Commission's Green Deal Industrial Plan, Net-Zero Industry Act and crisis state aid framework. It notes McKinsey's estimate of €933 billion of additional investment a year to reach net zero, but takes seriously the risks of badly designed industrial policy: propping up unproductive firms, profit capture, regional inequality and inefficiency. It proposes five principles: use industrial policy to foster cohesion (Germany, with 27% of EU industrial production, received 54% of approved state aid), combine incentives with conditions ("carrots and sticks"), use EU-level funding, involve multiple stakeholders, and share both risks and future profits between the public and private sectors.
 
 ## a-review-of-macroeconomic-approaches-to-modelling
-**Wiebe, K.S., Aponte, F.R., Kaufmann, R., Lampropoulos, D. (2023). A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability.**
-- Added from website: 2026-12-10 | Full text: yes (84 pages)
+**Wiebe, K.S.; Aponte, F.R.; Kaufmann, R.; Lampropoulos, D. (2023). A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability.**
+- Type: project deliverable | Language: en | Added from website: 2026-12-10 | Full text: yes (84 pages)
 - Link: https://wisehorizons.world/a-review-of-macroeconomic-approaches-to-modelling-wellbeing-inclusion-and-sustainability/
 - Listed on: https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/ (document hosted by a partner website)
+- Keywords: macroeconomic modelling, wellbeing, inclusion, sustainability, WISE Horizons, model review, GDP-centric models, equilibrium models, inequality, environment
 - Excerpt (from the document's own summary, not a curated summary): In response to the urgent global challenges of climate change and rising inequality, the need to re-evaluate our traditional economic models and adopt new approaches focused on sustainability, wellbeing, and inclusion has become evident. The current economic paradigms, based on equilibrium thinking and GDP-centric measurements, have proven inadequate in addressing the intricate interplay between economic, social, and environmental dimensions. As we embark on a transformative journey towards a sustainable and equitable future, it is crucial to adopt diverse modelling approaches to provide policymakers and stakeholders with informed decision-making tools.
 
 ## beyond-growth-2023-conference-a-journal
@@ -905,7 +906,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## tilting-the-scale
 **WISE Horizons project (2024). Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing.**
-- Type: theoretical framework | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: theoretical framework | Language: en | Added from website: 2026-12-10 | Full text: yes (105 pages)
 - Link: https://wisehorizons.world/tilting-the-scale/
 - Listed on: https://zoe-institut.de/en/publication/tilting-the-scale/ (document hosted by a partner website)
 - Keywords: WISE Horizons, growth narrative, institutional change, narratives, sustainable and inclusive wellbeing, metrics, national accounts, macroeconomic models, Beyond GDP
@@ -1097,7 +1098,7 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 
 ## designing-the-european-competitiveness-fund-for-lasting-impa
 **Bertram, Lukas; Schneider, Jannis; Dil, Willem (2026). Designing the European Competitiveness Fund for lasting impact.**
-- Type: policy paper | Language: en | Added from website: 2026-12-10 | Full text: yes (1 page)
+- Type: policy paper | Language: en | Added from website: 2026-12-10 | Full text: yes (6 pages)
 - Link: https://eu.boell.org/en/european-competitiveness-fund-lasting-impact
 - Listed on: https://zoe-institut.de/en/publication/designing-the-european-competitiveness-fund-for-lasting-impact/ (document hosted by a partner website)
 - Keywords: European Competitiveness Fund, ECF, MFF 2028-2034, EU budget, industrial policy, clean transition, conditionalities, competitiveness, cleantech
@@ -1366,11 +1367,6 @@ Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers)
 - Link: https://zoe-institut.de/wp-content/uploads/2025/03/standing-citizen-panels.pdf
 - Keywords: Standing Citizen Panels, citizen participation, European Citizen Panels, deliberative democracy, policy cycle, evidence-informed policymaking, EU governance
 - Excerpt (from the document's own summary, not a curated summary): European Citizen Panels are a valuable EU initiative to get citizen input on broad themes, but they remain occasional and detached from the policy cycle. Standing Citizen Panels (SCPs) would bridge this gap by integrating citizen input directly into the preparation of key politically sensitive policy proposals. These annually established panels would ensure that policymaking is more inclusive, responsive, and reflective of public concerns. By embedding citizen participation into the policy cycle, Standing Citizen Panels could enhance the legitimacy and effectiveness of EU decision-making. Figure 1 | An illustration of the EU policy cycle including Standing Citizen Panels.
-
-## the-contested-concept-of-growth-imperatives
-**Unknown (n.d.). The contested concept of growth imperatives.**
-- Full text: yes (18 pages)
-- Excerpt (from the document's own summary, not a curated summary): Economic growth has become a prominent political goal worldwide, despite its severe conﬂicts with ecological sustainability. Are ‘growth policies’ only a question of political or individual will, or do ‘growth imperatives’ exist that make them ‘inescapable’? We structure the debate along two dimensions: (a) degree of coerciveness between free will and coercion, and (b) types of agents aﬀected. Carefully derived micro level deﬁnitions of ‘social coercion’ and ‘growth imperative’ are used to discuss several mechanisms which are suspected to make economic growth necessary for ﬁrms, households, and nation states.
 
 ## the-history-of-caring-for-future-generations
 **Kormann da Silva, Nicole; Gater, Francesca (n.d.). The history of caring for Future Generations.**

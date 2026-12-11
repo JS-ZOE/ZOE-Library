@@ -1,6 +1,6 @@
 # Catalogue gaps in ZOE Institute library
 
-Updated 2026-12-11 14:02 UTC. 79 documents have missing or weak catalogue information.
+Updated 2026-12-11 14:04 UTC. 78 documents have missing or weak catalogue information.
 
 ## Filling the next batch
 
@@ -13,13 +13,13 @@ Entries you write yourself in `catalog.yaml` always take precedence.
 
 Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and follow the catalogue-batch instructions in skill-template/SKILL.md.tmpl.*
 
-## No summary; own-summary excerpt shown (68)
+## No summary; own-summary excerpt shown (67)
 
 | Document | Missing |
 |---|---|
 | Internationale Verteilungseffekte von Ressourceneffizienz (`2021-06-17-texte-96-2021-internationale-verteilungseffekte-0.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | A European Agenda to Navigate Uncertain Times: How to Steer the EU Towards Wellbeing for All, Now and in the Future (`a-20european-20agenda-20to-20navigate-20uncertain-20times.md`) | summary (an excerpt from its own summary is shown meanwhile); year |
-| A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability (`a-review-of-macroeconomic-approaches-to-modelling.md`) | summary (an excerpt from its own summary is shown meanwhile); type |
+| A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability (`a-review-of-macroeconomic-approaches-to-modelling.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Building back better? (`building-back-better-economic-resilience-rrf.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Building Our Common Future (`building-our-common-future-zoe-report-2022.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | By Disaster or by Design? (this policy brief) (`by-disaster-or-by-design.md`) | summary (an excerpt from its own summary is shown meanwhile) |
@@ -53,7 +53,6 @@ Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and
 | Standing Citizen Panels: A proposal for a new citizen participation method for evidence-informed policymaking in the EU (`standing-citizen-panels.md`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation) |
 | Strategic use of European Preference Criteria (Strategic Use of European Preference Criteria) (`strategic-use-european-preference-criteria-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Linking EU fiscal rules to climate targets (original proposal to make the granting of additional fiscal leeway dependent on the achievement of green targets.) (`sustainability-linked-fiscal-leeway-1.md`) | summary (an excerpt from its own summary is shown meanwhile) |
-| The contested concept of growth imperatives (`The contested concept of growth imperatives.md`) | summary (an excerpt from its own summary is shown meanwhile); year; authors (or issuing organisation); type |
 | Sustainable Prosperity made in Europe: Ten leverage points to focus European economic policymaking on well-being and sustainability (`thesispaper-policylab-191129.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | Sustainable Prosperity made in Europe: Ten leverage points to focus European economic policymaking on well-being and sustainability (`thesispaper-policylab-final.md`) | summary (an excerpt from its own summary is shown meanwhile) |
 | A Unified Industrial Strategy for the EU: Industrial policy recommendations to promote decarbonisation, competitiveness and cohesion (`unified-industrial-strategy-for-the-eu.md`) | summary (an excerpt from its own summary is shown meanwhile); authors (or issuing organisation) |
