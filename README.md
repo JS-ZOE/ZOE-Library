@@ -15,7 +15,7 @@ The library updates itself every week from the ZOE website, so you never need to
 You need a Claude account. It takes about two minutes.
 
 1. **Download the skill.** Open the [latest release](../../releases/latest) and download **`zoe-library.zip`**. Don't unzip it.
-2. **Turn on code execution in Claude.** Go to **Settings → Capabilities** and switch on **Code execution and file creation** (in newer versions it's called **Create and edit files**). Skills need it.
+2. **Turn on code execution in Claude.** Go to **Settings → Capabilities** and switch on **Code execution and file creation** (in newer versions it's called **Create and edit files**). Skills need it. The skill also has to reach GitHub, where the library lives: if that page has a network access or allowed-domains setting, allow `github.com`.
 3. **Add the skill.** Go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the file you downloaded.
 
 **Or let Claude fetch it for you.** In a Claude chat, paste:
@@ -28,7 +28,7 @@ That's it. Ask a question about a topic ZOE works on, or say "check the ZOE libr
 
 **Do I need to download it again when new documents arrive?** No. The skill fetches the latest library each time it runs. You only need a new download when the skill's own instructions change, which the release notes say.
 
-**What does the skill send where?** Nothing. It downloads the public texts in this repository and reads them inside your Claude session.
+**What does the skill send where?** Nothing. It downloads the public texts in this repository and reads them inside your Claude session. It needs to reach GitHub to do that: if it can't, it tells you so rather than answering from an older copy.
 
 ---
 
@@ -116,9 +116,9 @@ Ask directly: "check the ZOE library for…". Also make sure the skill is switch
 </details>
 
 <details>
-<summary><b>Claude says it used the "bundled snapshot"</b></summary>
+<summary><b>Claude says the library couldn't be reached</b></summary>
 
-It couldn't reach GitHub from that Claude account, usually because of network settings for code execution. The answer is still valid but may miss the newest documents. Allowing `github.com` in those settings fixes it.
+The skill keeps no copy of the library, so it only answers from the current version on GitHub. If that Claude account can't reach GitHub, the skill says so instead of answering. That is usually down to the network settings for code execution: under **Settings → Capabilities**, allow network access or add `github.com` to the allowed domains. On Team and Enterprise plans an admin may have to do this.
 </details>
 
 <details>
@@ -142,7 +142,7 @@ GitHub pauses scheduled runs in repositories with no activity for 60 days and se
 <details>
 <summary><b>The skill file won't upload to Claude</b></summary>
 
-Make sure you're uploading the `.zip` from the release without unzipping it. If it's too large, set `bundle_fulltext: false` in `library.yaml`; the skill then reads the texts from GitHub only.
+Make sure you're uploading the `.zip` from the release without unzipping it. The skill holds only its instructions and scripts (the library itself is read from GitHub), so it stays far below claude.ai's limits.
 </details>
 
 ### Rights
@@ -184,9 +184,9 @@ This repository is public, so anyone can download its contents. From website PDF
 | `sources` | Websites to check weekly. Per website: `url` (the list page), `max_depth` (how many clicks deep), `follow` (which links to open), `include` (which PDFs to keep), `pages` (pages to save as text, like news posts), `partner_documents` (also fetch documents linked on partner sites), `pages_if_no_pdf` (keep a summary page when no document is found), `exclude`, `max_pages` |
 | `partner_skip` | Partner links never to fetch, e.g. `doi.org` |
 | `keep_website_pdfs` | `false` stores only extracted text (default); `true` also stores the PDF files |
+| `keep_uploaded_pdfs` | `false` turns PDFs you upload by hand into text files and removes the PDF (default); `true` keeps them |
 | `request_delay_seconds` | Pause between requests to a website, to be polite |
 | `summary_model` | Only used if an Anthropic API key is set (optional; see below) |
-| `bundle_fulltext` | Whether the skill file includes the texts as a fallback |
 </details>
 
 <details>
@@ -200,7 +200,7 @@ Catalogue batches in chat cost nothing extra. If you'd rather have every new doc
 
 - `build/fetch_sources.py` crawls the configured pages. It respects robots.txt and waits between requests. It only opens pages it hasn't seen before and records what it has seen in `sources-state.json`. It follows partner links from pages without their own PDF, extracts text page by page, and runs OCR (Tesseract) on scans. Failures are listed in `MANUAL_UPLOADS_NEEDED.md` and fail the run once, to send an email.
 - `build/build_library.py` merges the metadata from `catalog.yaml`, the `summaries*.yaml` files, the crawl state and automatic extraction. It writes `library/` (`INDEX.md`, `catalog.json`, `texts/*.md` with `=== page N ===` markers, `CATALOG_GAPS.json`, `use-cases/`) and packages the skill in `dist/`.
-- The skill does a sparse, blob-less `git clone` of `library/` only, so it never downloads the documents themselves. It falls back to the snapshot bundled at build time. Its scripts are `search_library.py`, `list_documents.py`, `catalog_batch.py` and `get_library.py`.
+- The skill does a sparse, blob-less `git clone` of `library/` only, so it never downloads the documents themselves. It keeps no copy of its own: each time, it checks the repository's latest commit, reuses a copy fetched earlier in the session only if nothing has changed, and reports the library as unavailable (instead of answering) if GitHub can't be reached. Its scripts are `search_library.py`, `list_documents.py`, `catalog_batch.py` and `get_library.py`.
 
 To run it locally: `pip install -r build/requirements.txt` (plus `tesseract-ocr` and `poppler-utils` for OCR), then `python build/fetch_sources.py` and `python build/build_library.py`.
 </details>

@@ -72,7 +72,3 @@ request_delay_seconds: 1.5
 
 # Model used for automatic summaries (only if an ANTHROPIC_API_KEY secret is set).
 summary_model: claude-haiku-5-5
-
-# true: bundle full texts in the skill as an offline fallback.
-# false: bundle only the catalog (smaller file); full texts are read live from GitHub.
-bundle_fulltext: true
