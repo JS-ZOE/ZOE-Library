@@ -1,6 +1,6 @@
 # Catalogue gaps in ZOE Institute library
 
-Updated 2026-12-11 10:05 UTC. 162 documents have missing or weak catalogue information.
+Updated 2026-12-11 10:11 UTC. 162 documents have missing or weak catalogue information.
 
 ## Filling the next batch
 
@@ -8,7 +8,7 @@ In a Claude chat where the library skill is added (code execution on), say:
 
 > Fill the next catalogue batch for the ZOE Institute library.
 
-Claude reads the next documents on this list and gives you a file named `summaries-batch-....yaml`. Upload it to the top level of this repository (**Add file → Upload files**). The library rebuilds, and those documents drop off this list.
+Claude reads the next documents on this list and gives you an updated `summaries-all.yaml` with the new entries added at the end. Upload it to the top level of this repository (**Add file → Upload files**), where it replaces the previous version. The library rebuilds, and those documents drop off this list.
 Entries you write yourself in `catalog.yaml` always take precedence.
 
 Without the skill, say instead: *Clone https://github.com/JS-ZOE/ZOE-Library and follow the catalogue-batch instructions in skill-template/SKILL.md.tmpl.*

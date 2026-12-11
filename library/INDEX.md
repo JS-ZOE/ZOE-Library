@@ -1,6 +1,6 @@
 # ZOE Institute library: catalog
 
-198 documents. Built 2026-12-11 10:05 UTC.
+198 documents. Built 2026-12-11 10:11 UTC.
 Full texts are in texts/<ID>.md with '=== page N ===' markers (PDF page numbers).
 
 ## consistency-and-stability-analysis-of-models-of-a-monetary-g
