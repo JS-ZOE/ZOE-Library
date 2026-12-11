@@ -29,7 +29,7 @@ needs:
 **Highlights**: two or three sentences on the most significant additions.
 
 **[Theme]**
-- **Title** (type, Year) · added DATE · [link]: one line on what it is about
+- **‘Title’** (type, Year) · added DATE · [link]: one line on what it is about
 - ...
 
 **News and commentary**: the news posts in the period, one line each.

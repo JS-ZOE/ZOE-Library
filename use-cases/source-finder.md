@@ -31,7 +31,7 @@ For each claim:
 
 **Claim**: "…" (as given)
 **Verdict**: Found / Found, but different / Not found
-**Source**: Author (Year), *Title*, PDF p. N · [link]
+**Source**: Author (Year), ‘Title’, PDF p. N · [link]
 **The document says**: short quotation (one or two sentences) or close paraphrase
 **Note**: any difference in figure, scope, date or wording, or which document is the original if several repeat the claim
 

@@ -19,7 +19,7 @@ needs:
 1. Clarify the topic and audience. If no audience is given, write for an informed policy reader who is new to ZOE's work on it.
 2. Search and read as in the main skill. Aim for the 4 to 8 most relevant documents, preferring recent ones, and check the older ones for positions that still stand.
 3. Build the note only from the library. If something important for the briefing isn't covered, put it under "Gaps" rather than filling it in from elsewhere.
-4. Every substantive sentence should be traceable to a document. Cite as (Author Year, PDF p. N), or by title where there is no author.
+4. Every substantive sentence should be traceable to a document. Cite as (Author, Year, PDF p. N), or by title where there is no author.
 5. Write plainly: short paragraphs, no jargon the audience wouldn't use.
 6. If the user wants a document they can keep or share, offer to produce it as one after the text is agreed.
 
