@@ -58,6 +58,7 @@ DOWNLOAD_WORDS = re.compile(
     re.I)
 UA = "LibrarySkillBot/1.0 (+builds a reading index for a Claude skill)"
 KEEP_PDFS = False        # set from library.yaml: keep_website_pdfs
+KEEP_UPLOADED_PDFS = False   # set from library.yaml: keep_uploaded_pdfs
 PARTNER_SKIP = []        # set from library.yaml: partner_skip
 MAX_PDF_MB = 45          # GitHub refuses files over 100 MB; keep well below
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".zip", ".mp3", ".mp4",
@@ -477,6 +478,38 @@ def ocr_backfill(state, f, report):
             report["ocr"].append(name)
 
 
+def convert_uploads():
+    """Turn PDFs uploaded by hand (anywhere in documents/ except documents/web/) into page-marked .md text
+    files with the same name, and remove the PDF, so the repository keeps only text. A PDF whose text
+    can't be read (even with text recognition) is left as it is."""
+    docs = ROOT / "documents"
+    if KEEP_UPLOADED_PDFS or not docs.is_dir():
+        return [], []
+    done, kept = [], []
+    for path in sorted(docs.rglob("*")):
+        if not path.is_file() or path.suffix.lower() != ".pdf" or OUT in path.parents:
+            continue
+        try:
+            pages = pdf_pages(path.read_bytes())
+        except Exception as e:
+            kept.append(f"{path.relative_to(ROOT)} (could not be read: {type(e).__name__})")
+            continue
+        if not pages or low_text(pages):
+            kept.append(f"{path.relative_to(ROOT)} (almost no readable text)")
+            continue
+        body = "\n\n".join(f"=== page {i} ===\n{t}" for i, t in enumerate(pages, 1))
+        target = path.with_suffix(".md")
+        target.write_text(f"# {path.stem}\n\nSource: uploaded by hand as {path.name}\n\n{body}\n",
+                          encoding="utf-8")
+        path.unlink()
+        done.append(f"{path.relative_to(ROOT)} -> {target.name} ({len(pages)} pages)")
+    for line in done:
+        print(f"Stored the text of an uploaded PDF: {line}")
+    for line in kept:
+        print(f"WARNING: kept an uploaded PDF as it is: {line}")
+    return done, kept
+
+
 def write_manual_list(state):
     rows = []
     for url, v in sorted(state.items(), key=lambda kv: kv[1].get("first_seen", "")):
@@ -522,11 +555,13 @@ def main():
     if not sources:
         print("No sources in library.yaml; nothing to check.")
         return
-    global KEEP_PDFS, PARTNER_SKIP
+    global KEEP_PDFS, KEEP_UPLOADED_PDFS, PARTNER_SKIP
     KEEP_PDFS = bool(config.get("keep_website_pdfs", False))
+    KEEP_UPLOADED_PDFS = bool(config.get("keep_uploaded_pdfs", False))
     PARTNER_SKIP = list(config.get("partner_skip") or [])
     build_library.OCR_LANGS = config.get("ocr_languages") or build_library.OCR_LANGS
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+    convert_uploads()
     if "--list-only" in sys.argv:
         # no website visits: just refresh MANUAL_UPLOADS_NEEDED.md (e.g. after a manual upload)
         n = write_manual_list(state)
