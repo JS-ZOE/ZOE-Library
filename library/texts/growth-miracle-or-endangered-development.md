@@ -1,7 +1,7 @@
 ---
 id: "growth-miracle-or-endangered-development"
-title: "Growth Miracle or Endangered Development?"
-authors: ""
+title: "Growth Miracle or Endangered Development? Vested Interests, Policy-Making, and Economic Development in the Dominican Republic"
+authors: "Flechtner, Svenja"
 year: "2017"
 source_file: "growth-miracle-or-endangered-development.md"
 pages: "1"

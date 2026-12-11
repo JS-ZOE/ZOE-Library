@@ -1,7 +1,7 @@
 ---
 id: "making-made-in-eu-work-for-workers"
 title: "Making 'Made in EU' work for workers"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: "2026"
 source_file: "making-made-in-eu-work-for-workers.md"
 pages: "1"

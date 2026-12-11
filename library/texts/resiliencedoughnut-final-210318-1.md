@@ -1,7 +1,7 @@
 ---
 id: "resiliencedoughnut-final-210318-1"
-title: "Towards a Resilience Doughnut"
-authors: ""
+title: "Towards a Resilience Doughnut: Recommendations for operationalising and mainstreaming resilience"
+authors: "ZOE Institute for Future-fit Economies"
 year: ""
 source_file: "resiliencedoughnut-final-210318-1.md"
 pages: "9"

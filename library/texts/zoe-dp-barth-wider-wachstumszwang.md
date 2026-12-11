@@ -1,8 +1,8 @@
 ---
 id: "zoe-dp-barth-wider-wachstumszwang"
-title: "Wider den Wachstumszwang"
-authors: ""
-year: ""
+title: "Wider den Wachstumszwang: Institutionelle Auswege aus einem sozialen und ökologischen Dilemma"
+authors: "Barth, Jonathan; Richters, Oliver; Siemoneit, Andreas"
+year: "2018"
 source_file: "zoe-dp-barth-wider-wachstumszwang.md"
 pages: "7"
 ---

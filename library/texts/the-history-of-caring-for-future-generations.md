@@ -1,7 +1,7 @@
 ---
 id: "the-history-of-caring-for-future-generations"
 title: "The history of caring for Future Generations"
-authors: ""
+authors: "Kormann da Silva, Nicole; Gater, Francesca"
 year: ""
 source_file: "the-history-of-caring-for-future-generations.md"
 pages: "1"

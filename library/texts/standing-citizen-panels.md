@@ -1,6 +1,6 @@
 ---
 id: "standing-citizen-panels"
-title: "Standing Citizen Panels"
+title: "Standing Citizen Panels: A proposal for a new citizen participation method for evidence-informed policymaking in the EU"
 authors: ""
 year: ""
 source_file: "standing-citizen-panels.md"

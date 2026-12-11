@@ -1,8 +1,8 @@
 ---
 id: "industrie-mit-zukunft-policy-brief"
-title: "Industry with a future (Policy Brief (German))"
-authors: ""
-year: ""
+title: "Industrie mit Zukunft – Ein Kompass für Deutschlands industrielle Erneuerung (Kurzfassung für Entscheidungsträger:innen)"
+authors: "Schneider, J.; Schiefeling, M.; Bertram, L.; Hafele, J."
+year: "2026"
 source_file: "industrie-mit-zukunft-policy-brief.md"
 pages: "3"
 ---

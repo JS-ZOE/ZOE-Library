@@ -1,8 +1,8 @@
 ---
 id: "richters-siemoneit-fear-of-stagnation"
 title: "Fear of stagnation? A review on growth imperatives"
-authors: ""
-year: ""
+authors: "Richters, Oliver; Siemoneit, Andreas"
+year: "2017"
 source_file: "richters-siemoneit-fear-of-stagnation.md"
 pages: "14"
 ---

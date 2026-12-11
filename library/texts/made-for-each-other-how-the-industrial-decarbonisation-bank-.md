@@ -1,7 +1,7 @@
 ---
 id: "made-for-each-other-how-the-industrial-decarbonisation-bank-"
 title: "Made for each other: How the Industrial Decarbonisation Bank can complement the ETS"
-authors: ""
+authors: "Schneider, Jannis; Dil, Willem; Bertram, Lukas"
 year: "2026"
 source_file: "made-for-each-other-how-the-industrial-decarbonisation-bank-can-comple.md"
 pages: "1"

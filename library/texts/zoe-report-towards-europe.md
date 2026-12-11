@@ -1,7 +1,7 @@
 ---
 id: "zoe-report-towards-europe"
-title: "A compass towards 2030"
-authors: "Barth, J., Lavorel, C., Miller, C., & Hafele, J."
+title: "A compass towards 2030: Navigating the EU's economy beyond GDP by applying the Doughnut Economics framework"
+authors: "Barth, Jonathan; Lavorel, Coline; Miller, Christiny; Hafele, Jakob"
 year: "2021"
 source_file: "zoe-report-towards-europe.md"
 pages: "55"

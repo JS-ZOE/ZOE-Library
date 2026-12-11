@@ -1,8 +1,8 @@
 ---
 id: "wpn2030-relexionspapier2019-1"
-title: "ZOE comments on German National Strategy for Sustainable Development (reflection paper)"
-authors: ""
-year: ""
+title: "Bitte Wenden! Wissen(schaft) für eine nachhaltige Entwicklung Deutschlands"
+authors: "Wissenschaftsplattform Nachhaltigkeit 2030 (wpn2030)"
+year: "2019"
 source_file: "wpn2030-relexionspapier2019-1.md"
 pages: "47"
 ---

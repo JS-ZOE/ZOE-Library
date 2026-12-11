@@ -1,7 +1,7 @@
 ---
 id: "zoe-stakeholder-consultation-reducing-disparities"
-title: "8th Cohesion Report: Economic Convergence within the EU"
-authors: ""
+title: "Feedback: Roadmap for the 8th Cohesion Report"
+authors: "Hafele, Jakob; Barth, Jonathan"
 year: "2021"
 source_file: "zoe-stakeholder-consultation-reducing-disparities.md"
 pages: "3"

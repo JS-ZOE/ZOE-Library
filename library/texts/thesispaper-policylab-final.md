@@ -1,8 +1,8 @@
 ---
 id: "thesispaper-policylab-final"
-title: "Sustainable Prosperity made in Europe"
-authors: ""
-year: ""
+title: "Sustainable Prosperity made in Europe: Ten leverage points to focus European economic policymaking on well-being and sustainability"
+authors: "Barth, Jonathan; Hafele, Jakob; Gran, Christoph"
+year: "2019"
 source_file: "thesispaper-policylab-final.md"
 pages: "6"
 ---

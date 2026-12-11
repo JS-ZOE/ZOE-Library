@@ -1,6 +1,6 @@
 ---
 id: "intergenerational-fairness-in-ireland"
-title: "Intergenerational Fairness in Ireland"
+title: "Intergenerational Fairness in Ireland: From principle to practice towards a new model for governance in the European Union"
 authors: ""
 year: ""
 source_file: "intergenerational-fairness-in-ireland.md"

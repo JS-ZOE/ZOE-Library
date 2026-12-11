@@ -1,8 +1,8 @@
 ---
 id: "mehr-lebensqualitaet-weniger-umweltverbrauch-suffizienzpolit"
-title: "More quality of life, less consumption"
-authors: ""
-year: ""
+title: "Mehr Lebensqualität, weniger Umweltverbrauch – Politikwerkstatt Suffizienz (Abschlussbericht)"
+authors: "Görlach, Benjamin; Thie, Jan-Erik; Barth, Jonathan; Brumbauer, Tanja"
+year: "2023"
 source_file: "mehr-lebensqualitaet-weniger-umweltverbrauch-suffizienzpolitik.md"
 pages: "120"
 ---

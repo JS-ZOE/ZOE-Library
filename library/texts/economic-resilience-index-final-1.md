@@ -1,8 +1,8 @@
 ---
 id: "economic-resilience-index-final-1"
 title: "The Economic Resilience Index"
-authors: ""
-year: ""
+authors: "Hafele, Jakob; Bertram, Lukas; Demitry, Nora; Le Lannou, Laure-Alizée; Korinek, Lydia; Barth, Jonathan"
+year: "2023"
 source_file: "economic-resilience-index-final-1.md"
 pages: "41"
 ---

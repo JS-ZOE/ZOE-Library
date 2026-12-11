@@ -1,7 +1,7 @@
 ---
 id: "new-economic-resilience-index-finds-big-differences-in-how-e"
 title: "New 'Economic Resilience Index' finds big differences in how EU economies can handle crises"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: "2023"
 source_file: "new-economic-resilience-index-finds-big-differences-in-how-eu-economie.md"
 pages: "1"

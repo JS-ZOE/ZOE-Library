@@ -1,8 +1,8 @@
 ---
 id: "perspektiven-einer-wirtschaft-ohne-wachstum"
-title: "Perspektiven einer Wirtschaft ohne Wachstum"
-authors: ""
-year: ""
+title: "Perspektiven einer Wirtschaft ohne Wachstum: Adaption des kanadischen Modells LowGrow an die deutsche Volkswirtschaft"
+authors: "Gran, Christoph"
+year: "2017"
 source_file: "perspektiven-einer-wirtschaft-ohne-wachstum.md"
 pages: "1"
 ---

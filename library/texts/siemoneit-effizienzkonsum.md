@@ -1,8 +1,8 @@
 ---
 id: "siemoneit-effizienzkonsum"
-title: "Efficiency Consumption"
-authors: ""
-year: ""
+title: "Effizienzkonsum: Produktivitätssteigerung als Beschreibungsrahmen bestimmter Konsum-Entscheidungen"
+authors: "Siemoneit, Andreas"
+year: "2017"
 source_file: "siemoneit-effizienzkonsum.md"
 pages: "14"
 ---

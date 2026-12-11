@@ -1,8 +1,8 @@
 ---
 id: "discussion-paper-final-2023-eu-wellbeing-economy-coalition"
 title: "Our vision for a wellbeing economy in the EU: A discussion paper by the EU Wellbeing Economy Coalition"
-authors: ""
-year: ""
+authors: "EU Wellbeing Economy Coalition"
+year: "2023"
 source_file: "discussion-paper-final-2023-eu-wellbeing-economy-coalition.md"
 pages: "62"
 ---

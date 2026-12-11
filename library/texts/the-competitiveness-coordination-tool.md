@@ -1,8 +1,8 @@
 ---
 id: "the-competitiveness-coordination-tool"
-title: "The Competitiveness Coordination Tool (This paper outlines what the Competitiveness Coordination Tool could look)"
-authors: ""
-year: ""
+title: "The Competitiveness Coordination Tool"
+authors: "Miller, Christiny; Bertram, Lukas; Chevallier, Rachèle; Danilaviciute, Laura"
+year: "2025"
 source_file: "the-competitiveness-coordination-tool.md"
 pages: "22"
 ---

@@ -1,7 +1,7 @@
 ---
 id: "the-movement-to-care-for-future-generations"
 title: "The movement to care for future generations"
-authors: ""
+authors: "Dirth, Elizabeth"
 year: "2024"
 source_file: "the-movement-to-care-for-future-generations.md"
 pages: "1"

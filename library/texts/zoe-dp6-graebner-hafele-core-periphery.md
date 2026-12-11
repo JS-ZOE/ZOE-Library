@@ -1,8 +1,8 @@
 ---
 id: "zoe-dp6-graebner-hafele-core-periphery"
-title: "The Emergence of Core-Periphery Structures in the European Union: a Complexity Perspective (Discussion Paper)"
-authors: ""
-year: ""
+title: "The Emergence of Core-Periphery Structures in the European Union: a Complexity Perspective"
+authors: "Gräbner, Claudius; Hafele, Jakob"
+year: "2020"
 source_file: "zoe-dp6-graebner-hafele-core-periphery.md"
 pages: "19"
 ---

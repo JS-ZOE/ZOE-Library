@@ -1,8 +1,8 @@
 ---
 id: "tilting-the-scale"
-title: "Tilting the Scale"
-authors: ""
-year: ""
+title: "Tilting the Scale: A Theoretical Framework to re-direct Public Policy away from Economic Growth towards Sustainable and Inclusive Wellbeing"
+authors: "WISE Horizons project"
+year: "2024"
 source_file: "tilting-the-scale.md"
 pages: "1"
 ---

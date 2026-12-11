@@ -1,8 +1,8 @@
 ---
 id: "workshop-slides-website"
-title: "Fiscal Policy for a Thriving Europe"
-authors: ""
-year: ""
+title: "The impact and feasibility of proposals to increase fiscal flexibility in the EU (workshop slides)"
+authors: "ZOE Institute for Future-fit Economies"
+year: "2021"
 source_file: "workshop-slides-website.md"
 pages: "15"
 ---

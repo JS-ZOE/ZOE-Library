@@ -1,7 +1,7 @@
 ---
 id: "unite-pact-proposal"
 title: "A Unified Industrial Transition for Europe (UnITE) Pact"
-authors: "ZOE Institute"
+authors: "Hafele, Jakob; Korinek, Lydia; Bertram, Lukas; Barth, Jonathan; Kiecker, Sebastian"
 year: "2024"
 source_file: "unite-pact-proposal.md"
 pages: "11"

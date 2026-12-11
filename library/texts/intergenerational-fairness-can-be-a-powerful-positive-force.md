@@ -1,7 +1,7 @@
 ---
 id: "intergenerational-fairness-can-be-a-powerful-positive-force"
 title: "Intergenerational fairness can be a powerful positive force"
-authors: ""
+authors: "Dirth, Elizabeth"
 year: "2024"
 source_file: "intergenerational-fairness-can-be-a-powerful-positive-force.md"
 pages: "1"

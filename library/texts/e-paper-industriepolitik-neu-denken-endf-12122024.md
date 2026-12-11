@@ -1,8 +1,8 @@
 ---
 id: "e-paper-industriepolitik-neu-denken-endf-12122024"
 title: "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten"
-authors: ""
-year: ""
+authors: "Bertram, Lukas; Schiefeling, Marla; Kiecker, Sebastian; Hafele, Jakob"
+year: "2024"
 source_file: "e-paper-industriepolitik-neu-denken-endf-12122024.md"
 pages: "40"
 ---

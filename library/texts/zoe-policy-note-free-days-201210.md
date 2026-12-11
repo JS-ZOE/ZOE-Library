@@ -1,6 +1,6 @@
 ---
 id: "zoe-policy-note-free-days-201210"
-title: "Free days for future"
+title: "Free days for future: Work-time reduction to tackle unemployment"
 authors: "Heyden A."
 year: "2020"
 source_file: "zoe-policy-note-free-days-201210.md"

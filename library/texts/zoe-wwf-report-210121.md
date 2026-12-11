@@ -1,6 +1,6 @@
 ---
 id: "zoe-wwf-report-210121"
-title: "Building a Resilient Economy"
+title: "Building a resilient economy: Analysing options for systemic change to transform the world's economic and financial systems after the pandemic"
 authors: ""
 year: ""
 source_file: "zoe-wwf-report-210121.md"

@@ -1,8 +1,8 @@
 ---
 id: "by-disaster-or-by-design"
 title: "By Disaster or by Design? (this policy brief)"
-authors: ""
-year: ""
+authors: "Miller, Christiny; Demitry, Nora; Dirth, Elizabeth; Gran, Christoph; Barth, Jonathan; Danilaviciute, Laura; Kormann da Silva, Nicole"
+year: "2023"
 source_file: "by-disaster-or-by-design.md"
 pages: "25"
 ---

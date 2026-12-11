@@ -1,8 +1,8 @@
 ---
 id: "d2-2-legal-mapping-layout"
 title: "SWINS: Legal Mapping"
-authors: ""
-year: ""
+authors: "Ferri, Delia; O'Sullivan, Charles; Makhoul, Elodie"
+year: "2026"
 source_file: "d2-2-legal-mapping-layout.md"
 pages: "138"
 ---

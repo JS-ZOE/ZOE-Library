@@ -1,7 +1,7 @@
 ---
 id: "merge-overview-of-technical-deep-dives"
 title: "MERGE – measuring what matters: Technical and data deep dives"
-authors: ""
+authors: "Brosio, Magalí; Chevallier, Rachèle; Bhardwaj, Himanshi; Bleys, Brent; Ferrannini, Andrea; Giroletti, Toa"
 year: "2026"
 source_file: "merge-overview-of-technical-deep-dives.md"
 pages: "41"

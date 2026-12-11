@@ -1,8 +1,8 @@
 ---
 id: "unified-industrial-strategy-for-the-eu"
-title: "A unified industrial strategy for the EU"
+title: "A Unified Industrial Strategy for the EU: Industrial policy recommendations to promote decarbonisation, competitiveness and cohesion"
 authors: ""
-year: ""
+year: "2024"
 source_file: "unified-industrial-strategy-for-the-eu.md"
 pages: "50"
 ---

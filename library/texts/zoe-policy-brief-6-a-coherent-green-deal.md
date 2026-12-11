@@ -1,6 +1,6 @@
 ---
 id: "zoe-policy-brief-6-a-coherent-green-deal"
-title: "A coherent Green Deal"
+title: "A coherent Green Deal: Managing trade-offs and tensions between EU policy objectives"
 authors: "Hafele J., Bettin S., and Barth J."
 year: "2021"
 source_file: "zoe-policy-brief-6-a-coherent-green-deal.md"

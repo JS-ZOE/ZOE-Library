@@ -1,7 +1,7 @@
 ---
 id: "thank-you-to-jonathan-barth-as-he-embarks-on-a-new-career-ch"
 title: "Thank you to Jonathan Barth as he embarks on a new career chapter"
-authors: ""
+authors: "Dirth, Elizabeth"
 year: "2024"
 source_file: "thank-you-to-jonathan-barth-as-he-embarks-on-a-new-career-chapter.md"
 pages: "1"

@@ -2,7 +2,7 @@
 id: "the-contested-concept-of-growth-imperatives-technology-and-t"
 title: "The contested concept of growth imperatives: Technology and the fear of stagnation"
 authors: ""
-year: ""
+year: "2018"
 source_file: "the-contested-concept-of-growth-imperatives-technology-and-the-fear-of.md"
 pages: "1"
 ---

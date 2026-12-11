@@ -1,6 +1,6 @@
 ---
 id: "marktwirtschaft-reparieren"
-title: "Marktwirtschaft reparieren"
+title: "Marktwirtschaft reparieren: Entwurf einer freiheitlichen, gerechten und nachhaltigen Utopie"
 authors: ""
 year: "2019"
 source_file: "marktwirtschaft-reparieren.md"

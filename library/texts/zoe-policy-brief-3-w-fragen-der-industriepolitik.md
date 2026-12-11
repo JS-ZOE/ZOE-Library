@@ -1,6 +1,6 @@
 ---
 id: "zoe-policy-brief-3-w-fragen-der-industriepolitik"
-title: "3 W-Fragen der Industriepolitik: Wer? Wofür? Wie?"
+title: "Drei W-Fragen der Industriepolitik – Wer? Wofür? Wie? Ein Rahmen für zielgerichtete staatliche Unterstützung für ein zukunftsfähiges Deutschland"
 authors: "Korinek, L., Meinke, J., Bertram, L., Hafele, J., Barth, J., Schiefeling, M."
 year: "2023"
 source_file: "zoe-policy-brief-3-w-fragen-der-industriepolitik.md"

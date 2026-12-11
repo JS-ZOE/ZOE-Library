@@ -1,6 +1,6 @@
 ---
 id: "methodology-brief-vfinal-1"
-title: "Methodology of the RITC"
+title: "Assessing Systemic Change: Methodological overview of the Recovery Index for Transformative Change (RITC)"
 authors: "Miller, C. and Davies, W., Barth, J., Hafele,J., Dirth, E., Korinek, L., Schulze, N., Kögel, N., Kiberd, E."
 year: "2021"
 source_file: "methodology-brief-vfinal-1.md"

@@ -2,7 +2,7 @@
 id: "industriepolitik-neu-denken-warum-gute-arbeitsplatze-im-zent"
 title: "Industriepolitik neu denken: Warum gute Arbeitsplätze im Zentrum stehen sollten"
 authors: ""
-year: ""
+year: "2024"
 source_file: "industriepolitik-neu-denken-warum-gute-arbeitsplatze-im-zentrum-stehen.md"
 pages: "1"
 ---

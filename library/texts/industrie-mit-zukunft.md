@@ -1,7 +1,7 @@
 ---
 id: "industrie-mit-zukunft"
-title: "Industry with a future"
-authors: ""
+title: "Industrie mit Zukunft – Ein Kompass für Deutschlands industrielle Erneuerung"
+authors: "ZOE Institut für zukunftsfähige Ökonomien"
 year: ""
 source_file: "industrie-mit-zukunft.md"
 pages: "62"

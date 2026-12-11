@@ -1,7 +1,7 @@
 ---
 id: "intergenerational-fairness-strategy-briefing"
 title: "Intergenerational Fairness in the EU: a path forward"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: ""
 source_file: "intergenerational-fairness-strategy-briefing.md"
 pages: "13"

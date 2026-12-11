@@ -1,8 +1,8 @@
 ---
 id: "gran-gechert-barth-growth-prosperity-environment"
-title: "Growth, Prosperity and the environment"
-authors: ""
-year: ""
+title: "Growth, Prosperity and the environment: Integrating environmental and social indicators into QUEST"
+authors: "Gran; Gechert; Barth"
+year: "2019"
 source_file: "gran-gechert-barth-growth-prosperity-environment.md"
 pages: "8"
 ---

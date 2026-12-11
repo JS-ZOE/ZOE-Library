@@ -1,8 +1,8 @@
 ---
 id: "zoe-dp10-hafele-le-lannou-rochowicz-kuhls-grabner-radkowitsc"
-title: "Securing future-fit jobs in the green transformation"
-authors: ""
-year: ""
+title: "Securing future-fit jobs in the green transformation: A policy framework for industrial policy"
+authors: "Hafele, Jakob; Le Lannou, Laure-Alizée; Rochowicz, Nils; Kuhls, Sonia; Gräbner-Radkowitsch, Claudius"
+year: "2023"
 source_file: "zoe-dp10-hafele-le-lannou-rochowicz-kuhls-grabner-radkowitsch-industri.md"
 pages: "37"
 ---

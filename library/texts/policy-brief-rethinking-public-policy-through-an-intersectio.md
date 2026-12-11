@@ -1,8 +1,8 @@
 ---
 id: "policy-brief-rethinking-public-policy-through-an-intersectio"
 title: "Rethinking public policy through an intersectional lens"
-authors: ""
-year: ""
+authors: "MAPS project"
+year: "2026"
 source_file: "policy-brief-rethinking-public-policy-through-an-intersectional-lens-m.md"
 pages: "7"
 ---

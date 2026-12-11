@@ -1,6 +1,6 @@
 ---
 id: "intergenerational-fairness-in-germany"
-title: "Intergenerational Fairness in Germany (how can Germany make policymaking work in more a long-term way?)"
+title: "Intergenerational Fairness in Germany: From principle to practice towards a new model for governance in the European Union"
 authors: ""
 year: ""
 source_file: "intergenerational-fairness-in-germany.md"

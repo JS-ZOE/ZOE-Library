@@ -1,7 +1,7 @@
 ---
 id: "marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be"
 title: "‘Marathon not a sprint’ – but EU’s resilience funding seems to be working"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: "2024"
 source_file: "marathon-not-a-sprint-but-eus-resilience-funding-seems-to-be-working.md"
 pages: "1"

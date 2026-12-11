@@ -1,8 +1,8 @@
 ---
 id: "new-european-competitiveness-deal"
-title: "Building a New European Competitiveness Deal"
-authors: ""
-year: ""
+title: "Building a New European Competitiveness Deal: Six tests for a prosperous, resilient, fair and green economy"
+authors: "Vangenechten, Domien; Pihlajamäki, Elina; Waliszewska, Aleksandra; Porter, Martin; Rochet, Adeline; Potjomkina, Diana; Korinek, Lydia; Bertram, Lukas"
+year: "2024"
 source_file: "new-european-competitiveness-deal.md"
 pages: "20"
 ---

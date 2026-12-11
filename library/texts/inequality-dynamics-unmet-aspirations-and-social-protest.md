@@ -1,8 +1,8 @@
 ---
 id: "inequality-dynamics-unmet-aspirations-and-social-protest"
 title: "Inequality dynamics, (unmet) aspirations and social protest"
-authors: ""
-year: ""
+authors: "Flechtner, Svenja"
+year: "2017"
 source_file: "inequality-dynamics-unmet-aspirations-and-social-protest.md"
 pages: "1"
 ---

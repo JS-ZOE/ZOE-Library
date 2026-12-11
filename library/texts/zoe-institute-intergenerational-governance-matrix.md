@@ -1,7 +1,7 @@
 ---
 id: "zoe-institute-intergenerational-governance-matrix"
-title: "The Intergenerational Governance Matrix"
-authors: "Chevallier, R., Miller, C. and Danilaviciute, D."
+title: "The Intergenerational Governance Matrix: A framework to guide EU governments' efforts to institutionalise intergenerational fairness"
+authors: "Chevallier, Rachèle; Miller, Christiny; Danilaviciute, Laura"
 year: "2026"
 source_file: "zoe-institute-intergenerational-governance-matrix.md"
 pages: "13"

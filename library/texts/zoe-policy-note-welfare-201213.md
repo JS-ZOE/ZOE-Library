@@ -1,6 +1,6 @@
 ---
 id: "zoe-policy-note-welfare-201213"
-title: "Making welfare resilient"
+title: "Making welfare resilient: Creating stable and sustainable welfare systems"
 authors: "Bohnenberger K. and Fritz M."
 year: "2020"
 source_file: "zoe-policy-note-welfare-201213.md"

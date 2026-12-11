@@ -1,7 +1,7 @@
 ---
 id: "briefing-tensions-eu-funds"
-title: "Briefing: A single rulebook for EU funds?"
-authors: ""
+title: "A single rulebook for EU funds? Tensions and trade-offs in a reformed funding architecture"
+authors: "ZOE Institute for Future-fit Economies"
 year: ""
 source_file: "briefing-tensions-eu-funds.md"
 pages: "15"

@@ -1,7 +1,7 @@
 ---
 id: "global-experts-call-time-on-gdp"
 title: "Global experts call time on GDP"
-authors: ""
+authors: "ZOE Institute for Future-fit Economies"
 year: "2026"
 source_file: "global-experts-call-time-on-gdp.md"
 pages: "1"

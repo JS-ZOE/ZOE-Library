@@ -1,7 +1,7 @@
 ---
 id: "inventory-of-eu-indicators"
 title: "Inventory of EU indicators"
-authors: ""
+authors: "Barth, Jonathan; Pistotnek, Ajda; Hidano, Kaitoh; Venturelli, Théo"
 year: "2021"
 source_file: "inventory-of-eu-indicators.md"
 pages: "1"

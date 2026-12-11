@@ -1,7 +1,7 @@
 ---
 id: "policy-toolbox-helping-policymakers-mobilise-and-redirect-pr"
 title: "Policy toolbox: Helping policymakers mobilise and redirect private finance for the green transition"
-authors: ""
+authors: "van Ballegooy, Christian; Bertram, Lukas; Schiefeling, Marla; Hafele, Jakob"
 year: ""
 source_file: "policy-toolbox-helping-policymakers-mobilise-and-redirect-private-fina.md"
 pages: "1"

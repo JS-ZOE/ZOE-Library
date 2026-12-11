@@ -1,6 +1,6 @@
 ---
 id: "executive-summary-eng"
-title: "Defining resilience in economic policymaking (Executive Summary (English))"
+title: "Defining resilience in economic policymaking: Origins and current uses (executive summary)"
 authors: ""
 year: ""
 source_file: "executive-summary-eng.md"

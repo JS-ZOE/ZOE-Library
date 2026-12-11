@@ -1,7 +1,7 @@
 ---
 id: "measuring-the-right-things-reveals-a-stronger-europe"
 title: "Measuring the right things reveals a stronger Europe"
-authors: ""
+authors: "Brosio, Magalí; Giovannini, Enrico"
 year: "2026"
 source_file: "measuring-the-right-things-reveals-a-stronger-europe.md"
 pages: "1"

@@ -1,6 +1,6 @@
 ---
 id: "zoe-study-fiscal-part1-1"
-title: "Updating the EU’s fiscal rules (Part 1)"
+title: "Updating the EU's fiscal rules: How improving the EU's potential output methodology can mitigate the risk of deepening recessions"
 authors: "Bertram, L., Temory, F. & Hafele, J."
 year: "2022"
 source_file: "zoe-study-fiscal-part1-1.md"

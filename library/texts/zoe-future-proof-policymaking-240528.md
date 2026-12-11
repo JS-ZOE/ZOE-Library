@@ -1,7 +1,7 @@
 ---
 id: "zoe-future-proof-policymaking-240528"
-title: "Future-proof policymaking"
-authors: "Miller, C., Danilaviciute, L., and Dirth, E."
+title: "Future-proof policymaking: The use of co-creation for solving complex policy problems"
+authors: "Miller, Christiny; Danilaviciute, Laura; Dirth, Elizabeth"
 year: "2024"
 source_file: "zoe-future-proof-policymaking-240528.md"
 pages: "25"

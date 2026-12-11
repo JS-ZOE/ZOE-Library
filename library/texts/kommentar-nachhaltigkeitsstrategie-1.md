@@ -1,7 +1,7 @@
 ---
 id: "kommentar-nachhaltigkeitsstrategie-1"
-title: "ZOE comments on German National Strategy for Sustainable Development (here.)"
-authors: ""
+title: "Nachhaltigkeit jenseits von Wirtschaftswachstum und die Bedeutung der Suffizienzstrategie"
+authors: "Barth, Jonathan"
 year: ""
 source_file: "kommentar-nachhaltigkeitsstrategie-1.md"
 pages: "3"

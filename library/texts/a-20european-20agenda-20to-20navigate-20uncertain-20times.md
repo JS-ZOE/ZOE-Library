@@ -1,7 +1,7 @@
 ---
 id: "a-20european-20agenda-20to-20navigate-20uncertain-20times"
-title: "A European agenda to navigate uncertain times"
-authors: ""
+title: "A European Agenda to Navigate Uncertain Times: How to Steer the EU Towards Wellbeing for All, Now and in the Future"
+authors: "Coordinators and policy leads of SPES, ToBe, WISE Horizons, WISER and MERGE"
 year: ""
 source_file: "a-20european-20agenda-20to-20navigate-20uncertain-20times.md"
 pages: "53"

@@ -1,8 +1,8 @@
 ---
 id: "mobilizing-private-finance-for-natural-gas-independence-ener"
-title: "Advancing Energy Security"
-authors: ""
-year: ""
+title: "Advancing Energy Security: Mobilizing private finance for natural gas independence"
+authors: "Fachrat Energieunabhängigkeit (Energy Independence Council)"
+year: "2024"
 source_file: "mobilizing-private-finance-for-natural-gas-independence-energy-indepen.md"
 pages: "11"
 ---

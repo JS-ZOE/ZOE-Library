@@ -1,7 +1,7 @@
 ---
 id: "zoe-executive-summary-towards-europe"
-title: "Executive summary: A compass towards 2030"
-authors: ""
+title: "A compass towards 2030 – Executive Summary: Navigating the EU's economy beyond GDP by applying the Doughnut Economics framework"
+authors: "ZOE Institute for Future-fit Economies"
 year: ""
 source_file: "zoe-executive-summary-towards-europe.md"
 pages: "18"

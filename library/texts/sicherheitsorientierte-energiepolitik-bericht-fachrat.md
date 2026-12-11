@@ -1,7 +1,7 @@
 ---
 id: "sicherheitsorientierte-energiepolitik-bericht-fachrat"
-title: "Sicherheitsorientierte Energiepolitik"
-authors: ""
+title: "Sicherheitsorientierte Energiepolitik: Eine Finanzierungsstrategie für die Erdgasunabhängigkeit von Deutschland"
+authors: "Fachrat Energieunabhängigkeit"
 year: ""
 source_file: "sicherheitsorientierte-energiepolitik-bericht-fachrat.md"
 pages: "127"

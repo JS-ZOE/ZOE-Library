@@ -1,8 +1,8 @@
 ---
 id: "recovery-watch-systemic-transformation-pp"
-title: "Systemic transformation or status quo? (In this policy study)"
-authors: ""
-year: ""
+title: "Systemic transformation or status quo? Assessing the potential of national recovery plans"
+authors: "Miller, Christiny; Korinek, Lydia; Leminski, Mona; Dirth, Elizabeth"
+year: "2023"
 source_file: "recovery-watch-systemic-transformation-pp.md"
 pages: "56"
 ---

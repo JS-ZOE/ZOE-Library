@@ -1,7 +1,7 @@
 ---
 id: "reaching-new-heights-at-the-un-summit-of-the-future"
 title: "Reaching new heights at the UN Summit of the Future"
-authors: ""
+authors: "Miller, Christiny; Kormann da Silva, Nicole"
 year: "2024"
 source_file: "reaching-new-heights-at-the-un-summit-of-the-future.md"
 pages: "1"

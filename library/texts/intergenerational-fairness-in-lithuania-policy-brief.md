@@ -1,6 +1,6 @@
 ---
 id: "intergenerational-fairness-in-lithuania-policy-brief"
-title: "Intergenerational Fairness in Lithuania"
+title: "Intergenerational Fairness in Lithuania: From principle to practice towards a new model for governance in the European Union"
 authors: ""
 year: ""
 source_file: "intergenerational-fairness-in-lithuania-policy-brief.md"

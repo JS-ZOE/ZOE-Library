@@ -1,7 +1,7 @@
 ---
 id: "in-government-we-trust"
 title: "In government we trust?"
-authors: ""
+authors: "Miller, Christiny"
 year: "2024"
 source_file: "in-government-we-trust.md"
 pages: "1"

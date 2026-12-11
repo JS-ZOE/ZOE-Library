@@ -1,8 +1,8 @@
 ---
 id: "zoe-dp-siemoneit-efficiency-consumption"
-title: "An offer you can’t refuse"
-authors: ""
-year: ""
+title: "An offer you can't refuse – Enhancing personal productivity through 'efficiency consumption'"
+authors: "Siemoneit, Andreas"
+year: "2019"
 source_file: "zoe-dp-siemoneit-efficiency-consumption.md"
 pages: "14"
 ---

@@ -1,8 +1,8 @@
 ---
 id: "decoupling-debunked"
-title: "ZOE Institute published report 'Decoupling Debunked' (here.)"
-authors: ""
-year: ""
+title: "Decoupling Debunked: Evidence and arguments against green growth as a sole strategy for sustainability"
+authors: "Parrique, Timothée; Barth, Jonathan; Briens, François; Kerschner, Christian; Kraus-Polk, Alejo; Kuokkanen, Anna; Spangenberg, Joachim H."
+year: "2019"
 source_file: "decoupling-debunked.md"
 pages: "80"
 ---

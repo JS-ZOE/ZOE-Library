@@ -1,8 +1,8 @@
 ---
 id: "zoe-fiscal-reform-webinar-ppt-221103"
-title: "New Fiscal Rules for the EU"
-authors: ""
-year: ""
+title: "New Fiscal Rules for the EU: Design Choices Matter (webinar slides)"
+authors: "ZOE Institute for Future-fit Economies"
+year: "2022"
 source_file: "zoe-fiscal-reform-webinar-ppt-221103.md"
 pages: "26"
 ---

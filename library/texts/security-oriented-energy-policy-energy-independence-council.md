@@ -1,7 +1,7 @@
 ---
 id: "security-oriented-energy-policy-energy-independence-council"
-title: "Security-orientated energy policy"
-authors: "Energy Independence Council"
+title: "Security-orientated Energy Policy: A financing strategy for Germany's independence from natural gas"
+authors: "Energy Independence Council (Fachrat Energieunabhängigkeit)"
 year: "2024"
 source_file: "security-oriented-energy-policy-energy-independence-council.md"
 pages: "127"

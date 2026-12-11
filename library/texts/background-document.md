@@ -1,8 +1,8 @@
 ---
 id: "background-document"
-title: "Fiscal Policy for a Thriving Europe"
-authors: ""
-year: ""
+title: "Background document: On the assessment of the feasibility and impact of fiscal policy reform proposals"
+authors: "ZOE Institute for Future-fit Economies"
+year: "2021"
 source_file: "background-document.md"
 pages: "26"
 ---

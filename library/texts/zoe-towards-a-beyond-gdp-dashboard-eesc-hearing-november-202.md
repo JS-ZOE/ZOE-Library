@@ -1,8 +1,8 @@
 ---
 id: "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-202"
-title: "A compass towards 2030 (presentation slides)"
-authors: ""
-year: ""
+title: "Fit for 2030: Introduction to a beyond GDP dashboard, inspired by the Doughnut Economics Framework (EESC hearing slides)"
+authors: "Barth, Jonathan"
+year: "2021"
 source_file: "zoe-towards-a-beyond-gdp-dashboard-eesc-hearing-november-2021-final.md"
 pages: "28"
 ---

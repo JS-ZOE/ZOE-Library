@@ -1,7 +1,7 @@
 ---
 id: "zoe-institute-economic-resilience-era-rrf-media-brief"
-title: "Building back better? (Read the media briefing)"
-authors: ""
+title: "Building back better? Assessing the EU's economic resilience post-Covid (media briefing)"
+authors: "ZOE Institute for Future-fit Economies"
 year: "2024"
 source_file: "zoe-institute-economic-resilience-era-rrf-media-brief.md"
 pages: "5"

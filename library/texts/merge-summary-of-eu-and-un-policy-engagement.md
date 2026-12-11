@@ -1,7 +1,7 @@
 ---
 id: "merge-summary-of-eu-and-un-policy-engagement"
 title: "MERGE – measuring what matters: EU and UN policy engagement"
-authors: ""
+authors: "Danilaviciute, Laura; Brosio, Magalí; Chevallier, Rachèle"
 year: "2026"
 source_file: "merge-summary-of-eu-and-un-policy-engagement.md"
 pages: "46"

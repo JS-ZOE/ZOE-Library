@@ -1,8 +1,8 @@
 ---
 id: "decoupling-debunked-full-for-online-1"
-title: "Decoupling debunked"
-authors: ""
-year: ""
+title: "Decoupling Debunked: Evidence and arguments against green growth as a sole strategy for sustainability"
+authors: "Parrique, Timothée; Barth, Jonathan; Briens, François; Kerschner, Christian; Kraus-Polk, Alejo; Kuokkanen, Anna; Spangenberg, Joachim H."
+year: "2019"
 source_file: "decoupling-debunked-full-for-online-1.md"
 pages: "41"
 ---

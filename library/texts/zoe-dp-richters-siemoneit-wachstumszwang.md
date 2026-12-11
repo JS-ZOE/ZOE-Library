@@ -1,8 +1,8 @@
 ---
 id: "zoe-dp-richters-siemoneit-wachstumszwang"
 title: "Wachstumszwang – eine Übersicht"
-authors: ""
-year: ""
+authors: "Richters, Oliver; Siemoneit, Andreas"
+year: "2019"
 source_file: "zoe-dp-richters-siemoneit-wachstumszwang.md"
 pages: "7"
 ---

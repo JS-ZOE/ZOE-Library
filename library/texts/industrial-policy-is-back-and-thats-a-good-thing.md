@@ -1,7 +1,7 @@
 ---
 id: "industrial-policy-is-back-and-thats-a-good-thing"
 title: "Industrial policy is back – and that’s a good thing"
-authors: ""
+authors: "Korinek, Lydia; Hafele, Jakob"
 year: "2023"
 source_file: "industrial-policy-is-back-and-thats-a-good-thing.md"
 pages: "1"

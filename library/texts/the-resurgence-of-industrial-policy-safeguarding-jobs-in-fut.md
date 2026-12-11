@@ -1,7 +1,7 @@
 ---
 id: "the-resurgence-of-industrial-policy-safeguarding-jobs-in-fut"
 title: "The resurgence of industrial policy – safeguarding jobs in future-fit sectors"
-authors: ""
+authors: "Hafele, Jakob"
 year: "2023"
 source_file: "the-resurgence-of-industrial-policy-safeguarding-jobs-in-future-fit-se.md"
 pages: "1"

@@ -1,6 +1,6 @@
 ---
 id: "zoe-ia-report-241211-final"
-title: "Evidence-informed policymaking"
+title: "Evidence-informed policymaking: A study of the future-fitness of impact assessments in the European Commission"
 authors: "Miller, C., Danilaviciute, L., Chevallier, R. and Kormann da Silva, N."
 year: "2024"
 source_file: "zoe-ia-report-241211-final.md"

@@ -1,7 +1,7 @@
 ---
 id: "is-the-eu-about-to-take-a-step-backwards-in-evidence-based-p"
 title: "Is the EU about to take a step backwards in evidence-based policymaking?"
-authors: ""
+authors: "Dirth, Elizabeth; Gissel Mikkelsen, Jonas"
 year: "2024"
 source_file: "is-the-eu-about-to-take-a-step-backwards-in-evidence-based-policymakin.md"
 pages: "1"

@@ -1,7 +1,7 @@
 ---
 id: "progress-dependent-principle"
-title: "Progress Over Promises"
-authors: "Hafele et al."
+title: "Progress Over Promises: Rethinking direct public support through a progress-dependent conditionalities regime"
+authors: "Hafele, Jakob; Schneider, Jannis; Schiefeling, Marla; Hofmann, Lieven"
 year: "2025"
 source_file: "progress-dependent-principle.md"
 pages: "19"

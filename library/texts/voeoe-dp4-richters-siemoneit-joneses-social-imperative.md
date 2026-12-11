@@ -1,8 +1,8 @@
 ---
 id: "voeoe-dp4-richters-siemoneit-joneses-social-imperative"
-title: "How imperative are the Joneses?"
-authors: ""
-year: ""
+title: "How imperative are the Joneses? Economic growth between individual desire and social coercion"
+authors: "Richters, Oliver; Siemoneit, Andreas"
+year: "2017"
 source_file: "voeoe-dp4-richters-siemoneit-joneses-social-imperative.md"
 pages: "13"
 ---
