@@ -252,10 +252,10 @@
   "attempts": 1,
   "first_seen": "2026-12-10",
   "kind": "partner",
-  "last_checked": "2026-12-10",
+  "last_checked": "2026-12-11",
   "manual_stem": "a-review-of-macroeconomic-approaches-to-modelling",
   "reason": "no PDF found on wisehorizons.world, and the page has too little text to keep (it may need JavaScript or a login)",
-  "status": "failed",
+  "status": "uploaded by hand",
   "via": "https://zoe-institut.de/en/publication/a-review-of-macroeconomic-approaches-to-modelling/",
   "via_title": "A review of macroeconomic approaches to modelling Wellbeing, Inclusion, and Sustainability"
  },
